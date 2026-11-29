@@ -1,0 +1,292 @@
+# 24_2F2000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n　カムジン艦脱出まで\n　生き残ること\n＊敗北条件\n　プロメテウス２破壊\n＊ターン制限\n　カムジン艦脱出まで
+= *Win:\n Destroy all enemies\n or survive until\n Kamjin escapes\n*Lose:\n Prometheus 2 lost\n*Limit: Until Kamjin\n escapes
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<006> [0601] エ～イ！！
+= Hiyaaah!!
+
+<007> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<008> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<009> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<010> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<011> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<012> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<013> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<014> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<015> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<016> [0E02] このままでは・・・
+= At this rate...
+
+<017> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<018> [0F02] キャー！！
+= Aaaah!!
+
+<019> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<020> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<021> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<022> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<023> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<024> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<025> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<026> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<027> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<028> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<029> [1705] 地獄にいきな。
+= Go to hell.
+
+<030> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<031> [1906] くらえ！
+= Eat this!
+
+<032> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<033> [1A03] ゴメンね。
+= Sorry about that!
+
+<034> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<035> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<036> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<037> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<038> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<039> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<040> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<041> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<042> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<043> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<044> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<045> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<046> [0002] 前方にカムジン艦を\n確認。
+= Kamjin's ship\nsighted ahead.
+
+<047> [0123] しつこい奴らだ。
+= Persistent bastards.
+
+<048> [0123] こいつの修理さえ\nすめば、返り討ちに\nしてやるんだが・・・。
+= If only my ship were\nrepaired, I'd kick\nyour butts...
+
+<049> [0123] 今回は\n逃げさせてもらうぜ！
+= This time, I'm\noutta here!
+
+<050> [0002] 両翼より敵の別動隊が\n接近中。
+= Separate enemy units\napproaching on both\nflanks!
+
+<051> [0004] ボドル・ブラドの\n部隊だ！\nとうとう動きだしたか。
+= Those are Bodolzaa's\nforces! So he's\nfinally moving.
+
+<052> [0000] ボドル・ブラド？
+= Bodolzaa?
+
+<053> [0004] 今回地球に攻めてきた\nゼントランを率いる\n総指令だ。
+= Supreme commander of\nthe Zentran invading\nEarth this time.
+
+<054> [0004] やつはカムジンの報告で\n文化を知り、
+= He learned of culture\nfrom Kamjin's reports,
+
+<055> [0004] それを手に入れるために\n侵攻して来たのだ。
+= and invaded to seize\nit for himself.
+
+<056> [0004] それに対文化兵器として\n例の通信装置を\n投入したのだ。
+= As an anti-culture\nweapon, he deployed\nthat comm device.
+
+<057> [0001] 結局\n敵の大ボスの\n部隊って事でしょ？
+= So basically, it's the\nbig boss's army?
+
+<058> [0000] ブラドにとって\n俺たちが通信装置を\n入手する事が
+= Bodolzaa must've\ndecided our getting\nthe comm device
+
+<059> [0000] 最悪の事態を\nまねきかねないと\n判断したんだろう。
+= could lead to the\nworst-case scenario.
+
+<060> [0009] ブラドの部隊が邪魔する\n前に、カムジン艦を\n追撃しようぜ！
+= Let's chase Kamjin's\nship before Bodolzaa's\nforces interfere!
+
+<061> [0100] ホーンドリーダー\n発艦します！
+= Horned Leader,\nlaunching!
+
+<062> [0207] カムジンのヤロー\nこの俺様から逃げられる\nと思ってんのか？！
+= Kamjin, you punk!\nThink you can escape\nfrom the great me?!
+
+<063> [0304] ブラド艦隊は\n編成されてから
+= Bodolzaa's fleet was\nformed
+
+<064> [0304] まだ８千年程しか\nたっていない\n若い艦隊だ。
+= only about 8,000\nyears ago, making it\na young fleet.
+
+<065> [0304] それだけに損害艦も\n少なく強力だ。\n充分気を付けなければ。
+= So its ships are in\ngood shape. We must\nbe very careful.
+
+<066> [0408] 通信装置は\n絶対にいただくわ！
+= That comm device is\nso ours!
+
+<067> [0515] カムジンを逃すな！\n全力で追うぞ！
+= Don't let Kamjin\nescape! After him!
+
+<068> [061C] 邪魔をするな！
+= Out of my way!
+
+<069> [0723] ブラドの部隊が時間を\nかせいでいる間に\n修理を完成させねぇとな
+= Gotta finish repairs\nwhile Bodolzaa's guys\nbuy us time.
+
+<070> [0723] ひとまず今回は\n逃げさせてもらうぜ！
+= For now, I'm\noutta here!
+
+<071> [0802] カムジン艦を\n深追いすると\n敵にはさまれて危険です
+= Chasing Kamjin's ship\ntoo far could get us\ntrapped!
+
+<072> [0802] 作戦を変更して\nブラド艦隊の\n迎撃を優先させて下さい
+= Change of plans.\nIntercept Bodolzaa's\nfleet first!
+
+<073> [0900] 了解！
+= Roger!
+
+<074> [0900] みんな聞いての通りだ！\n先に邪魔な奴らを\n掃除するぞ！
+= You heard her! Let's\nclean up these pests\nfirst!
+
+<075> [0A3A] 時間かせぎをして\nカムジン様を逃すのだ！
+= Buy time and let\nLord Kamjin escape!
+
+<076> [0B43] これより先へは\n行かせないぜ！
+= You're not going any\nfurther!
+
+<077> [0C3A] デ・カルチャー！！
+= Deculture!!
+
+<078> [0E28] よくここまでこれたな。\nだが、そろそろ\n死んでもらおうか。
+= Well done, getting\nthis far. But now,\nit's time to die.
+
+<079> [0F31] 死ね！
+= Die!
+
+<080> [1028] 奴らがこれほど\n強いとは・・・
+= I never thought they\nwere this strong...
+
+<081> [1028] グワー！！
+= Gwaaah!!
+
+<082> [1357] くらえ！
+= Eat this!
+
+<083> [1402] ブラド艦隊は\n全滅しました。
+= Bodolzaa's fleet has\nbeen wiped out.
+
+<084> [1402] これよりカムジン艦の\n追撃を実行します。
+= Now commencing pursuit\nof Kamjin's ship.
+
+<085> [1402] バルキリー隊は\n生存者を救出ご\n帰還して下さい。
+= Valkyrie squads,\nrescue survivors,\nthen return to base.
+
+<086> [2400] もう逃げ道は\n無いはずだ。
+= There should be no\nescape route left.
+
+<087> [2400] 今度こそ通信装置は\nいただく！
+= This time, the comm\ndevice is ours!
+
+<088> [1523] 奴らのおかげで\n迎撃準備ができた
+= Thanks to them, I'm\nready to intercept.
+
+<089> [1523] 今度はこっちから\n統合軍の奴らに\nしかけてらる！
+= Now I'll take the\nfight to those\nU.N. jerks!
+
+<090> [2502] ブラド艦隊が\n退却していきます
+= Bodolzaa's fleet is\nretreating.
+
+<091> [2502] このままカムジン艦を\n追撃し、通信装置を\n奪取します。
+= We'll pursue Kamjin's\nship and seize the\ncomm device.
+
+<092> [2502] バルキリー隊は\n生存者を救出後\n帰還して下さい。
+= Valkyrie squads,\nrescue survivors,\nthen return to base.
+
+<093> [1500] 了解！
+= Roger!
+
+<094> [2504] カムジンの\n動きが気になる。\n気を付けた方がいいな。
+= Kamjin's movements\nconcern me. We'd\nbetter be careful.
+

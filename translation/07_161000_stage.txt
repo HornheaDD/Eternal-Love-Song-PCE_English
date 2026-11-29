@@ -1,0 +1,253 @@
+# 07_161000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n＊敗北条件\n　プロメテウス２破壊
+= *Win:\n Destroy all enemies\n*Lose:\n Prometheus 2 lost
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] メルトランディー軍の\n部隊が都市に接近中。
+= Meltrandi units are\napproaching the city.
+
+<055> [0002] ホーンド隊は\nスクランブル。
+= Horned squad,\nscramble.
+
+<056> [0100] ホーンドリーダー\n発進します。
+= Horned Leader,\nlaunching.
+
+<057> [0201] せっかくパフェを\n食べていたのに・・・。\n腹が立つわね～。
+= I was in the middle of\na parfait... Now I'm\nmad~!
+
+<058> [0304] ライル、出る。
+= Lyle, launching.
+
+<059> [0407] ケイン様のお通りだ！
+= Make way for the\ngreat Kane!
+
+<060> [0505] さてと、こいつらの\n実力をゆっくり\n見物させてもらおうか。
+= Now, let's sit back\nand see what these\nguys can do.
+
+<061> [0606] ずいぶん敵の数が\n少ないようだが、\n勝つ気が無いのか？
+= There aren't many of\nthem. Don't they want\nto win?
+
+<062> [0720] 作戦を開始する。
+= Commence operation.
+
+<063> [0720] 第１、第２小隊は\n前方に展開。\n敵の接近を待て。
+= 1st and 2nd platoons,\ndeploy forward and\nawait the enemy.
+
+<064> [1816] 了解！\n待機します。
+= Roger!\nStanding by.
+
+<065> [0820] 迎撃する。\n全部隊散開し\n各自、攻撃に移れ！
+= Intercept! All units\nscatter and attack\nat will!
+
+<066> [0905] 飯の時間に戦争をする\n礼儀知らずな奴らに\n鉄槌をくらわせてやる！
+= War at dinnertime?\nThese rude jerks are\ngonna get pounded!
+
+<067> [0B15] 援護に感謝する。
+= Thanks for the\nassist.
+
+<068> [8B00] なにっ！\n突破されたのか？
+= What?!\nThey broke through?
+
+<069> [8C02] えっ！\n陽動作戦だったの！
+= What?!\nIt was a diversion?!
+
+<070> [0C15] 作戦は終了した。\nただ今より帰還する。
+= Operation complete.\nReturning to base\nnow.
+
+<071> [8C20] 全部隊、撤退！
+= All units, withdraw!
+
+<072> [8D16] エセケス！
+= Esekes!
+
+<073> [0C20] デ・カルチャー！
+= Deculture!
+
+<074> [0D00] ・・・。
+= ...
+
+<075> [0D00] 街の方は\n大丈夫なのか？
+= Is the city okay?
+
+<076> [0D02] とくに損害は\n出ていないようです。
+= There doesn't seem to\nbe any damage.
+
+<077> [0D04] 強行偵察だったのか？
+= Was it just a forced\nrecon mission?
+
+<078> [0D07] まあ、被害が無いんなら\nそんなに気にする事\nないって。
+= Eh, if there's no\ndamage, no need to\nsweat it.
+
+<079> [0D01] あんたって\n気楽な人ね～。
+= You sure are\nhappy-go-lucky~.
+
+<080> [0D07] お前に言われると\n何だか腹が立つぞ！
+= Coming from you, that\nreally ticks me off!
+
+<081> [0D05] 何でもいいから\nさっさと帰って\n飯がくいてーぜ！
+= Whatever! Let's just\nhurry back. I want\nmy dinner!
+

@@ -1,0 +1,232 @@
+# 02_0EF000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵艦の破壊\n＊敗北条件\n　アームド破壊\n＊ターン制限\n　なし
+= *Win:\n Sink enemy ship\n*Lose:\n ARMD destroyed\n*Turns: None
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C03] くっ！
+= Ngh!
+
+<022> [0D03] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E03] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F03] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1003] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1104] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1204] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1304] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1404] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1404] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1504] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1806] むぅ！
+= Hmph!
+
+<036> [1906] くらえ！
+= Eat this!
+
+<037> [1A07] ゴメンね。
+= Sorry about that!
+
+<038> [1B07] 修理しなきゃ。
+= I need repairs.
+
+<039> [1C07] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<040> [1D07] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<041> [1E08] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<042> [1E08] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<043> [1F08] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<044> [2009] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<045> [2008] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<046> [2108] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<047> [2209] あっ！？
+= Huh?!
+
+<048> [2309] これでも\nくらいなさい
+= Try this on for size!
+
+<049> [2409] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<050> [2509] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<051> [2609] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<052> [0002] ミンメイ・アタック\n発動。\n全機突入して下さい。
+= Minmay Attack is go!\nAll units, move in!
+
+<053> [0F15] よし今のうちだ。\n一気にやっつけるぞ！
+= All right, now's our\nchance! Let's wipe\nthem out in one go!
+
+<054> [0115] このローダ様の攻撃を\n思い切りくらうがいい！
+= Eat the full force of\nthe great Roda's\nattack!
+
+<055> [0215] おかしい。\n歌が効いて\nいないのか？
+= Strange... The song\nisn't working on them?
+
+<056> [0201] どういう事なの？
+= What's going on?
+
+<057> [0215] 分からん。\nともかく死にたく\nなければ気をぬくなよ
+= Beats me. Anyway, if\nyou want to live,\nstay sharp!
+
+<058> [0300] 何だか嫌な予感がする。
+= I've got a bad feeling\nabout this.
+
+<059> [0301] 私も胸さわぎがするの。\n悪い事が起こらなければ\nいいわね。
+= Me too, my heart's\npounding. I hope\nnothing bad happens.
+
+<060> [0402] ＨＰやＥＰの補給は\n本艦で行えます。
+= You can resupply HP\nand EP aboard ship.
+
+<061> [0402] みなさん無理は\nしないで下さい。
+= Everyone, please\ndon't overdo it.
+
+<062> [0523] 敵をはさみこめ！\nこの程度の敵、\nひねりつぶしてやれ
+= Surround them! Crush\nsmall fry like these!
+
+<063> [0419] 了解。
+= Roger.
+
+<064> [0602] なぜかしら？敵に\nミンメイ・アタックが\n効いていないわ。
+= But why? The Minmay\nAttack isn't working\non the enemy!
+
+<065> [0602] みんな気をつけて。
+= Everyone, be careful.
+
+<066> [0723] おのれ\nマイクローンごときが！\n母艦に攻撃を集中しろ！
+= Damned Micronians!\nConcentrate fire on\ntheir mothership!
+
+<067> [0902] 敵ミサイル接近！\n全速回避！
+= Enemy missiles\nincoming! Full\nevasive action!
+
+<068> [0A15] 俺はまだ死にたくない！\n助けてくれー！！
+= I don't wanna die yet!\nSomebody help meee!!
+
+<069> [0B16] うわー！
+= Waaagh!
+
+<070> [0C19] デ・カルチャー！！
+= Deculture!!
+
+<071> [0E23] たかがマイクローン\nごときに\n我々が負けるのか？！
+= Defeated by mere\nMicronians?!
+
+<072> [0E23] デ・カルチャー！！
+= Deculture!!
+
+<073> [0000] ミンメイ・アタックが\n効かないなんて・・・。
+= The Minmay Attack\ndidn't work...
+
+<074> [0000] 何か大きな事が\n起ころうとしている\nような気がする。
+= I've got a feeling\nsomething big is\nabout to happen.
+

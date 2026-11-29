@@ -1,0 +1,328 @@
+# 10_236800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　ゲラン艦破壊\n＊敗北条件\n　プロメテウス２破壊
+= *Win:\n Sink Geran's ship\n*Lose:\n Prometheus 2 lost
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] ホーンド隊は\n前方に展開。
+= Horned squad, deploy\nforward.
+
+<055> [0002] 敵の第一波を迎撃後\n戦線を突破。
+= After repelling the\nfirst wave, break\nthrough their line.
+
+<056> [0002] 後方の敵艦を\n攻撃して下さい。
+= Then attack the enemy\nships in the rear.
+
+<057> [0000] 了解！\n全機散開し\n敵の迎撃に入る！
+= Roger! All units,\nspread out and\nintercept!
+
+<058> [0007] 両翼の部隊は\n大丈夫なのか？
+= Are the units on our\nflanks okay?
+
+<059> [0001] 他の人より\n自分の心配をしたら～？
+= Maybe worry about\nyourself instead of\nothers~?
+
+<060> [0007] お前、それは\nないんじゃない？
+= Hey, that's a little\nharsh, isn't it?
+
+<061> [0001] いっーだ！！
+= Bleh!!
+
+<062> [0005] お前ら\n遊んでんじゃねー。\nここは戦場だぞ！
+= Quit horsin' around!\nThis is a battlefield!
+
+<063> [0006] 疲れるやつらだ・・・。\n俺もう\nやんなってきた。
+= These two wear me\nout... I'm getting\nsick of this.
+
+<064> [0100] しかし\n敵の反応が早すぎるぞ。
+= But the enemy reacted\nway too fast.
+
+<065> [0100] 今回は奇襲作戦\nだったはずだ。
+= This was supposed to\nbe a surprise attack.
+
+<066> [0201] ねぇ～ライルゥ～。
+= Heyyy, Lyyyle~.
+
+<067> [0201] 危なくなったら\n助けてね～。\nお願いよ～。
+= If things get rough,\nsave me, okay~?\nPretty please~?
+
+<068> [0204] ・・・。\n（う、うるさい。）
+= ...\n(So annoying.)
+
+<069> [0304] この程度の敵と\n総力戦か・・・。
+= An all-out battle\nagainst foes this\nweak...
+
+<070> [0304] 統合軍の戦力も\nまだまだだな。
+= The U.N. still has a\nlong way to go.
+
+<071> [0407] ずい分と敵がいるけど\n俺が半分ぐらい\nかたづけてやるか。
+= Lots of 'em, but I'll\nhandle half myself.
+
+<072> [0401] うそばっかり\n言ってないで～、\n正直に生きてみたら？
+= Quit telling lies~,\nand try being honest\nfor once?
+
+<073> [0505] 行くぜ！
+= Let's go!
+
+<074> [0606] ガイ・ハーン\n発艦します。
+= Guy Hahn,\nlaunching.
+
+<075> [0715] 敵の母艦を叩くんだ！\n突撃っ！
+= Hit their mothership!\nCharge!
+
+<076> [0818] 前方の敵に\n火力を集中しろ！\n突破するぞ！
+= Focus fire on the\nenemy ahead! We're\nbreaking through!
+
+<077> [0915] ぐわー！！
+= Gwaaah!!
+
+<078> [0B1B] 敵の指揮官を狙え。\n行くぞ！
+= Target their\ncommander. Let's go!
+
+<079> [0C22] 突撃体勢をとり前進！\n単一目標に\n火力を集中させろ！！
+= Assault formation,\nadvance! Concentrate\nfire on one target!!
+
+<080> [0D29] 中央突破だ。\n行くぞ！！
+= Punch through the\ncenter. Go!!
+
+<081> [0E1B] うわー！
+= Waaagh!
+
+<082> [112E] マイクローンめ\n図に乗りおって。
+= Insolent Micronians.
+
+<083> [112E] お前達がくるのは\n判っていたのだ。
+= I knew you would\ncome.
+
+<084> [112E] 生きて帰れると\n思うなよ。\n返り討ちにしてくれる！
+= Don't expect to leave\nalive. I'll strike\nyou down!
+
+<085> [1231] デ・カルチャー！
+= Deculture!
+
+<086> [192E] なぜこれ程までに\nてこずるのだ。
+= Why are we having so\nmuch trouble?
+
+<087> [192E] 奴らが本物の\nプロトカルチャーとでも\n言うのか？！
+= Are they truly the\nreal Protoculture?!
+
+<088> [1A2E] ヤック！\nこれで勝ったと\n思うなよ。
+= Yack! Don't think\nyou've won.
+
+<089> [1A2E] お前達の情報はスパイを\n通じて全て我々に\n把握されているのだ。
+= Our spy has told us\neverything about you.
+
+<090> [1A2E] いつか必ず友軍が\nお前達にとどめを刺す。
+= Someday, our forces\nwill finish you off.
+
+<091> [1A2E] お前達に\n勝ち目はないのだ！
+= You have no chance\nof victory!
+
+<092> [1A2E] はっはっはっ・・・
+= Ha ha ha...
+
+<093> [1A2E] ぐわぁー！！
+= Gwaaah!!
+
+<094> [1B02] 作戦は終了しました。
+= Operation complete.
+
+<095> [1B02] えっ\nちょっと待って・・・
+= Huh? Wait a\nminute...
+
+<096> [1B02] 今、基地からの連絡で\nバルキリーが１機\n盗まれたそうです。
+= Base just reported\nthat a Valkyrie has\nbeen stolen.
+
+<097> [1B00] なんだって？\nまさかそいつが\nスパイだったのか？
+= What?! Don't tell me\nthat was the spy?
+
+<098> [1B04] ・・・\nたぶんそうだろう。
+= ...\nMost likely.
+
+<099> [1B02] 連絡では女性だった\nそうですが・・・
+= They say it was a\nwoman, though...
+
+<100> [1B00] 女？\nじゃゼントラーディでは\nないな？
+= A woman? Then she's\nnot Zentradi, right?
+
+<101> [1B01] スパイだなんて\nやっだぁ～！
+= A spy? Eww,\nno way~!
+
+<102> [1B05] だが本当だったら\n事だぞ。
+= But if it's true,\nwe're in trouble.
+
+<103> [1B06] どちらにしろ\n俺たちは\nただ戦い続けるだけだ。
+= Either way, all we\ncan do is keep\nfighting.
+
+<104> [1B06] たいして\n違いは無いさ。
+= It makes no real\ndifference.
+
+<105> [1B01] しぶいぞ\nおぢさん。
+= So cool, old man.
+
+<106> [1B06] （疲れた・・・）
+= (I'm so tired...)
+

@@ -1,0 +1,397 @@
+# 17_288800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n＊敗北条件\n　プロメテウス２破壊
+= *Win:\n Destroy all enemies\n*Lose:\n Prometheus 2 lost
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A21] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] メルトランディーの\n前衛が接近してきます
+= Meltrandi vanguard\napproaching.
+
+<055> [0115] こちら\n駆逐艦グラスゴー。
+= This is the destroyer\nGlasgow.
+
+<056> [0115] これより戦闘宙域に\n突入する。
+= Entering the combat\nzone now.
+
+<057> [021C] 敵の突撃隊を\nけちらせ！\n突撃！
+= Scatter their assault\nteam! Charge!
+
+<058> [0300] ホーンド中隊、\n全機突入します。
+= Horned Company, all\nunits moving in.
+
+<059> [0100] このまま一気に\nメルトランディーを\n攻める。
+= We'll push the\nMeltrandi hard\nright now.
+
+<060> [0100] 反撃のすきを与えるな！
+= Don't give them a\nchance to strike back!
+
+<061> [0203] メルトランディーの\n撤退はもうすぐのはず。
+= The Meltrandi should\nbe retreating soon.
+
+<062> [0203] ここまで勝てば\n撤退が早まるはずよ。
+= If we keep winning,\nthey'll pull out\nsooner.
+
+<063> [0301] 行くわよ～。
+= Here I goooo.
+
+<064> [0407] いっちょ\n派手にやってくるか。
+= Time to go make a\nbig splash.
+
+<065> [0506] 行くぜ！！
+= Let's go!!
+
+<066> [0606] いよいよ\nメルトランとの\n総力戦か・・・。
+= So it's finally an\nall-out battle with\nthe Meltran...
+
+<067> [0606] 激しい戦いに\nなりそうだな。
+= This is gonna be a\nfierce fight.
+
+<068> [072E] これ以上敵に\n進撃を許すな！
+= Don't let the enemy\nadvance any further!
+
+<069> [072E] 何としても\n食い止めろ！
+= Stop them at all\ncosts!
+
+<070> [0831] 確実に敵をつぶせ。\n突破させるな！
+= Crush them for sure.\nDon't let them\nthrough!
+
+<071> [0907] 死んでもらうぞ。
+= Time to die.
+
+<072> [0A02] ゼントラーディ部隊が\nこちらに\n向かってきています。
+= Zentradi forces are\nheading this way.
+
+<073> [0A02] 各隊は\n充分注意して下さい。
+= All units, please\nbe careful.
+
+<074> [8000] このままでは\n三共重の戦いになるな。
+= At this rate, it'll\nbe a three-way\nbattle.
+
+<075> [8103] 相手がゼントランなら\nメルトランよりも\n気分的に楽になるわ。
+= If it's the Zentran,\nI'll feel easier\nthan facing Meltran.
+
+<076> [8207] あ、俺もそうなの。\nいやぁ\n気が会うねェー。
+= Oh, me too! Wow, we\nreally click, huh?
+
+<077> [8301] この女好き・・・。
+= You womanizer...
+
+<078> [0B23] 全軍攻撃準備！
+= All forces, prepare\nto attack!
+
+<079> [0B23] メルトランどもを\n叩きつぶすチャンスだ。\n１機も逃がすな！
+= It's our chance to\ncrush the Meltran.\nLet none escape!
+
+<080> [0C00] ライル？！
+= Lyle?!
+
+<081> [0D23] キリュウか？\n奇遇だな。
+= Kiryu, is it? What a\ncoincidence.
+
+<082> [0D23] ついでに\nこの前の借りを\n換えさせてもらおう。
+= While I'm at it, let\nme repay you for\nlast time.
+
+<083> [0E03] あのパイロットは\nマイクローンでは\nなかったの？！
+= Wasn't that pilot a\nMicronian?!
+
+<084> [0F23] お前はミスティー？！
+= You're Misty?!
+
+<085> [0F23] そうか、それで\n別動隊が全滅したのか。
+= I see... So that's\nwhy our detachment\nwas wiped out.
+
+<086> [0F23] しかしお前ほどの者が\nなぜマイクローンに\n手をかす？！
+= But why would someone\nof your caliber help\nthe Micronians?!
+
+<087> [0B03] 私は自分に\n正直に生きただけ。
+= I simply lived true\nto myself.
+
+<088> [0B03] そして文化の\n素晴らしさに\n気づいただけよ。
+= And I realized how\nwonderful culture is.
+
+<089> [0C23] 戦士としての\n誇りを捨ててまでもか？
+= Even if it means\nthrowing away your\npride as a warrior?
+
+<090> [0C23] おろかな・・・。
+= Foolish...
+
+<091> [0B01] どうして！\n誇りなんて\nどうてもいいじゃない！
+= Why?! Who cares\nabout pride?!
+
+<092> [0D23] ・・・。
+= ...
+
+<093> [0C23] 何も迷う事はない。\n私は戦うために生まれた\n戦士なのだ。
+= I have no doubts. I\nam a warrior born to\nfight.
+
+<094> [0C23] ただ目の前の敵を\n倒す事だけを\n考えれば良い・・・。
+= I need only think of\ndefeating the enemy\nbefore me...
+
+<095> [8C01] 戦うだけが\n全てじゃないわ！
+= Fighting isn't\neverything!
+
+<096> [8C01] どうして\nそんな考え方をするの！
+= Why do you think\nthat way?!
+
+<097> [8C23] 私は栄光ある\nゼントランの戦士だ。
+= I am a glorious\nwarrior of the\nZentran.
+
+<098> [8C23] 他の者のように\n文化に惑わせられる\nわけにはいかぬ！
+= I cannot be led astray\nby culture like the\nothers!
+
+<099> [0D2E] ゼントランまで\n現れるとは・・・。
+= Now even the Zentran\nhave appeared...
+
+<100> [0D2E] まさか、このような形で\n包囲攻撃を受ける事に\nなるとは・・・。
+= Who'd have thought\nwe'd be surrounded\nlike this...
+
+<101> [0D2E] デ・カルチャー
+= Deculture
+
+<102> [0E2E] 私の武運も尽きたか\nデ・カルチャー！！
+= My luck has run out.\nDeculture!!
+
+<103> [0F31] メルトランディーに\n栄光を・・・
+= Glory to the\nMeltrandi...
+
+<104> [1137] ヤック！\nデ・カルチャー！！
+= Yack!\nDeculture!!
+
+<105> [1415] まだだ！\nまだ沈んじゃ\nいかんぞ！
+= Not yet! We can't\nsink yet!
+
+<106> [1558] 艦長！\n急いで脱出を！
+= Captain!\nPlease, abandon ship!
+
+<107> [1515] いや、\n私は艦と\n運命を共にする。
+= No. I will go down\nwith my ship.
+
+<108> [1515] お前達は\n早く退艦しなさい。
+= You all, abandon ship\nquickly.
+
+<109> [1558] 艦長・・・。
+= Captain...
+
+<110> [1623] ちっ！\n私まで\nやられるとは・・・。
+= Tch! Even I've been\nbeaten...
+
+<111> [1623] また会おう！
+= We'll meet again!
+
+<112> [151C] これまでか・・・
+= So this is the end...
+
+<113> [151C] おまえの、花嫁衣装は\n見れそうもないな。\n・・・さらば我が娘よ。
+= Never got to see you\nas a bride...\nFarewell, my daughter.
+
+<114> [1700] 苦しい戦いだったな。
+= That was a tough\nfight.
+
+<115> [1706] まったくだ。
+= You said it.
+
+<116> [1705] ライルのやつ\nもっと頭の柔らかい男と\n思っていたが
+= I thought Lyle was\nmore flexible than\nthat,
+
+<117> [1705] 意外と頑固だな。\n困ったもんだ。
+= but he's surprisingly\nstubborn. What a\npain.
+
+<118> [1701] もう少しで\n説得できそう\nだったんだけどな～。
+= I almost had him\nconvinced, too~.
+
+<119> [1703] 戦士・・・か。\n分からないわけじゃ\nないけど・・・。
+= A warrior, huh...\nI can understand,\nbut...
+
+<120> [1702] メルトランディー本隊を\n捕捉！
+= Meltrandi main fleet\nsighted!
+
+<121> [1702] 全艦\n第一級戦闘配置につけ！
+= All ships, battle\nstations!
+
+<122> [1700] ついに来たか！
+= So they're finally\nhere!
+
+<123> [1703] モルク・\nレプレンティスの\n本隊・・・。
+= Moruk Laprentis's\nmain fleet...
+
+<124> [1702] 非常事態発生！\nゼントラーディ艦隊を\n確認。
+= Emergency! Zentradi\nfleet detected!
+
+<125> [1702] この戦闘宙域に\n割込むつもりの\nようです！
+= They seem to be\nbutting into this\nbattle zone!
+
+<126> [1707] げーっ！\nこれは過剰勤務だぁ～！
+= Gahh! This is way\npast overtime~!
+
+<127> [1701] あんたはいつも\nさぼってんだから
+= You're always\nslacking off,
+
+<128> [1701] 少しぐらい\nいいんじゃない。
+= so a little extra\nwon't kill you.
+
+<129> [1707] そんなぁ～。
+= Aww, come on~.
+

@@ -1,0 +1,337 @@
+# 12_253800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　ゼントラーディ全滅\n＊敗北条件\n　プロメテウス２破壊\n　ミスティー機破壊\n＊ターン制限\n　なし
+= *Win:\n Rout the Zentradi\n*Lose:\n Prometheus 2 lost\n Misty downed\n*Turns: None
+
+<001> [0200] じゃまだ！
+= Out of my way!
+
+<002> [1200] そろそろ帰艦しないと\n機体が持たないぞ。
+= Gotta get back to the\nship before my plane\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] エ～イ！！
+= Hiyaaah!!
+
+<006> [0701] もうダメー。\nそろそろ\n帰艦したいよー。
+= I can't take any more!\nI wanna go back\nto the ship...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<017> [0F02] キャー！！
+= Aaaah!!
+
+<018> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<019> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<020> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<021> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<022> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<023> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<024> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<025> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<026> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<027> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<028> [1705] 地獄にいきな。
+= Go to hell.
+
+<029> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<030> [1906] くらえ！
+= Eat this!
+
+<031> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<032> [0002] 前方で戦闘を確認。
+= Combat detected\nahead.
+
+<033> [0002] ゼントランディと\nメルトランディが\n戦っているようです。
+= Looks like Zentradi\nand Meltrandi are\nfighting each other.
+
+<034> [0007] おいキリュウ。
+= Hey, Kiryu.
+
+<035> [0007] あの機体は\nミスティーじゃ\nないのか？
+= Isn't that unit\nMisty's?
+
+<036> [0000] 間違いない。\nミスティーだ！
+= No doubt about it.\nIt's Misty!
+
+<037> [0004] この状況では\nメルトランの敗北は\n確実だな。
+= At this rate, the\nMeltran are sure\nto lose.
+
+<038> [0005] ちょうどいい機会だ。\n助けてやるか。
+= Perfect chance.\nLet's help 'em out.
+
+<039> [0006] おもしろそうだな。\n俺も賛成だ。
+= Sounds interesting.\nI'm in.
+
+<040> [0001] じゃあ\nみんなで助けに\n行っちゃおう！
+= Then let's all go\nhelp her!
+
+<041> [0002] ちょっと待って下さい。\nそんな勝手な・・・
+= Wait a minute!\nYou can't just...
+
+<042> [0001] あっ\nキリュウ！
+= Ah!\nKiryu!
+
+<043> [1007] あ～あ、\n行っちゃったよ。\nまったく。
+= Aaand he's gone.\nSheesh.
+
+<044> [0100] 待ってろよ\n今、助けに行くからな。
+= Hang on! I'm coming\nto help you.
+
+<045> [0401] 愛する人のために\n戦う男って素敵ね～。
+= A man fighting for\nthe one he loves...\nso dreamy~.
+
+<046> [0401] 私もピンチになったら\n助けてねぇ～\nライル～。
+= If I'm ever in a\npinch, save me too~,\nLyle~.
+
+<047> [0404] ・・・？\n（何で私なのだ・・・）
+= ...?\n(Why me...?)
+
+<048> [0504] キリュウのやつ・・・
+= That Kiryu...
+
+<049> [0504] ほっておくわけにも\nいかないか・・・。
+= Guess we can't just\nleave him alone...
+
+<050> [0607] キリュウのやつも\nしかたねーなー
+= Kiryu, you hopeless\nguy...
+
+<051> [0607] ありゃ\n完全にきてるぜ。
+= He's got it bad.
+
+<052> [0601] まっ\nいいんじゃない。
+= Well, isn't that\nnice?
+
+<053> [0607] そーかなー。
+= If you say so...
+
+<054> [0705] 行くぜ！
+= Let's go!
+
+<055> [0806] ガイ・ハーン\n発艦します。
+= Guy Hahn,\nlaunching.
+
+<056> [0915] なにっ？！
+= What?!
+
+<057> [0915] こんな時に\nマイクローンまで\n現れるとは・・・。
+= And now Micronians\nshow up, at a time\nlike this...
+
+<058> [0900] ミスティー！
+= Misty!
+
+<059> [0915] 誰だ？！
+= Who's there?!
+
+<060> [0915] キリュウ？\nキリュウなの？
+= Kiryu? Is that\nyou, Kiryu?
+
+<061> [0900] ミスティー・・・
+= Misty...
+
+<062> [0900] これより\n君達を援護する！
+= We're here to back\nyou up!
+
+<063> [0915] えっ？！\n私はあなたの\n敵なのよ。
+= What?! I'm your\nenemy!
+
+<064> [0915] なのに\nなぜ・・・？
+= So why...?
+
+<065> [0900] 気にするな。\n俺は君を敵だなんて\n思っちゃいないさ。
+= Don't worry. I never\nthought of you as\nan enemy.
+
+<066> [0915] キ、キリュウ・・・。
+= K-Kiryu...
+
+<067> [0A23] マイクローンだと！
+= Micronians?!
+
+<068> [0A23] かまわん。\nまとめて叩きつぶせ！
+= No matter. Crush\nthem all together!
+
+<069> [0B27] メルトランなど\n我々の敵ではない！
+= The Meltran are no\nmatch for us!
+
+<070> [0C2F] じゃまだ！
+= Out of my way!
+
+<071> [0D36] 沈んでもらう！\n覚悟しろ！！
+= You're going down!\nPrepare yourself!!
+
+<072> [0E15] ゼントランめ。\n調子にのるな！
+= Zentran! Don't get\ncocky!
+
+<073> [0F15] どうやら敵の\nエースパイロットが\nいるようだな。
+= It seems they have\nan ace pilot.
+
+<074> [0F15] 全員\n注意して戦え！
+= Everyone, fight\ncarefully!
+
+<075> [1000] みんなすまない。\n俺のために・・・。
+= Sorry, everyone.\nThis is all for me...
+
+<076> [1007] いいって、いいって。\n美人は大切にしないと\nバチが当たるからな。
+= Don't sweat it! Be\ngood to pretty girls\nor karma gets you.
+
+<077> [1001] あんた本当に\nそればっかりね。
+= Is that all you ever\nthink about?
+
+<078> [1005] いや、ケインに賛成だ。\n美人は大切にしろ\nという格言があったぞ。
+= Nah, Kane's right.\nThere's a saying:\n'Cherish beauties.'
+
+<079> [1006] くだらない話は\nやめてくれないか・・・\n疲るんだ。
+= Could you stop with\nthe nonsense...?\nIt's exhausting.
+
+<080> [1004] 同感だ・・。
+= Agreed...
+
+<081> [1004] とにかく、あの\nメルトランを助れば\nいいのだろ。
+= Anyway, we just need\nto save that Meltran,\nright?
+
+<082> [1000] すまない。
+= Thanks.
+
+<083> [1000] 全機散開し、各個\n敵を撃破する。\n俺に、続け！
+= All units, spread out\nand engage! Follow\nme!
+
+<084> [1123] もう少しで\n勝利を我が手に\nつかめたものを・・・。
+= Victory was almost\nin my grasp...
+
+<085> [1123] ぐわー！
+= Gwaaah!
+
+<086> [1227] デ・カルチャー
+= Deculture
+
+<087> [132F] デ・カルチャー
+= Deculture
+
+<088> [1436] デ・カルチャー
+= Deculture
+
+<089> [153D] デ・カルチャー
+= Deculture
+
+<090> [1615] くっ！\nダメージを\n受けすぎた。
+= Ngh! I've taken too\nmuch damage.
+
+<091> [0600] ミスティー。\nここは俺たちにまかせて\n戦線から離脱しろ。
+= Misty, leave this to\nus and get clear of\nthe battle.
+
+<092> [1615] いや！
+= No!
+
+<093> [1615] キリュウだけ\n戦わせるわけには\nいかない！
+= I can't let Kiryu\nfight alone!
+
+<094> [1700] ミスティー。\n大丈夫か？
+= Misty.\nAre you all right?
+
+<095> [1715] 私は大丈夫。
+= I'm fine.
+
+<096> [1715] これより私の部隊は\n撤退する。
+= My unit will now\nwithdraw.
+
+<097> [1700] 待つんだ\nミスティー！
+= Wait,\nMisty!
+
+<098> [1715] キリュウ・・・。\nありがとう・・・。
+= Kiryu...\nThank you...
+
+<099> [1700] ミスティー！
+= Misty!
+
+<100> [1707] や～い！\nふられてやんの。
+= Ha ha!\nYou got dumped!
+
+<101> [1707] おいキリュウ。\n何か失礼な事を\nしたんじゃないのか？！
+= Hey Kiryu, did you\ndo something rude\nto her?!
+
+<102> [1704] そういう問題では\n無いような気がするが。
+= I don't think that's\nthe issue here.
+
+<103> [1702] いつまでも\n長話してないで\n早く帰艦して下さい。
+= Stop chatting and\nreturn to the ship\nat once.
+
+<104> [1700] 了解。
+= Roger.
+
+<105> [1702] 帰艦後ホーンド隊は\n全員艦長の下へ\n出頭して下さい！
+= Upon return, Horned\nsquad will report to\nthe captain!
+
+<106> [1701] えー！\nそんな～！
+= Whaaat?!\nNo way~!
+
+<107> [1707] あ～あ・・・。
+= Aww, man...
+
+<108> [1705] キリュウ。\n後で\n飯、おごれよな・・・。
+= Kiryu.\nYou owe me dinner\nfor this...
+
+<109> [1700] ああ・・・。
+= Yeah...
+

@@ -1,0 +1,328 @@
+# 11_244000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵艦の全滅\n＊敗北条件\n　プロメテウス２破壊\n　キリュウ機破壊\n　敵ピケット艦の撤退\n　（右端への移動）
+= *Win: Sink all ships\n*Lose: P2 or Kiryu\n down, or pickets\n reach right edge
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] メルトランディーの\n偵察艦隊を補促。\nこれより追撃します。
+= Meltrandi recon fleet\nsighted. Commencing\npursuit.
+
+<055> [0002] ホーンド隊は\n発進スタンバイ。
+= Horned squad, stand\nby for launch.
+
+<056> [0100] 敵艦を逃すな。\n確実にしとめろ！\n逃すと後がやっかいだ。
+= Don't let them get\naway! If they do,\nwe're in trouble.
+
+<057> [0204] 敵の援護部隊を\nどう切り抜けるかが\nポイントだな。
+= The key is how we\nget through their\nescort units.
+
+<058> [0201] さっすが～！\nライルってば\n超かっこいい～！！
+= Wow, Lyle~! You're\nsuper cool~!!
+
+<059> [0307] みんなには悪いが\nターゲットは\n俺がいただく！
+= Sorry, everyone, but\nthat target's mine!
+
+<060> [0415] 偵察隊指令官から\n護衛部隊へ。
+= Recon commander to\nescort units.
+
+<061> [0415] 敵に発見された。\n退避行動をとりつつ\n撤退する！
+= We've been spotted!\nWithdrawing while\nevading!
+
+<062> [0618] 了解！\nこれより前方に展開し\n敵を食い止めてみます。
+= Roger! We'll deploy\nahead and hold them\noff.
+
+<063> [0518] クァドランロー隊は\n前進。\n敵の侵攻を食い止める。
+= Queadluun squad,\nadvance and hold back\nthe enemy.
+
+<064> [0518] ログレンロー隊は\n待機し、突破した敵を\n各個撃破せよ。
+= Loglen squad, stay\nback and pick off\nstragglers.
+
+<065> [0618] ヤック！\nデ・カルチャー！！
+= Yack!\nDeculture!!
+
+<066> [0A15] もうじき\n援護部隊が来る。\nそれまで耐えるぞ。
+= Support's coming soon.\nHold out until then.
+
+<067> [0B28] 援護に来た。\n後は我々にまかせ\n急ぎ後退しろ！
+= We'll cover you!\nLeave this to us and\nfall back, now!
+
+<068> [0C15] ミスティー指令！
+= Commander Misty!
+
+<069> [0D00] ミスティー指令？\nこの声・・・\nまさかミスティーか？！
+= Commander Misty? That\nvoice... Could it be\nMisty?!
+
+<070> [8E04] ミスティー？！
+= Misty?!
+
+<071> [8E04] キリュウは\nあのメルトランを\n知っているのか？
+= Kiryu, you know that\nMeltran?
+
+<072> [0F28] ここで、この前の借りも\nまとめて返してやる。\n覚悟！！
+= I'll repay you for\nlast time! Prepare\nyourself!
+
+<073> [0C28] 落ちろ！
+= Go down!
+
+<074> [0D00] ミスティー！\nやめるんだっ！！
+= Misty!\nStop it!!
+
+<075> [1D28] お前に指図される\n覚えはない！
+= I don't take orders\nfrom you!
+
+<076> [0E28] なぜだ！\nなぜ勝てない！
+= Why?! Why can't\nI win?!
+
+<077> [0E28] 奴らの「文化」とは\n兵器としての価値は\nなかったはず・・・？
+= Their 'culture' had\nno value as a weapon\n...didn't it?
+
+<078> [0F00] ミスティー・・・
+= Misty...
+
+<079> [0F00] なぜ君が\nメルトランディー\nなんかに。
+= Why did you join the\nMeltrandi?
+
+<080> [0F00] なぜ？\nなぜ戦うんだ！
+= Why?\nWhy are you fighting?!
+
+<081> [0F28] ？\nまさかキリュウ？
+= ?\nCould it be... Kiryu?
+
+<082> [0F00] そうだ\n俺だよ！！
+= That's right,\nit's me!!
+
+<083> [0F28] キリュウ・・・
+= Kiryu...
+
+<084> [0F00] 俺たちが戦って\nなんになるんだ。\nやめろミスティー！
+= What good does it do\nfor us to fight? Stop\nit, Misty!
+
+<085> [0F00] 無意味な戦いなんか\nもうやめるんだ！
+= Stop this pointless\nfighting already!
+
+<086> [0F28] 無意味などでは無い。
+= It is not pointless.
+
+<087> [0F28] 私は戦士。誇りある\nメルトランディーの\n兵士！
+= I am a warrior. A\nproud soldier of the\nMeltrandi!
+
+<088> [0F28] 戦う事が\n存在の証。
+= Fighting is the proof\nof my existence.
+
+<089> [0F00] ミスティー！
+= Misty!
+
+<090> [0F28] この借りは\nいつか返してやる！
+= I'll repay this debt\nsomeday!
+
+<091> [0F00] 待てミスティー。\n待ってくれ！
+= Wait, Misty.\nPlease wait!
+
+<092> [1002] 作戦終了。
+= Operation complete.
+
+<093> [1002] バルキリー隊は\n生存者の救出後\n帰還して下さい。
+= Valkyrie squads,\nrescue survivors,\nthen return to base.
+
+<094> [1004] メルトランに\n知っている奴が\nいるのか？
+= You know someone among\nthe Meltran?
+
+<095> [1000] ああ。\n街で会った事がある。
+= Yeah. I met her once\nin town.
+
+<096> [1000] 基地でも会ったが\nまさかメルトランとは\n思わなかった。
+= Saw her at base too.\nNever dreamed she\nwas a Meltran.
+
+<097> [1006] マイクローン装置で\n体を小さくして\n潜入していたのだろう。
+= She must've used a\nmicronizer to sneak\nin.
+
+<098> [1004] おそらく\n我々に負けた事で
+= Losing to us\nprobably...
+
+<099> [1004] エースとしての彼女の\nプライドが\n傷ついたのだ。
+= ...wounded her pride\nas an ace.
+
+<100> [1000] 文化の素晴らしさを\n教える事ができれば、
+= If only we could show\nher how wonderful\nculture is...
+
+<101> [1000] 戦ったりせずに\n仲間になれるのにな。
+= ...we could be friends\ninstead of fighting.
+
+<102> [1007] それって\n美人か？
+= So, is she a babe?
+
+<103> [1001] そういう\n問題じゃないでしょ！
+= That's not the point!
+
+<104> [1005] いや、\n大事な問題だ。
+= No, it's a very\nimportant point.
+
+<105> [1001] ・・・。
+= ...
+
+<106> [1000] とにかく\n早く戦いが終るように\nがんばるしかないな。
+= Anyway, we just have\nto do our best to end\nthis war soon.
+

@@ -1,0 +1,193 @@
+# 08_178800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　ゲラン機の破壊\n＊敗北条件\n　プロメテウス２破壊\n　ＮＰＣ全滅
+= *Win: Down Geran\n*Lose:\n Prometheus 2 lost\n All allies lost
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] エ～イ！！
+= Hiyaaah!!
+
+<006> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<017> [0F02] キャー！！
+= Aaaah!!
+
+<018> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<019> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<020> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<021> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<022> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<023> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<024> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<025> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<026> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<027> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<028> [1705] 地獄にいきな。
+= Go to hell.
+
+<029> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<030> [1906] くらえ！
+= Eat this!
+
+<031> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<032> [001F] 第５４防空\nデストロイド中隊より\nプロメテウス２へ。
+= 54th Air Defense\nDestroid Company to\nPrometheus 2.
+
+<033> [001F] 現在ゼントラーディの\n攻撃を受けている。\n至急、来援を請う。
+= We're under Zentradi\nattack! Requesting\nurgent support!
+
+<034> [0102] こちら\nプロメテウス２。\n了解！
+= This is Prometheus 2.\nRoger!
+
+<035> [0102] ホーンド隊を\n先行させます。
+= We're sending the\nHorned squad ahead.
+
+<036> [0100] ホーンド中隊\n全機発艦します！
+= Horned Company,\nall units launching!
+
+<037> [0000] バルキリー各隊へ。\nこれより友軍を\n支援する。
+= All Valkyrie squads,\nwe're moving to\nsupport our allies.
+
+<038> [0000] ゼントラーディに\n挟み込まれないように\n注意しろ！
+= Watch out! Don't let\nthe Zentradi\nflank us!
+
+<039> [0201] 行くわよ～！！
+= Here I goooo~!!
+
+<040> [0304] ライル、出る。
+= Lyle, launching.
+
+<041> [0405] ゼントランごとき\n叩きつぶして\nやるぜ！！
+= I'll smash these\nZentran punks!!
+
+<042> [0515] これ以上の\n侵攻を許すな！\n撃ちまくれ！！
+= Don't let them advance\nany further! Fire at\nwill!!
+
+<043> [061A] 絶対に\n持ちこたえて\nみせるぞ！
+= We'll hold out,\nno matter what!
+
+<044> [0739] 地上部隊は\n基地を攻撃しろ。
+= Ground forces,\nattack the base.
+
+<045> [0739] 残りは私に続いて\n敵の増援部隊を\n迎撃する！
+= The rest, follow me\nand intercept their\nreinforcements!
+
+<046> [0739] マイクローンどもの\n基地をつぶせ！
+= Crush the\nMicronians' base!
+
+<047> [0739] 我々にはむかう事の\n無意味さを\n教えてくれるわ！
+= I'll show you how\nfutile it is to\ndefy us!
+
+<048> [0800] なぜここに統合軍の\n基地がある事に\n奴らは気づいたんだ？
+= How did they find out\nthere's a U.N. base\nhere?
+
+<049> [1806] 分からん。
+= No idea.
+
+<050> [1806] どちらにしても\n敵を都市に近づけ\nさせない事が先決だ。
+= Either way, first we\nkeep the enemy away\nfrom the city.
+
+<051> [0939] マイクローンなんぞ\n血祭にしてくれるわ！
+= I'll make a bloody\nexample of these\nMicronians!
+
+<052> [0A1F] 意地でも都市は\n守ってみせるぞ！
+= We'll protect the\ncity if it kills us!
+
+<053> [0B24] デ・カルチャー！！
+= Deculture!!
+
+<054> [101F] くそ！\nここまでか！！
+= Damn!\nIs this the end?!
+
+<055> [1239] マイクローンめ。\nなかなか\nやるではないか！
+= Curse you,\nMicronians! Not bad\nat all!
+
+<056> [1339] しぶとい奴らめ。\n息の根を止めてやる。
+= Stubborn pests.\nI'll finish you off\nmyself.
+
+<057> [1439] デ・カルチャー！\nマイクローンごときが\nこの私を倒すとは。
+= Deculture! Defeated\nby mere Micronians?!
+
+<058> [1439] この借りは必ず返す。\n覚えておれよ。\n脱出！
+= I'll pay you back for\nthis. Remember that!\nEjecting!
+
+<059> [153A] ゲラン様を回収。\nこれより全軍撤退！
+= Lord Geran recovered!\nAll forces, withdraw!
+
+<060> [1602] 作戦終了。\nバルキリー隊は生存者の\n救出にあたって下さい。
+= Operation complete.\nValkyries, please\nrescue survivors.
+
+<061> [1700] 了解！
+= Roger!
+

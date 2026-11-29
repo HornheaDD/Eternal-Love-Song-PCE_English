@@ -1,0 +1,421 @@
+# 18_296800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n＊敗北条件\n　プロメテウス２破壊
+= *Win:\n Destroy all enemies\n*Lose:\n Prometheus 2 lost
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] 戦闘宙域に突入。
+= Entering the combat\nzone.
+
+<055> [0002] 両翼から\n敵に挟撃されないよう\n充分注意して下さい。
+= Be careful not to get\ncaught in a pincer\nfrom both flanks.
+
+<056> [0000] 了解！
+= Roger!
+
+<057> [0100] 先にゼントランと\nメルトランを戦わせ、
+= Let the Zentran and\nMeltran fight first,
+
+<058> [0100] 消耗したところを\n一気に叩くのが\nもっとも安全策だな。
+= then hit them hard\nonce they're worn\nout. That's safest.
+
+<059> [0203] 慎重に戦わないと\nいたずらに戦力を\n消耗する事になるわね。
+= If we don't fight\ncarefully, we'll\nwaste our strength.
+
+<060> [0301] 敵に挟まれないように\nしなくっちゃね。
+= Gotta make sure we\ndon't get sandwiched!
+
+<061> [0407] 過剰勤務ばっかりじゃ\n身がもたないよなぁ～。\nまあ、しょうがないか。
+= All this overtime'll\nkill me~. Oh well,\nnothing I can do.
+
+<062> [0505] 敵のヤロー！\n飯を食う暇ぐらい\nくれてもいいだろう！
+= Damn them! At least\ngive me time to eat!
+
+<063> [0505] 奴らに飯の恨みの\n恐ろしさを\nたっぷりと教えてやる！
+= I'll teach 'em how\nscary a man denied\nhis meal can be!
+
+<064> [0606] おそらく\nこれがメルトランとの\n最終戦になるな・・・。
+= This'll probably be\nour final battle with\nthe Meltran...
+
+<065> [0715] まともに\nやり合ったんじゃ\nこっちがもたねぇ。
+= Fight 'em head-on\nand we won't last.
+
+<066> [0715] 頭を使って戦わんと\n生き残れねぇな。
+= Gotta use our heads\nif we wanna survive.
+
+<067> [0815] こっちに\n来るんじゃねぇー！
+= Stay away from me!
+
+<068> [0C26] メルトランの残存兵力は\nたいした事はない！\n一気に叩きつぶせ！
+= The Meltran remnants\nare nothing! Crush\nthem all at once!
+
+<069> [0C26] ついでに、あの目障りな\nマイクローンも\n叩きつぶしてしまえ！
+= And while you're at\nit, crush those\npesky Micronians!
+
+<070> [0D26] ええい！\n他の者は何をやってる！\n敵の侵攻を許すな！
+= Blast! What are the\nothers doing? Don't\nlet them advance!
+
+<071> [0E26] これだけ圧倒的な\n戦力差があったのに\nそんなバカな・・・。
+= With such superior\nnumbers... This\ncan't be...
+
+<072> [0F26] えーい！\n一体いつまで\n手こずっておるのだ！
+= Blast it! How long\nwill this drag on?!
+
+<073> [0F26] 早く敵を破壊しろ！
+= Destroy them, now!
+
+<074> [102B] こちらの戦力の方が\n圧倒的に多い。\nこの戦いはもらった！
+= We vastly outnumber\nthem. This battle\nis ours!
+
+<075> [1130] 宇宙のチリに\nしてやる！
+= I'll turn you into\nspace dust!
+
+<076> [122B] もう少しで\n勝てたものを・・・\nぐわー！！
+= Victory was so\nclose... Gwaaah!!
+
+<077> [1435] この戦いは\n我々が勝つ！\nあきらめるんだな。
+= We will win this\nbattle! Give up.
+
+<078> [1535] デ・カルチャー！
+= Deculture!
+
+<079> [1758] ジグノーミュール隊は\n敵の侵攻を食い止め\n時間をかせぐのです。
+= Zignomule squad, hold\nback the enemy and\nbuy us time.
+
+<080> [1758] 各機は\nできるだけ集結し\n戦力強化を図りなさい
+= All units, regroup\nas much as possible\nand consolidate.
+
+<081> [----] ⑦サー！
+= ⑦Sir!
+
+<082> [884F] サッ、エセケス！
+= Sa, esekes!
+
+<083> [1858] 今の兵力では\nこの数の敵は倒せまい。
+= With our current\nforces, we can't beat\nthis many.
+
+<084> [1858] そろそろ\n潮時のようだな・・・
+= It seems it's\nabout time...
+
+<085> [1958] ついに敵の部隊が\nここまで到達するように\nなったか・・・
+= So the enemy has\nreached us at last...
+
+<086> [1A58] もうそろそろ\n限界だな・・・。
+= We're nearly at\nour limit...
+
+<087> [1B58] 撤退します！\n全軍フォールド準備を\n急ぎなさい。
+= We're withdrawing!\nAll forces, prepare\nto fold at once.
+
+<088> [1C46] これ以上\n先へは進ませない！
+= You'll go no\nfurther!
+
+<089> [1D4F] 苦しい戦いになるが\nここで負けるわけには\nいかない。
+= It'll be a hard\nfight, but we can't\nlose here.
+
+<090> [1E46] もうここまでか・・・。\nデ・カルチャー！！
+= Is this the end...?\nDeculture!!
+
+<091> [2002] ブリタイ指令より\n通信がありました。
+= We've received a\ntransmission from\nCommander Britai.
+
+<092> [2002] どうやら\nこちらへ友軍が\n向かっているようです。
+= It seems friendly\nforces are heading\nour way.
+
+<093> [2105] そいつは心強い。\nこの戦い\n勝てそうだぜ！
+= That's reassuring!\nWe might just win\nthis!
+
+<094> [2200] よし！\n援軍が着くまで\n持ちこたえるぞ！！
+= All right! Hold out\nuntil reinforcements\nget here!!
+
+<095> [2108] レッドホーン中隊より\nプロメテウス２へ。
+= Red Horn Company to\nPrometheus 2.
+
+<096> [2108] これより旗艦を\n援護する。
+= Moving to support\nthe flagship.
+
+<097> [2102] 了解。
+= Roger.
+
+<098> [A100] マリア中尉と\nロット中尉と言えば
+= Lt. Maria and Lt.\nLott... aren't they
+
+<099> [A100] １年前の戦争の\n英雄じゃないか？！\nこれは心強いな。
+= the heroes of the war\na year ago?! That's\nreassuring.
+
+<100> [A207] こいつはスゲー仲間が\n現れたぜ！
+= Now these are some\nawesome new pals!
+
+<101> [A302] これから２人は\nホーンド中隊へ\n配属されます。
+= The two of them will\nbe assigned to Horned\nCompany.
+
+<102> [A408] というわけで\nよろしくね\nキリュウさん。
+= So, nice to meet\nyou, Kiryu.
+
+<103> [A508] というわけで\nよろしくね
+= So, nice to meet you.
+
+<104> [A509] 俺は超天才パイロットの\nロットだ。
+= I'm Lott, the super\ngenius pilot.
+
+<105> [A700] こちらこそ\nよろしく頼む。
+= The pleasure's mine.
+
+<106> [A801] ロット中尉は自称\n超天才パイロット\nだって言うから、
+= Lt. Lott calls\nhimself a super\ngenius pilot,
+
+<107> [A801] ケインよりもスゴイって\n事になるわね！
+= so that makes him\nbetter than Kane!
+
+<108> [A907] なに～！
+= Whaaat~!
+
+<109> [A907] じゃ、今度から俺は\n超々天才としよう。
+= Then from now on, I'm\na super-duper genius.
+
+<110> [0008] いくわよ、ロット！
+= Let's go, Lott!
+
+<111> [0109] ＯＫ！
+= OK!
+
+<112> [2209] なんか最近ずっと\nマリアの尻に\n敷かれているなぁ。
+= Lately Maria's really\nbeen wearing the\npants...
+
+<113> [2208] 何か言った？
+= Did you say\nsomething?
+
+<114> [2209] い、いや\nマリアは、美人で\n素敵だって言っただけ。
+= N-no, I just said\nMaria's gorgeous\nand wonderful.
+
+<115> [2208] ふーん。\nありがと。
+= Hmm.\nThanks.
+
+<116> [2658] 全軍に告ぐ。
+= Attention, all forces.
+
+<117> [2658] これより我が軍は\nこの星域より\n全面撤退をする。
+= We are now making a\nfull withdrawal from\nthis star system.
+
+<118> [2658] 全軍フォールド準備を\n急げ！
+= All forces, prepare\nto fold at once!
+
+<119> [B626] くっくっく。\nメルトランが逃げるか。
+= Heh heh heh. The\nMeltran are running?
+
+<120> [B626] 作戦は成功だ。\n全軍撤退！
+= The operation\nsucceeded. All\nforces, withdraw!
+
+<121> [2502] 敵が撤退していきます。\nバルキリー隊は生存者の\n救助を急いで下さい。
+= The enemy is pulling\nback. Valkyries,\nrescue survivors!
+
+<122> [2500] やっと終わったか。
+= Finally over, huh.
+
+<123> [2503] これで\n残るはゼントランのみと\nなったわね。
+= That leaves only the\nZentran.
+
+<124> [2505] 新しい仲間が\n入った事だし
+= Since we've got some\nnew friends,
+
+<125> [2505] さっそく\n歓迎パーティーでも\nやろうぜ。
+= let's throw a welcome\nparty right away!
+
+<126> [2702] 作戦終了。
+= Operation complete.
+
+<127> [2702] バルキリー隊は\n生存者の救助に\nあたって下さい。
+= Valkyrie squads,\nplease rescue\nsurvivors.
+
+<128> [2700] あれだけの敵を\nよく倒したもんだな。
+= Can't believe we beat\nso many of them.
+
+<129> [2703] これで\nメルトランディーは\n撤退するはずだわ。
+= Now the Meltrandi\nshould withdraw.
+
+<130> [2706] だがこっちの損害も\n決して小さいとは\n言えないな。
+= But our own losses\nweren't exactly small,\neither.
+
+<131> [2705] だけど嬉しい事に\n新しい仲間が入ったぜ！
+= But the good news is,\nwe've got new pals!
+
+<132> [2705] さっそく\n歓迎パーティーでも\nやろうぜ。
+= let's throw a welcome\nparty right away!
+
+<133> [2702] さんせーい！
+= Yaaay, I'm in!
+
+<134> [2708] それじゃ\nみなさんヨロシクね。
+= Well then, nice to\nmeet you all.
+
+<135> [2707] やった～！\n美人は大歓迎だ！
+= Yahoo~! Beauties\nare always welcome!
+
+<136> [2709] この超天才パイロット\nロット・シーンも\n忘れないでくれよ。
+= Don't forget about me,\nsuper genius pilot\nLott Sheen!
+
+<137> [2707] 忘れたよ・・・。
+= Already forgot...
+

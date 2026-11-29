@@ -1,0 +1,313 @@
+# 23_2E3800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　ジンナ艦破壊\n＊敗北条件\n　プロメテウス２破壊\n　ターンオーバー\n＊ターン制限\n　１０ターン
+= *Win:\n Sink Jinna's ship\n*Lose:\n Prometheus 2 lost\n Turn limit reached\n*Turn Limit: 10
+
+<001> [0000] くっ！
+= Ngh!
+
+<002> [0100] そこか！
+= There you are!
+
+<003> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<004> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<005> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<006> [0501] ありゃりゃ？
+= Huh? Uh-oh...
+
+<007> [0601] エ～イ！！
+= Hiyaaah!!
+
+<008> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<009> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<010> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<011> [0A02] 敵接近！\n各砲塔、迎撃せよ！
+= Enemy approaching!\nAll turrets, engage!
+
+<012> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<013> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<014> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<015> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<016> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<017> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<018> [0E02] このままでは・・・
+= At this rate...
+
+<019> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<020> [0F02] キャー！！
+= Aaaah!!
+
+<021> [0C04] くっ！
+= Ngh!
+
+<022> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<023> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<024> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<025> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<026> [1107] この天才ケイン様に\nケンカを売るとは\nいい度胸だ！
+= You dare challenge\nthe genius Kane?\nYou've got guts!
+
+<027> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<028> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<029> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<030> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<031> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<032> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<033> [1605] テメー\n俺にうらみでも\nあんのか！！
+= You bastard!\nGot some kinda grudge\nagainst me?!
+
+<034> [1705] 地獄にいきな。
+= Go to hell.
+
+<035> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<036> [1806] むぅ！
+= Hmph!
+
+<037> [1906] くらえ！
+= Eat this!
+
+<038> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<039> [1A03] ゴメンね。
+= Sorry about that!
+
+<040> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<041> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<042> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<043> [1E09] げっ！\nしまった！！
+= Gah!\nDamn it!!
+
+<044> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<045> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<046> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<047> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<048> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<049> [2208] あっ！？
+= Huh?!
+
+<050> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<051> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<052> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<053> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<054> [0002] 敵艦隊の一部が\nこちらに\n突撃して来ます。
+= Part of the enemy\nfleet is charging\nat us!
+
+<055> [0002] デストロイド隊\nホーンド中隊は\n至急迎撃準備！
+= Destroid units and\nHorned Company,\nprepare to intercept!
+
+<056> [0000] ホーンド・リーダー\n了解！
+= Horned Leader,\nroger!
+
+<057> [0100] こいつらを倒せば\nカムジン艦は\n目の前だ！
+= Beat these guys and\nKamjin's ship is right\nin front of us!
+
+<058> [0204] クリムゾの次は\nジンナか・・・。
+= After Crimzo comes\nJinna, huh...
+
+<059> [0204] カムジン本人が\n出撃してこない理由が\n気になる・・・。
+= It bothers me that\nKamjin himself hasn't\nsortied...
+
+<060> [0308] コミリア・マリア・\nファリーナ・ジーナス、\n出撃します！
+= Komilia Maria Fallyna\nJenius, launching!
+
+<061> [0415] 突破させてもらうぜ！
+= We're breaking\nthrough!
+
+<062> [051C] 左舷！\n弾幕が薄いぞ！もっと\n集中的に射撃しろ！
+= Port side! Your\nbarrage is too thin!\nConcentrate fire!
+
+<063> [064B] この艦には\n大型の主砲を\n搭載している。
+= This ship carries a\nlarge main cannon.
+
+<064> [064B] エネルギーの充填さえ\n終了すれば\nこちらの勝ちだ。
+= Once it finishes\ncharging, victory\nis ours.
+
+<065> [064B] それまで他の部隊は\n私の艦を援護しろ！
+= Until then, all other\nunits, cover my ship!
+
+<066> [0723] 奴らをジンナ様の\n艦に近づけるな！
+= Keep them away from\nLord Jinna's ship!
+
+<067> [082C] 死んでもらうぜ
+= Time to die.
+
+<068> [0935] マイクローン程度\n主砲など撃つ前に\n我々が倒してみせる。
+= We'll beat these\nMicronians before the\ncannon even fires.
+
+<069> [0A02] ジンナ艦の\nエネルギー反応が\n急激に上昇しています。
+= Energy readings on\nJinna's ship are\nrising sharply!
+
+<070> [0A02] 各機\n充分に注意して下さい。
+= All units, please be\ncareful.
+
+<071> [004C] エネルギー充填\n７５％！
+= Energy charge at\n75%!
+
+<072> [----] 安全弁解除
+= Safety valve released.
+
+<073> [0C15] ここで我々がやられて\nしまっては・・・
+= If we fall here...
+
+<074> [0C15] ・・・うわー！！
+= ...Waaagh!!
+
+<075> [014C] エネルギー充填\n８０％！
+= Energy charge at\n80%!
+
+<076> [014B] よし！\nプロメテウス２に\n目標をセットしろ！
+= Good! Target\nPrometheus 2!
+
+<077> [024C] エネルギー充填\n９０％！\n目標をロックオン
+= Energy charge at\n90%! Target locked\non.
+
+<078> [0B4B] フフフ．．．\nプロメテウス２\nもう逃げられはしない。
+= Heh heh heh...\nPrometheus 2, there's\nno escape now.
+
+<079> [0B4C] エネルギー充填\n９５％！
+= Energy charge at\n95%!
+
+<080> [0B4B] 最終確認を急げ！
+= Hurry the final\nchecks!
+
+<081> [0B4C] エスケス！\n{0E}{4C}エネルギー充填\n終了まで\nあと少しです。
+= Esekes!\n{0E}{4C}Charge is almost\ncomplete.
+
+<082> [0E4B] クックック・・・\nこの勝負、\nもらったな！
+= Heh heh heh...\nThis fight is mine!
+
+<083> [0F02] 時間がありません！\n急いでジンナ艦を\n沈めて下さい。
+= No time left! Sink\nJinna's ship now!
+
+<084> [1F00] 最後の攻撃だ！\n必ずジンナ艦を\n撃沈するんだ！！
+= This is our last\nattack! Sink Jinna's\nship, no matter what!!
+
+<085> [1023] グワー！！
+= Gwaaah!!
+
+<086> [1235] ヤック！\nデ・カルチャー！！
+= Yack!\nDeculture!!
+
+<087> [144C] エネルギー充填終了！\nいつでも発進できます。
+= Energy charge\ncomplete! Ready to\nfire at any time.
+
+<088> [144B] そうか。\nマイクローンめ、\n覚悟しろ！
+= Excellent. Prepare\nyourselves,\nMicronians!
+
+<089> [144B] 主砲発射！！
+= Fire the main\ncannon!!
+
+<090> [154B] あと少しで主砲が\n発射できたのに・・・。\n脱出！！
+= The cannon was so\nclose to firing...\nEjecting!!
+
+<091> [1602] 敵艦隊を排除。\nカムジン艦への\nコースが開けました。
+= Enemy fleet cleared.\nThe path to Kamjin's\nship is open.
+
+<092> [1700] カムジンめ、\n待っていろ！\n必ず倒してやる。
+= Kamjin, just you\nwait! I'll take you\ndown!
+
+<093> [1804] 熱くなるな。\n我々の任務は\n通信機の奪取だ。
+= Don't get worked up.\nOur job is to seize\nthe comm device.
+
+<094> [1804] 無理にカムジンを\n倒す必要はない。
+= We don't need to\nforce a fight with\nKamjin.
+
+<095> [1905] しかし結局は倒さないと\n奪えはしないと\n思うが・・・。
+= But we'll probably\nhave to beat him to\nget it anyway...
+
+<096> [1A01] でも\nさっきは危なかったね。
+= But that was close\nearlier.
+
+<097> [1A01] あんなビームを\nくらったら\n一発であの世行きだわ。
+= Get hit by a beam\nlike that, and it's\none-way to heaven!
+
+<098> [1B07] いくら俺でも\nあれは\nよけられないからな。
+= Even I couldn't\ndodge that one.
+
+<099> [1C09] そりゃそーだ。
+= Well, duh.
+
+<100> [1D08] あなただって\n同じでしょ。
+= Same goes for you.
+
+<101> [1E03] あの～、\nケンカは\nやめませんか。
+= Um... could you two\nstop fighting?
+

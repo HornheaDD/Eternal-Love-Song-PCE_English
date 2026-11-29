@@ -1,0 +1,25 @@
+# block 13_2547FE_scene @0x2547FE-0x2548CC  kind=scene  messages=7  bytes=206  end-marker=0000
+# Format: <index> [header] Japanese text   ->  translation goes on the "=" line below it.
+# \n = line break (FF 00). {XX}{YY} = speaker/header bytes; keep them.
+
+<000> [0000] 長話してないで\n早く帰艦して下さい。
+= 
+
+<001> [1700] 了解。
+= 
+
+<002> [1702] 帰艦後ホーンド隊は\n全員艦長の下へ\n出頭して下さい！
+= 
+
+<003> [1701] えー！\nそんな～！
+= 
+
+<004> [1707] あ～あ・・・。
+= 
+
+<005> [1705] キリュウ。\n後で\n飯、おごれよな・・・。
+= 
+
+<006> [1700] ああ・・・。
+= 
+

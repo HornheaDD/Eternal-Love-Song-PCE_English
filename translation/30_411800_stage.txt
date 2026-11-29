@@ -1,0 +1,442 @@
+# 30_411800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　プロメテウス２突破\n　（右端への移動）\n＊敗北条件\n　プロメテウス２破壊\n　キリュウ機破壊\n　ミスティー機破壊
+= *Win:\n P2 breaks through\n (to right edge)\n*Lose:\n Prometheus 2 lost\n Kiryu or Misty\n downed
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<003> [0300] くそ。やられた！\nうわぁぁぁぁ！
+= Damn, I'm hit!\nWaaaaagh!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] もう、やめようよ！
+= Please, let's stop\nthis!
+
+<006> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [2189] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<017> [0F02] キャー！！
+= Aaaah!!
+
+<018> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<019> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<020> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<021> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<022> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<023> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<024> [1705] 地獄にいきな。
+= Go to hell.
+
+<025> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<026> [1906] 目標ロック
+= Target locked.
+
+<027> [----] 発射
+= Fire!
+
+<028> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<029> [1A03] ゴメンね。
+= Sorry about that!
+
+<030> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<031> [1C03] きゃぁぁぁぁぁぁ！！
+= Kyaaaaaaah!!
+
+<032> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<033> [1E09] 逃すかよ！
+= You're not getting\naway!
+
+<034> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<035> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<036> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<037> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<038> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<039> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<040> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<041> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<042> [0002] オペレーション・\nミンメイ発動。
+= Operation Minmay,\ncommence!
+
+<043> [0130] ・・・！？
+= ...?!
+
+<044> [023E] 何だ！この音は！？
+= What is this sound?!
+
+<045> [0347] マイクローンの\n音波兵器か？！
+= A Micronian sonic\nweapon?!
+
+<046> [0437] なぜ敵の通信が\n割り込んでくるんだ？！
+= Why is the enemy\nbreaking into our\ncomms?!
+
+<047> [0550] うわー！
+= Waaagh!
+
+<048> [0629] なぜか不思議な\n気がする・・・。
+= For some reason,\nit feels strange...
+
+<049> [0715] これで敵は混乱を\n起こすはずだ。
+= This should throw\nthe enemy into chaos.
+
+<050> [0715] その間に\n対ブラド用に開発した
+= Meanwhile, send the\nunits armed with the
+
+<051> [0715] 重力子キャノンの\n搭載機をブラド艦へ\n突入させるのだ！
+= anti-Bodolzaa graviton\ncannons into\nBodolzaa's ship!
+
+<052> [0802] キリュウ機と\nミスティー機に
+= Kiryu's and Misty's\nunits
+
+<053> [0802] 重力子キャノンを\n搭載しました。
+= have been fitted with\ngraviton cannons.
+
+<054> [0802] ブラド戦の前には\n通信で使用方法を\n教えます。
+= We'll radio how to use\nthem before the fight\nwith Bodolzaa.
+
+<055> [0802] あなた達２機は\n敵、防衛ラインを突破。
+= You two must break\nthrough the enemy's\ndefense line
+
+<056> [0802] ブラド艦に\n取りついて下さい。
+= and latch onto\nBodolzaa's ship.
+
+<057> [0800] 了解！
+= Roger!
+
+<058> [0803] 了解！
+= Roger!
+
+<059> [0100] とにかく真っ直ぐに\n突っ切るぞ！
+= We'll just charge\nstraight through!
+
+<060> [0100] ミスティー、\nついて来い！
+= Misty, follow me!
+
+<061> [0103] はい。
+= Right.
+
+<062> [0203] これが\nミンメイの歌・・・。
+= So this is Minmay's\nsong...
+
+<063> [0203] ゼントランが\n混乱しているわ。
+= The Zentran are in\nchaos.
+
+<064> [0307] さすがにブラド艦は\nでけ～！\nビックリもんだぜ！
+= Bodolzaa's ship is\nhuuuge! What a\nshocker!
+
+<065> [0301] あの中枢まで\nキリュウと\nミスティーを送るのよ！
+= We have to get Kiryu\nand Misty to its\ncore!
+
+<066> [0307] ＯＫ！
+= OK!
+
+<067> [0405] とうとう決戦だな。\nこの俺の全力を\n尽くすぜ！
+= The final showdown!\nI'll give it\neverything I've got!
+
+<068> [0506] ガイ・ハーン\n発艦します。
+= Guy Hahn,\nlaunching.
+
+<069> [0608] リーダーとミスティーを\n援護します。
+= Covering the leader\nand Misty.
+
+<070> [0709] ミンメイ・アタックの\nおかげで、敵が完全に\n力を出せないようだ。
+= The Minmay Attack's\nkeeping the enemy\nfrom full strength.
+
+<071> [0709] 叩くなら今だ！
+= Now's the time to\nstrike!
+
+<072> [0815] ブラド艦中枢までの\n突破口を開く。\n前進！
+= We'll open a path to\nthe core of Bodolzaa's\nship. Advance!
+
+<073> [0926] 私は第３６遊撃大隊\n指令官の\nライル・クレイズだ。
+= I am Lyle Crays,\ncommander of the\n36th Strike Battalion.
+
+<074> [0900] ライル？\nライルか！？
+= Lyle? Is that you,\nLyle?!
+
+<075> [0903] 一体どこから・・・？
+= Where did he come\nfrom...?
+
+<076> [093E] な、なんだ？！\n通信に割込んできたぞ！
+= Wh-what?! Someone's\nbreaking into our\ncomms!
+
+<077> [0926] これが\nプロトカルチャーの持つ\n「歌」というものだ！
+= This is what the\nProtoculture call\n'song'!
+
+<078> [0926] 今、お前達は文化を\n滅ぼそうとしている。
+= Right now, you are\ntrying to destroy\nculture.
+
+<079> [0926] しかし、文化を\n失ってもよいのか？
+= But can you truly\nbear to lose it?
+
+<080> [0926] 我々ゼントランは\nもとはマイクローンと\n同じ種族だった。
+= We Zentran were once\nthe same race as the\nMicronians.
+
+<081> [0926] プロトカルチャーは\n遺伝子操作によって\n我々から心を奪い
+= The Protoculture took\nour hearts through\ngene engineering
+
+<082> [0926] 我々戦闘種族を\n作り上げた。
+= and made us into a\nwarrior race.
+
+<083> [0926] そして我々は\n文化を知らないまま\n戦う事だけを続けた。
+= And so we fought on,\nnever knowing\nculture.
+
+<084> [0926] だが今、我々にやっと\n文化を手に入れる\nチャンスがおとずれた！
+= But now, at last, we\nhave a chance to gain\nculture!
+
+<085> [0926] これを\n逃してはならない！
+= We must not let it\nslip away!
+
+<086> [0926] 志を同じくする者達よ。
+= All who share this\nresolve!
+
+<087> [0926] 我々は今こそ立上がり\n共に\nボドル・ブラドを倒し
+= Rise up now, and\ntogether let us\ndefeat Bodolzaa,
+
+<088> [0926] 文化を！\nいや心を\nこの手に取り戻すのだ！
+= and reclaim culture!\nNo, reclaim our\nhearts!
+
+<089> [0A29] ヤック！\nデ・カルチャー！
+= Yack!\nDeculture!
+
+<090> [0D29] 歌を聞くとなぜか\n懐かしい気がする！
+= Hearing the song...\nsomehow I feel\nnostalgic!
+
+<091> [0D29] ライルとそして文化を\n信じて、
+= Believing in Lyle\nand in culture,
+
+<092> [0D29] 俺は\nプロトカルチャーと共に\n戦うぞ！
+= I will fight with\nthe Protoculture!
+
+<093> [0C29] 俺もだ！！
+= Me too!!
+
+<094> [0E29] 俺達も一緒に\n戦わせてくれ！
+= Let us fight with\nyou too!
+
+<095> [0F15] ライル君のおかげで\nとうとう文化に\n目覚めてくれたか。
+= Thanks to Lyle, they\nhave finally awakened\nto culture.
+
+<096> [0102] このまま一気に\nゼントラーディ軍を\n突き抜けます。
+= We'll punch straight\nthrough the Zentradi\nforces!
+
+<097> [0F01] ライルが戻って来た！\nやったぁぁぁ！！
+= Lyle's come back!\nYaaaaay!!
+
+<098> [1029] 文化は滅ぼさせないぞ！\n死すべきは\nボドル・ブラドだ！
+= Culture won't die!\nIt's Bodolzaa\nwho must die!
+
+<099> [1129] ブラドを倒し\n再び文化を\n我々のものとするのだ！
+= Defeat Bodolzaa, and\nmake culture ours\nonce more!
+
+<100> [123E] 裏切り者は\n生かしておかん。\n覚悟しろ！
+= Traitors will not\nlive. Prepare\nyourselves!
+
+<101> [103E] 文化に\n汚染されおって・・・
+= Tainted by culture...
+
+<102> [103E] 我々は戦い続ける事が\n生きるための\n存在理由なのだ！
+= For us, fighting on is\nour very reason to\nexist!
+
+<103> [133E] これが\nプロトカルチャーの\n力なのか・・・
+= Is this the power of\nthe Protoculture...?
+
+<104> [133E] ぐわー！！
+= Gwaaah!!
+
+<105> [143E] 文化って\n怖い・・・
+= Culture is\nscary...
+
+<106> [143E] ウワー！
+= Waaagh!
+
+<107> [153E] たすけて～。
+= Help meee~.
+
+<108> [153E] グワー！！
+= Gwaaah!!
+
+<109> [0115] 撃って，撃って\n撃ちまくれ！！
+= Fire, fire, fire at\nwill!!
+
+<110> [0215] ひるむな！\n進め！\n進むのだ！！
+= Don't falter!\nForward! Advance!!
+
+<111> [0315] 今日流す血が\n明日の希望に\nつながるのだ
+= The blood we shed\ntoday leads to\ntomorrow's hope.
+
+<112> [0415] 恐れるな！\n文化の力を信じるのだ！
+= Have no fear! Believe\nin the power of\nculture!
+
+<113> [0515] 全艦、突撃せよ！
+= All ships, charge!
+
+<114> [0615] なんとしても\n突破口を開くのだ！
+= Open a breach, no\nmatter what!
+
+<115> [0715] 全艦，我につづけ！
+= All ships, follow me!
+
+<116> [0715] 前進！！
+= Forward!!
+
+<117> [0815] 弾の続く限り\n撃ち続けろ！
+= Keep firing as long\nas you have ammo!
+
+<118> [0915] 何をしている\nプロメテウス２
+= What are you doing,\nPrometheus 2?
+
+<119> [0915] 我々に任せて先に行け！
+= Leave this to us and\ngo on ahead!
+
+<120> [0A15] ライル君のおかげで\nとうとう文化に\n目覚めてくれたか。
+= Thanks to Lyle, they\nhave finally awakened\nto culture.
+
+<121> [0A15] このまま一気に\nゼントラーディ軍を\n突き抜けるぞ！
+= We'll punch straight\nthrough the Zentradi\nforces!
+
+<122> [0B16] 目指すは、\nボドルブラドのみ！！\n邪魔をするな！
+= Our only target is\nBodolzaa!! Out of\nour way!
+
+<123> [0C16] 文化を守るために\n我々は戦うのだ！
+= We fight to protect\nculture!
+
+<124> [0D16] なぜ文化を\n嫌うのだ！！
+= Why do you hate\nculture so?!
+
+<125> [0E16] 撃て！\n我々は進むのみ！
+= Fire! We only move\nforward!
+
+<126> [0F16] 俺たちの死を無駄に\nしないでくれ。
+= Don't let our deaths\nbe in vain.
+
+<127> [0F16] ぬおおぉぉぉ！
+= Nuooooh!
+
+<128> [1602] ブラド旗艦への\n突破口が開きました。
+= A path to Bodolzaa's\nflagship is open.
+
+<129> [1602] キリュウ機\nおよびミスティー機は
+= Kiryu and Misty,
+
+<130> [1602] ブラド旗艦中枢へ突入し\nブラドを倒して下さい。
+= storm the core of\nBodolzaa's flagship\nand defeat Bodolzaa!
+
+<131> [1600] 了解
+= Roger.
+
+<132> [1603] キリュウ！\n文化を守るために\n行きましょう。
+= Kiryu! Let's go, to\nprotect culture.
+
+<133> [1603] そしていつの日か\n平和な宇宙を\n築くために！
+= And someday, to build\na peaceful universe!
+
+<134> [1600] よし、\nみんな！\n行ってくる！！
+= All right,\neveryone!\nWe're off!!
+
+<135> [1604] 健闘を祈る。\nお前達なら\nきっと大丈夫だ！
+= Good luck. You two\nwill be fine, I\nknow it!
+
+<136> [1602] 中枢部へ突入後\n重力子キャノンの\n説明を通信します。
+= After you reach the\ncore, we'll brief you\non the cannon.
+
+<137> [1601] ２人とも\nがんばってね～。
+= Good luck, you\ntwo~!
+
+<138> [1607] お前達に\n最後のおいしい\n手柄は譲るぜ！
+= I'll let you two have\nthe juicy final\nglory!
+
+<139> [----] そのかわり\n負けるんじゃねーぞ！
+= But you'd better\nnot lose!
+
+<140> [1605] お前達なら大丈夫だろ。\n俺は飯でも食って\n待ってるぜ！
+= You'll be fine. I'll\ngrab a bite and wait\nfor you!
+
+<141> [1606] がんばれよ！
+= Good luck!
+
+<142> [1608] お２人さんの活躍を\n期待してるわよ！
+= We're counting on\nyou two!
+
+<143> [1609] ここは俺達に任せて\n早く中枢へ向かえ！
+= Leave this to us and\nhead for the core!
+
+<144> [1609] がんばれよ！
+= Good luck!
+

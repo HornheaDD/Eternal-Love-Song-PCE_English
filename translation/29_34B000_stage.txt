@@ -1,0 +1,265 @@
+# 29_34B000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　？？？撃破\n＊敗北条件\n　キリュウ\n　ミスティー\n　いずれかの破壊
+= *Win: Defeat ???\n*Lose: Kiryu or\n Misty downed
+
+<001> [0100] じゃまだ！
+= Out of my way!
+
+<002> [0200] ここまできて\nやられてたまるか。
+= I won't go down after\ncoming this far.
+
+<003> [0300] くそ。やられた！\nみんな・・・\n　　すまない・・・
+= Damn, I'm hit!\nEveryone...\nI'm sorry...
+
+<004> [0400] エネルギーが切れる。
+= My energy's running\nout.
+
+<005> [1A03] ゴメンね。
+= Sorry about that!
+
+<006> [1B03] もう後戻りは\n出来ないわ
+= There's no turning\nback now.
+
+<007> [1C03] キ、キリュウ・・・
+= K-Kiryu...
+
+<008> [1C03] 　\n　ごめ・ん・・
+= \n  I'm... so...
+
+<009> [1C03] 　\n　\n　　　な・・さい・・・
+= \n \n      ...sorry...
+
+<010> [1D03] あっ！\nエネルギーが・・・
+= Ah!\nMy energy's...
+
+<011> [0000] ホーンド・リーダーより\nプロメテウス２へ。
+= Horned Leader to\nPrometheus 2.
+
+<012> [0000] ブラド艦中枢へ到着。\nこれより突撃します。
+= We've reached the core\nof Bodolzaa's ship.\nGoing in.
+
+<013> [0002] 了解！\n重力子キャノンの\n説明をします。
+= Roger! Let me explain\nthe graviton cannon.
+
+<014> [0002] ブラドの持つ\n高い防御能力を\n打破るために開発した
+= It was developed to\nbreak Bodolzaa's\nstrong defenses.
+
+<015> [0002] 高エネルギー弾で\n２機が同時に\n弾を命中させると
+= High-energy rounds:\nif two units hit at\nthe same moment,
+
+<016> [0002] 相乗効果によって\n破壊力が倍増します。
+= the synergy doubles\ntheir destructive\npower.
+
+<017> [0002] この武器があれば\nブラドでも\n倒せるはずです。
+= With this weapon, you\nshould be able to\nbeat even Bodolzaa.
+
+<018> [0000] 了解！
+= Roger!
+
+<019> [0000] しかしいつの間に\nこんな兵器を\n開発したんだか・・・。
+= When did they even\ndevelop this thing...?
+
+<020> [0003] ライルさんが\n開発方法を\n教えたんですって。
+= They say Lyle taught\nthem how to build it.
+
+<021> [0003] でもそんな事を\n考える前に
+= But before thinking\nabout that,
+
+<022> [0003] 目の前の敵を\n突破しましょ！
+= let's break through\nthe enemy ahead!
+
+<023> [0000] よし！\n行くぞ！
+= All right!\nLet's go!
+
+<024> [0100] 遅れるなよ！
+= Don't fall behind!
+
+<025> [0103] はい。
+= Right.
+
+<026> [0203] いよいよ\n最後の決戦ね！
+= This is the final\nbattle!
+
+<027> [0315] その機体はＶＦ－４。\nするとあんたが\nキリュウ小佐かい？
+= That machine's a VF-4.\nSo you must be Major\nKiryu?
+
+<028> [0300] ああ、\nそうだ。
+= Yeah,\nthat's me.
+
+<029> [0315] そうか、安心しな。\n俺達が命にかえても\n突破口を開いてやる。
+= Good, relax. We'll\nopen a path for you,\neven if it kills us.
+
+<030> [131B] たのむぜ。\nお２人さん！
+= We're counting on\nyou two!
+
+<031> [1303] みんな\nありがとう。
+= Everyone...\nthank you.
+
+<032> [0321] いいって事よ。\nところで\nキリュウ小佐よ。
+= Don't mention it.\nBy the way, Major\nKiryu...
+
+<033> [0321] メルトランディーの\n嫁さんは怒らせると\n怖いぜ！気を付けろよ！
+= A Meltrandi wife is\nscary when she's mad!\nWatch yourself!
+
+<034> [0300] え゛っ！
+= Wh-what?!
+
+<035> [0303] そんな・・・。
+= No way...
+
+<036> [0321] 俺の彼女も\nメルトランディーでな、
+= My girlfriend's a\nMeltrandi too, see,
+
+<037> [0321] 浮気なんぞ\nしようものなら\nもう大変なんだ。
+= and if I ever cheated\non her... oh boy.
+
+<038> [1333] そろそろ\n敵のおでましだ！\n全機突撃！！
+= Here comes the enemy!\nAll units, charge!!
+
+<039> [041B] そこをどけっ！
+= Out of my way!
+
+<040> [0521] キリュウ小佐と\nミスティー中尉の\n邪魔はさせねぇぜ！
+= Nobody gets in the way\nof Major Kiryu and\nLt. Misty!
+
+<041> [062D] 突撃するぞ！！
+= Charge!!
+
+<042> [0733] 死んでもらうぜ！
+= Time to die!
+
+<043> [0815] くそっ！
+= Damn!
+
+<044> [0815] 被弾した！
+= I'm hit!
+
+<045> [0815] 俺の事はかまうな！\nいいから先に行け！
+= Don't worry about me!\nJust go on ahead!
+
+<046> [0815] いいか、\nたのんだぞ・・・。
+= Listen...\nI'm counting on you...
+
+<047> [091B] うおぉぉー！\n我が生涯に\n一遍の悔いなし！
+= Raaagh! I have no\nregrets in my life!
+
+<048> [0A21] リーナすまない。\nお前との約束、\n守れなかったよ・・・
+= Lina, I'm sorry. I\ncouldn't keep my\npromise to you...
+
+<049> [0A21] うわー！
+= Waaagh!
+
+<050> [0B27] ちくしょう！\n脱出装置がきかない！\nうわー！
+= Damn it! The ejector\nwon't work! Waaagh!
+
+<051> [0C2D] くっ！\nここまでか。\n後はまかせたぞ！
+= Ngh! This is it.\nThe rest is up to\nyou!
+
+<052> [0C2D] うわー！！
+= Waaagh!!
+
+<053> [0D33] 俺は生きて帰るんだっ！\n必ず生きて
+= I'm gonna make it home\nalive! I swear I'll...
+
+<054> [0D33] うわぁー！
+= Waaaagh!
+
+<055> [0E6A] ついにここまで\nきたか・・・。
+= So you've finally\ncome this far...
+
+<056> [0E6A] やはり文化を持つ\nプロトカルチャーとは\n危険な存在だな。
+= The Protoculture,\nwith their culture,\nare truly dangerous.
+
+<057> [0E6A] 全機に告ぐ！\nマイクローンを\nここまで通すな！
+= Attention, all units!\nDo not let the\nMicronians through!
+
+<058> [0F5A] ここより先へは\n通さん！
+= You shall not pass!
+
+<059> [1062] ひるむな！\nここを死守するのだ！
+= Don't falter! Hold\nthis place to the\ndeath!
+
+<060> [115A] ここまでか・・・\nグワー！！
+= So this is it...\nGwaaah!!
+
+<061> [1262] ここまでか・・・\nグワー！！
+= So this is it...\nGwaaah!!
+
+<062> [1339] 敵を挟み込め！\nこのままでは\n持たないぞ！
+= Catch them in a\npincer! We won't\nlast like this!
+
+<063> [2344] こっちも\n挟まれてる！
+= We're pinned in\ntoo!
+
+<064> [134F] もう我々は\n負けてしまうのか？！
+= Are we going to\nlose after all?!
+
+<065> [1439] やはり\nプロトカルチャーには\nかなわないのか・・・。
+= Can we truly not\nmatch the\nProtoculture...?
+
+<066> [1439] デ・カルチャー！！
+= Deculture!!
+
+<067> [1544] やはり\nプロトカルチャーには\nかなわないのか・・・。
+= Can we truly not\nmatch the\nProtoculture...?
+
+<068> [1544] デ・カルチャー！！
+= Deculture!!
+
+<069> [064F] やはり\nプロトカルチャーには\nかなわないのか・・・。
+= Can we truly not\nmatch the\nProtoculture...?
+
+<070> [064F] デ・カルチャー！！
+= Deculture!!
+
+<071> [166B] 俺は\n文化なんぞ\n信じねぇーーー！
+= I don't believe in\nno culture!!!
+
+<072> [1603] カ、カムジン！
+= K-Kamjin!
+
+<073> [1600] 生きていたのか！
+= You're alive?!
+
+<074> [166B] そう簡単に\nくたばってたまるか！
+= Like I'd croak that\neasy!
+
+<075> [166A] おおカムジン\nよくきてくれた！\n奴らを叩きのめせ！！
+= Ah, Kamjin, you came!\nCrush them!!
+
+<076> [166B] おう！\nわかってらい！！！
+= Yeah!\nYou got it!!!
+
+<077> [176C] よくも！\n　　よくも！！\n　　　　よくも！！！
+= How dare you!\n How dare you!!\n   How dare you!!!
+
+<078> [1700] もう、あきらめろ！\nカムジン！！
+= Give it up already,\nKamjin!!
+
+<079> [1703] あなたの負けよ！！
+= You've lost!!
+
+<080> [176C] いやまだだ！\nこんな所で\nやられてたまるかぁー！
+= No, not yet! I won't\ngo down in a place\nlike this!
+
+<081> [186C] うおぉぉぉぉぉーーー！
+= Raaaaaaaaagh!!!
+
+<082> [006C] むう\nおのれぇーー！
+= Ngh...\nDamn you!!
+
+<083> [196A] まさか！\nそんなバカな！！
+= Impossible!\nThis can't be!!
+
+<084> [1900] いくぞ、ミスティー！
+= Let's go, Misty!
+
+<085> [1903] ええ、キリュウ！
+= Right, Kiryu!
+

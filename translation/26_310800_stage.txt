@@ -1,0 +1,202 @@
+# 26_310800_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n＊敗北条件\n　キリュウ、ライル、\n　ミスティー機破壊\n　プロメテウス２破壊
+= *Win:\n Destroy all enemies\n*Lose:\n Kiryu, Lyle, or\n Misty downed\n Prometheus 2 lost
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] エ～イ！！
+= Hiyaaah!!
+
+<006> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<017> [0F02] キャー！！
+= Aaaah!!
+
+<018> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<019> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<020> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<021> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<022> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<023> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<024> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<025> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<026> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<027> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<028> [1705] 地獄にいきな。
+= Go to hell.
+
+<029> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<030> [1906] くらえ！
+= Eat this!
+
+<031> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<032> [1A03] ゴメンね。
+= Sorry about that!
+
+<033> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<034> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<035> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<036> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<037> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<038> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<039> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<040> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<041> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<042> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<043> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<044> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<045> [001E] マイクローンが\n艦内に潜入しました。
+= Micronians have\ninfiltrated the ship.
+
+<046> [1015] 奴らをカムジン様の\n所まで行かせるわけには\nいかん。
+= We can't let them\nreach Lord Kamjin!
+
+<047> [----] 何としても\nここを通すな！
+= Hold this point, no\nmatter what!
+
+<048> [0005] 敵の迎撃機の\nお出迎えのようだ。
+= Looks like the enemy\ninterceptors came to\ngreet us.
+
+<049> [0000] ライル。\nブリッジまでの\n道が分かるか？
+= Lyle. Do you know\nthe way to the\nbridge?
+
+<050> [0004] ブリッジまでは\nここを\nまっすぐ進めばいい。
+= Just go straight\nthrough here to\nreach the bridge.
+
+<051> [0004] エレベーターがあって\nカムジンのいる\nブリッジまでいける。
+= There's an elevator\nthat goes up to\nKamjin's bridge.
+
+<052> [0000] わかった。\nみんな突撃するぞ！
+= Got it. Everyone,\ncharge!
+
+<053> [0100] むやみに突っ込むと\n敵に包囲される。\n気を付けろよ！
+= Rush in blindly and\nwe'll get surrounded.\nBe careful!
+
+<054> [0204] 統合軍兵士として\nこの艦を訪れるとは\n思わなかったな
+= Never thought I'd\nvisit this ship as a\nU.N. soldier.
+
+<055> [0309] この程度の敵\n軽くけちらしてやるぜ！
+= Small fry like these?\nI'll brush 'em aside!
+
+<056> [0406] 狭い通路を\n充分に生かして戦うと\n楽に戦えそうだ。
+= Make good use of the\nnarrow corridors and\nthis'll be easy.
+
+<057> [051E] あせるなよ！\n確実に敵を包囲して\n一斉攻撃をかけるんだ。
+= Don't rush! Surround\nthem, then attack\nall at once.
+
+<058> [0629] 敵がＣポイントまで\n侵入。\n包囲攻撃開始
+= Enemy has reached\npoint C. Begin\nencircling attack.
+
+<059> [073F] 敵を確認。\nこれより敵部隊を\n分断する。
+= Enemy confirmed.\nSplitting their\nforces now.
+
+<060> [1748] 奴らを\n各個撃破する。
+= We'll pick them off\none by one.
+
+<061> [0715] 了解！\n確実に奴らに\nとどめをさせ！
+= Roger! Make sure you\nfinish them off!
+
+<062> [0904] 敵を全滅したか。\nエレベーターで\nブリッジまで行くぞ
+= Enemy wiped out.\nTake the elevator to\nthe bridge.
+
+<063> [0900] いよいよカムジンとの\n決戦だ\nみんな気を引締めろよ！
+= The showdown with\nKamjin is here!\nEveryone, stay sharp!
+
+<064> [0903] 了解！
+= Roger!
+

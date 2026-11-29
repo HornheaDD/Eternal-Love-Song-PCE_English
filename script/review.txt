@@ -1,0 +1,1433 @@
+# low-confidence loose text (deduplicated: one entry covers all identical copies).
+# Header: <id> @first-offset (xN copies) lines=L end=FFFF|FFFE bytes=B
+# Each Japanese line below is one FF FF-terminated line in the game ("·" = empty line).
+# Translation: write lines starting with "= " under the entry.
+# bytes = space the Japanese occupies (2 per character / \n), excluding terminators.
+
+<R0000> @0x00562F (x1) lines=1 end=FFFF bytes=2
+  ε
+= 
+
+<R0001> @0x0062C1 (x1) lines=1 end=FFFF bytes=2
+  憫
+= 
+
+<R0002> @0x006482 (x1) lines=1 end=FFFE bytes=2
+  沺
+= 
+
+<R0003> @0x01DAB4 (x4) lines=1 end=FFFF bytes=2
+  鉗
+= 
+
+<R0004> @0x01DAD2 (x1) lines=1 end=FFFF bytes=2
+  撈
+= 
+
+<R0005> @0x01DC2E (x1) lines=1 end=FFFF bytes=2
+  﨧
+= 
+
+<R0006> @0x01DE4E (x1) lines=1 end=FFFF bytes=2
+  蔡
+= 
+
+<R0007> @0x01F0AA (x1) lines=1 end=FFFF bytes=2
+  澹
+= 
+
+<R0008> @0x020491 (x1) lines=1 end=FFFF bytes=2
+  瀅
+= 
+
+<R0009> @0x0204BF (x1) lines=1 end=FFFF bytes=2
+  荅
+= 
+
+<R0010> @0x0235FC (x1) lines=1 end=FFFF bytes=2
+  牋
+= 
+
+<R0011> @0x023A92 (x1) lines=1 end=FFFF bytes=2
+  旧
+= 
+
+<R0012> @0x025FF9 (x1) lines=1 end=FFFF bytes=2
+  恁
+= 
+
+<R0013> @0x026233 (x1) lines=1 end=FFFF bytes=2
+  ♭
+= 
+
+<R0014> @0x026451 (x2) lines=1 end=FFFE bytes=2
+  凞
+= 
+
+<R0015> @0x02709E (x1) lines=1 end=FFFF bytes=2
+  暠
+= 
+
+<R0016> @0x0270B2 (x1) lines=1 end=FFFF bytes=2
+  﨟
+= 
+
+<R0017> @0x02809B (x1) lines=1 end=FFFF bytes=2
+  峪
+= 
+
+<R0018> @0x029022 (x1) lines=1 end=FFFF bytes=2
+  漢
+= 
+
+<R0019> @0x02972C (x1) lines=1 end=FFFF bytes=2
+  韶
+= 
+
+<R0020> @0x0299D7 (x1) lines=1 end=FFFF bytes=2
+  愽
+= 
+
+<R0021> @0x029B95 (x1) lines=1 end=FFFF bytes=2
+  猾
+= 
+
+<R0022> @0x02B605 (x1) lines=1 end=FFFF bytes=2
+  綷
+= 
+
+<R0023> @0x02CA38 (x1) lines=1 end=FFFF bytes=2
+  萇
+= 
+
+<R0024> @0x02E0D3 (x1) lines=1 end=FFFF bytes=2
+  錠
+= 
+
+<R0025> @0x02E3A6 (x1) lines=1 end=FFFF bytes=2
+  豈
+= 
+
+<R0026> @0x02ED6D (x2) lines=1 end=FFFF bytes=2
+  赱
+= 
+
+<R0027> @0x02ED7F (x1) lines=1 end=FFFF bytes=2
+  鉉
+= 
+
+<R0028> @0x02ED94 (x7) lines=1 end=FFFF bytes=2
+  瑩
+= 
+
+<R0029> @0x030B1A (x1) lines=1 end=FFFF bytes=2
+  　
+= 
+
+<R0030> @0x031D1A (x1) lines=1 end=FFFF bytes=2
+  璋
+= 
+
+<R0031> @0x0324B2 (x1) lines=1 end=FFFF bytes=2
+  聲
+= 
+
+<R0032> @0x033738 (x1) lines=1 end=FFFF bytes=2
+  檐
+= 
+
+<R0033> @0x0359B8 (x3) lines=1 end=FFFF bytes=2
+  瑾
+= 
+
+<R0034> @0x035AB8 (x2) lines=1 end=FFFF bytes=2
+  瓊
+= 
+
+<R0035> @0x037338 (x1) lines=1 end=FFFF bytes=2
+  淌
+= 
+
+<R0036> @0x037723 (x1) lines=1 end=FFFF bytes=2
+  毆
+= 
+
+<R0037> @0x03A5A6 (x5) lines=1 end=FFFF bytes=2
+  渝
+= 
+
+<R0038> @0x040C17 (x1) lines=1 end=FFFF bytes=2
+  ◆
+= 
+
+<R0039> @0x041E6B (x1) lines=1 end=FFFE bytes=2
+  匍
+= 
+
+<R0040> @0x042109 (x1) lines=1 end=FFFE bytes=2
+  蓍
+= 
+
+<R0041> @0x04234B (x1) lines=1 end=FFFE bytes=2
+  潔
+= 
+
+<R0042> @0x042C14 (x6) lines=1 end=FFFF bytes=2
+  甥
+= 
+
+<R0043> @0x042DD3 (x1) lines=1 end=FFFE bytes=2
+  沿
+= 
+
+<R0044> @0x042EE8 (x9) lines=1 end=FFFF bytes=2
+  涸
+= 
+
+<R0045> @0x042F44 (x1) lines=1 end=FFFF bytes=4
+  窃錮
+= 
+
+<R0046> @0x043B99 (x1) lines=1 end=FFFF bytes=2
+  枷
+= 
+
+<R0047> @0x043FDC (x7) lines=1 end=FFFE bytes=2
+  瓔
+= 
+
+<R0048> @0x04412C (x4) lines=1 end=FFFF bytes=2
+  粤
+= 
+
+<R0049> @0x04414E (x4) lines=1 end=FFFF bytes=2
+  赳
+= 
+
+<R0050> @0x04434B (x4) lines=1 end=FFFE bytes=2
+  恩
+= 
+
+<R0051> @0x0444BC (x4) lines=1 end=FFFE bytes=2
+  辯
+= 
+
+<R0052> @0x0447D9 (x4) lines=1 end=FFFE bytes=2
+  隙
+= 
+
+<R0053> @0x044B09 (x1) lines=1 end=FFFE bytes=2
+  猗
+= 
+
+<R0054> @0x0450F6 (x1) lines=1 end=FFFF bytes=2
+  鄙
+= 
+
+<R0055> @0x045879 (x1) lines=1 end=FFFE bytes=2
+  椰
+= 
+
+<R0056> @0x0459DE (x2) lines=1 end=FFFF bytes=2
+  頡
+= 
+
+<R0057> @0x045B03 (x1) lines=1 end=FFFE bytes=2
+  料
+= 
+
+<R0058> @0x04AB19 (x1) lines=1 end=FFFE bytes=2
+  鉤
+= 
+
+<R0059> @0x04BB04 (x1) lines=1 end=FFFE bytes=2
+  醯
+= 
+
+<R0060> @0x04BD26 (x1) lines=1 end=FFFE bytes=2
+  頤
+= 
+
+<R0061> @0x04D377 (x1) lines=1 end=FFFF bytes=2
+  鄲
+= 
+
+<R0062> @0x04F5AE (x1) lines=1 end=FFFF bytes=2
+  隆
+= 
+
+<R0063> @0x04F822 (x2) lines=1 end=FFFF bytes=2
+  楾
+= 
+
+<R0064> @0x04FCF0 (x1) lines=1 end=FFFE bytes=2
+  錥
+= 
+
+<R0065> @0x04FEE5 (x1) lines=1 end=FFFF bytes=2
+  氈
+= 
+
+<R0066> @0x053546 (x2) lines=1 end=FFFF bytes=2
+  湶
+= 
+
+<R0067> @0x053596 (x2) lines=1 end=FFFF bytes=2
+  銛
+= 
+
+<R0068> @0x0536C9 (x1) lines=1 end=FFFF bytes=2
+  籥
+= 
+
+<R0069> @0x05371D (x1) lines=1 end=FFFF bytes=2
+  楠
+= 
+
+<R0070> @0x056E67 (x1) lines=1 end=FFFF bytes=2
+  鈼
+= 
+
+<R0071> @0x05967C (x1) lines=1 end=FFFE bytes=2
+  佇
+= 
+
+<R0072> @0x05A485 (x2) lines=1 end=FFFE bytes=2
+  ε
+= 
+
+<R0073> @0x06A49A (x1) lines=1 end=FFFE bytes=2
+  澎
+= 
+
+<R0074> @0x06C4C4 (x1) lines=1 end=FFFE bytes=2
+  娠
+= 
+
+<R0075> @0x06FB61 (x3) lines=1 end=FFFF bytes=2
+  ㊧
+= 
+
+<R0076> @0x06FC00 (x1) lines=4 end=FFFF bytes=6
+  構
+  ·
+  ·
+  讃署
+= 
+
+<R0077> @0x075AB0 (x29) lines=1 end=FFFF bytes=2
+  珱
+= 
+
+<R0078> @0x0764DC (x4) lines=1 end=FFFF bytes=2
+  言
+= 
+
+<R0079> @0x077593 (x1) lines=1 end=FFFF bytes=2
+  覧
+= 
+
+<R0080> @0x0777F9 (x7) lines=1 end=FFFF bytes=2
+  璧
+= 
+
+<R0081> @0x0784B9 (x2) lines=1 end=FFFF bytes=2
+  灌
+= 
+
+<R0082> @0x080D5F (x10) lines=1 end=FFFF bytes=2
+  碣
+= 
+
+<R0083> @0x080F58 (x10) lines=1 end=FFFE bytes=2
+  竏
+= 
+
+<R0084> @0x0825EA (x2) lines=1 end=FFFF bytes=2
+  屈
+= 
+
+<R0085> @0x085AAB (x3) lines=1 end=FFFE bytes=4
+  矜珞
+= 
+
+<R0086> @0x0861FF (x4) lines=1 end=FFFF bytes=2
+  棍
+= 
+
+<R0087> @0x0876CA (x3) lines=1 end=FFFE bytes=2
+  撰
+= 
+
+<R0088> @0x0885B5 (x3) lines=1 end=FFFF bytes=2
+  淏
+= 
+
+<R0089> @0x08899D (x4) lines=1 end=FFFF bytes=2
+  滂
+= 
+
+<R0090> @0x088AB7 (x4) lines=1 end=FFFF bytes=2
+  鋩
+= 
+
+<R0091> @0x088ABF (x3) lines=1 end=FFFF bytes=2
+  耐
+= 
+
+<R0092> @0x08A4E9 (x9) lines=1 end=FFFE bytes=2
+  璧
+= 
+
+<R0093> @0x08AC7F (x3) lines=1 end=FFFF bytes=2
+  ㊥
+= 
+
+<R0094> @0x08B231 (x3) lines=1 end=FFFF bytes=2
+  吁
+= 
+
+<R0095> @0x08C295 (x3) lines=1 end=FFFE bytes=2
+  糯
+= 
+
+<R0096> @0x08C6AD (x3) lines=1 end=FFFE bytes=2
+  槲
+= 
+
+<R0097> @0x08CD3E (x4) lines=1 end=FFFF bytes=2
+  鍄
+= 
+
+<R0098> @0x08D57A (x1) lines=1 end=FFFF bytes=2
+  瑕
+= 
+
+<R0099> @0x08DC36 (x1) lines=1 end=FFFF bytes=2
+  ㍼
+= 
+
+<R0100> @0x08DCD6 (x3) lines=1 end=FFFF bytes=2
+  微
+= 
+
+<R0101> @0x08F3D9 (x3) lines=1 end=FFFE bytes=2
+  碵
+= 
+
+<R0102> @0x08F787 (x1) lines=1 end=FFFE bytes=2
+  顋
+= 
+
+<R0103> @0x0904E2 (x3) lines=1 end=FFFE bytes=2
+  ÷
+= 
+
+<R0104> @0x090E1A (x1) lines=1 end=FFFF bytes=4
+  輳吭
+= 
+
+<R0105> @0x093E3C (x1) lines=1 end=FFFF bytes=4
+  麾瑶
+= 
+
+<R0106> @0x094018 (x1) lines=1 end=FFFF bytes=2
+  鴆
+= 
+
+<R0107> @0x097A56 (x1) lines=1 end=FFFF bytes=2
+  蔭
+= 
+
+<R0108> @0x097A90 (x1) lines=1 end=FFFE bytes=2
+  泛
+= 
+
+<R0109> @0x097E88 (x1) lines=1 end=FFFF bytes=2
+  奥
+= 
+
+<R0110> @0x098293 (x6) lines=1 end=FFFE bytes=2
+  釶
+= 
+
+<R0111> @0x09CCE3 (x1) lines=1 end=FFFF bytes=2
+  逅
+= 
+
+<R0112> @0x09CDA4 (x1) lines=1 end=FFFF bytes=2
+  聿
+= 
+
+<R0113> @0x0A50B0 (x1) lines=1 end=FFFE bytes=2
+  猜
+= 
+
+<R0114> @0x0A5598 (x1) lines=1 end=FFFE bytes=2
+  φ
+= 
+
+<R0115> @0x0A5922 (x1) lines=1 end=FFFE bytes=2
+  鑼
+= 
+
+<R0116> @0x0A5DAD (x1) lines=1 end=FFFF bytes=2
+  鴾
+= 
+
+<R0117> @0x0A5DBD (x2) lines=1 end=FFFF bytes=2
+  踵
+= 
+
+<R0118> @0x0A7A03 (x13) lines=1 end=FFFE bytes=2
+  烙
+= 
+
+<R0119> @0x0A7CBA (x2) lines=1 end=FFFF bytes=2
+  胱
+= 
+
+<R0120> @0x0AA8C1 (x1) lines=1 end=FFFE bytes=2
+  苣
+= 
+
+<R0121> @0x0AC90D (x1) lines=1 end=FFFE bytes=2
+  狠
+= 
+
+<R0122> @0x0ADEC4 (x1) lines=1 end=FFFE bytes=2
+  襟
+= 
+
+<R0123> @0x0B1611 (x2) lines=1 end=FFFF bytes=4
+  躑\n
+= 
+
+<R0124> @0x0B1741 (x2) lines=1 end=FFFF bytes=2
+  滌
+= 
+
+<R0125> @0x0B1E19 (x2) lines=1 end=FFFE bytes=2
+  瑩
+= 
+
+<R0126> @0x0B2D06 (x2) lines=1 end=FFFF bytes=2
+  碯
+= 
+
+<R0127> @0x0B43C4 (x4) lines=1 end=FFFF bytes=2
+  Ь
+= 
+
+<R0128> @0x0B58E2 (x6) lines=1 end=FFFF bytes=2
+  ┣
+= 
+
+<R0129> @0x0B8DCA (x2) lines=1 end=FFFE bytes=2
+  聹
+= 
+
+<R0130> @0x0B931C (x2) lines=1 end=FFFE bytes=2
+  鉗
+= 
+
+<R0131> @0x0BA1C2 (x8) lines=1 end=FFFF bytes=2
+  鍾
+= 
+
+<R0132> @0x0BD26F (x1) lines=1 end=FFFF bytes=4
+  熙棚
+= 
+
+<R0133> @0x0BD783 (x2) lines=1 end=FFFF bytes=2
+  磬
+= 
+
+<R0134> @0x0BE342 (x1) lines=1 end=FFFF bytes=2
+  露
+= 
+
+<R0135> @0x0C31F5 (x1) lines=1 end=FFFF bytes=2
+  術
+= 
+
+<R0136> @0x0C8E00 (x2) lines=1 end=FFFF bytes=6
+  熈站睇
+= 
+
+<R0137> @0x0C9C39 (x2) lines=1 end=FFFF bytes=2
+  庠
+= 
+
+<R0138> @0x0D3887 (x58) lines=1 end=FFFF bytes=6
+  忞沺鄧
+= 
+
+<R0139> @0x0D38AB (x174) lines=1 end=FFFF bytes=2
+  椌
+= 
+
+<R0140> @0x0D6CBA (x31) lines=1 end=FFFF bytes=2
+  侚
+= 
+
+<R0141> @0x0DAE2C (x3) lines=1 end=FFFF bytes=2
+  ♪
+= 
+
+<R0142> @0x0DD039 (x1) lines=1 end=FFFF bytes=2
+  罅
+= 
+
+<R0143> @0x0DD145 (x1) lines=1 end=FFFF bytes=2
+  碌
+= 
+
+<R0144> @0x0DEE40 (x3) lines=1 end=FFFE bytes=2
+  渹
+= 
+
+<R0145> @0x0E1D0E (x1) lines=1 end=FFFF bytes=2
+  恟
+= 
+
+<R0146> @0x0F1557 (x1) lines=1 end=FFFF bytes=4
+  珥\n
+= 
+
+<R0147> @0x0F162B (x1) lines=1 end=FFFF bytes=4
+  瑩\n
+= 
+
+<R0148> @0x0F2DA2 (x8) lines=1 end=FFFE bytes=2
+  狢
+= 
+
+<R0149> @0x0F8119 (x2) lines=1 end=FFFE bytes=2
+  っ
+= 
+
+<R0150> @0x0F8B7C (x2) lines=1 end=FFFE bytes=2
+  滂
+= 
+
+<R0151> @0x10C9BE (x2) lines=1 end=FFFF bytes=2
+  塞
+= 
+
+<R0152> @0x10D4CB (x2) lines=1 end=FFFE bytes=2
+  ц
+= 
+
+<R0153> @0x10F5E7 (x2) lines=1 end=FFFE bytes=2
+  燾
+= 
+
+<R0154> @0x10FB20 (x2) lines=1 end=FFFF bytes=2
+  粲
+= 
+
+<R0155> @0x10FCBB (x2) lines=1 end=FFFE bytes=2
+  早
+= 
+
+<R0156> @0x10FEDE (x2) lines=1 end=FFFF bytes=2
+  栫
+= 
+
+<R0157> @0x110E96 (x2) lines=1 end=FFFF bytes=8
+  ＝ε\n\n
+= 
+
+<R0158> @0x11245B (x4) lines=1 end=FFFF bytes=2
+  丹
+= 
+
+<R0159> @0x123858 (x1) lines=1 end=FFFE bytes=4
+  淏靤
+= 
+
+<R0160> @0x125BE8 (x2) lines=1 end=FFFF bytes=2
+  ￥
+= 
+
+<R0161> @0x129578 (x1) lines=1 end=FFFF bytes=2
+  苴
+= 
+
+<R0162> @0x139751 (x1) lines=1 end=FFFE bytes=2
+  碼
+= 
+
+<R0163> @0x13D82E (x1) lines=1 end=FFFF bytes=2
+  溂
+= 
+
+<R0164> @0x14DDDD (x2) lines=1 end=FFFE bytes=2
+  淦
+= 
+
+<R0165> @0x153074 (x1) lines=1 end=FFFE bytes=4
+  ε碵
+= 
+
+<R0166> @0x15332B (x1) lines=1 end=FFFE bytes=2
+  聲
+= 
+
+<R0167> @0x15389C (x1) lines=1 end=FFFE bytes=2
+  モ
+= 
+
+<R0168> @0x15390B (x1) lines=1 end=FFFF bytes=2
+  瀾
+= 
+
+<R0169> @0x1647F1 (x1) lines=1 end=FFFE bytes=2
+  苴
+= 
+
+<R0170> @0x164BC9 (x2) lines=1 end=FFFF bytes=2
+  轂
+= 
+
+<R0171> @0x167FEE (x2) lines=1 end=FFFE bytes=2
+  腋
+= 
+
+<R0172> @0x169A9F (x8) lines=1 end=FFFE bytes=2
+  珱
+= 
+
+<R0173> @0x16A937 (x3) lines=1 end=FFFF bytes=2
+  滿
+= 
+
+<R0174> @0x16AAA8 (x3) lines=1 end=FFFE bytes=4
+  難苣
+= 
+
+<R0175> @0x17D3B8 (x7) lines=1 end=FFFE bytes=2
+  珥
+= 
+
+<R0176> @0x17D5F3 (x1) lines=1 end=FFFF bytes=2
+  牘
+= 
+
+<R0177> @0x18030D (x1) lines=1 end=FFFF bytes=2
+  萵
+= 
+
+<R0178> @0x1831DC (x1) lines=1 end=FFFF bytes=2
+  榱
+= 
+
+<R0179> @0x187D80 (x1) lines=1 end=FFFF bytes=4
+  滂渝
+= 
+
+<R0180> @0x18D548 (x1) lines=1 end=FFFF bytes=2
+  ⅷ
+= 
+
+<R0181> @0x18D576 (x1) lines=1 end=FFFF bytes=2
+  境
+= 
+
+<R0182> @0x18D7CB (x1) lines=1 end=FFFF bytes=2
+  庖
+= 
+
+<R0183> @0x18DAE6 (x2) lines=1 end=FFFF bytes=2
+  狢
+= 
+
+<R0184> @0x18DC2E (x1) lines=1 end=FFFF bytes=2
+  篦
+= 
+
+<R0185> @0x18EE4F (x1) lines=1 end=FFFF bytes=2
+  翩
+= 
+
+<R0186> @0x18F72D (x5) lines=1 end=FFFF bytes=2
+  珥
+= 
+
+<R0187> @0x18F785 (x1) lines=1 end=FFFE bytes=2
+  ь
+= 
+
+<R0188> @0x18FBA9 (x7) lines=1 end=FFFF bytes=2
+  腋
+= 
+
+<R0189> @0x19098A (x2) lines=1 end=FFFF bytes=2
+  胥
+= 
+
+<R0190> @0x191226 (x2) lines=1 end=FFFE bytes=2
+  脯
+= 
+
+<R0191> @0x192112 (x2) lines=1 end=FFFF bytes=2
+  響
+= 
+
+<R0192> @0x19252B (x2) lines=1 end=FFFE bytes=2
+  バ
+= 
+
+<R0193> @0x1929D7 (x2) lines=1 end=FFFE bytes=2
+  梢
+= 
+
+<R0194> @0x195FB0 (x1) lines=1 end=FFFF bytes=2
+  脯
+= 
+
+<R0195> @0x197411 (x1) lines=1 end=FFFE bytes=2
+  琲
+= 
+
+<R0196> @0x198630 (x1) lines=1 end=FFFF bytes=2
+  矜
+= 
+
+<R0197> @0x199768 (x2) lines=1 end=FFFF bytes=2
+  粧
+= 
+
+<R0198> @0x19A9DA (x1) lines=1 end=FFFE bytes=2
+  最
+= 
+
+<R0199> @0x19AEA7 (x1) lines=1 end=FFFF bytes=2
+  埴
+= 
+
+<R0200> @0x19AF05 (x1) lines=1 end=FFFF bytes=2
+  襠
+= 
+
+<R0201> @0x19B497 (x1) lines=1 end=FFFF bytes=2
+  轜
+= 
+
+<R0202> @0x19BD36 (x1) lines=1 end=FFFE bytes=2
+  閇
+= 
+
+<R0203> @0x19C1D8 (x1) lines=1 end=FFFE bytes=6
+  眞＜蒐
+= 
+
+<R0204> @0x19C715 (x1) lines=1 end=FFFE bytes=2
+  г
+= 
+
+<R0205> @0x19E4EF (x1) lines=1 end=FFFF bytes=2
+  埇
+= 
+
+<R0206> @0x19F9A6 (x1) lines=1 end=FFFE bytes=2
+  庶
+= 
+
+<R0207> @0x1A0FD6 (x1) lines=1 end=FFFF bytes=2
+  ＜
+= 
+
+<R0208> @0x1A6BA4 (x1) lines=1 end=FFFE bytes=2
+  葢
+= 
+
+<R0209> @0x1A82AF (x2) lines=1 end=FFFE bytes=2
+  周
+= 
+
+<R0210> @0x1A85C4 (x2) lines=1 end=FFFE bytes=2
+  遏
+= 
+
+<R0211> @0x1AA128 (x1) lines=1 end=FFFF bytes=2
+  槇
+= 
+
+<R0212> @0x1AA49F (x1) lines=1 end=FFFF bytes=2
+  糒
+= 
+
+<R0213> @0x1AE48F (x1) lines=1 end=FFFF bytes=2
+  遽
+= 
+
+<R0214> @0x1B19AF (x2) lines=1 end=FFFE bytes=2
+  淳
+= 
+
+<R0215> @0x1B34E4 (x1) lines=1 end=FFFE bytes=2
+  轜
+= 
+
+<R0216> @0x1B4BE0 (x1) lines=1 end=FFFF bytes=2
+  銜
+= 
+
+<R0217> @0x1B4C82 (x1) lines=1 end=FFFF bytes=2
+  澎
+= 
+
+<R0218> @0x1B6140 (x1) lines=1 end=FFFF bytes=2
+  漲
+= 
+
+<R0219> @0x1C35DB (x1) lines=1 end=FFFE bytes=8
+  珥珥珥珥
+= 
+
+<R0220> @0x1D337D (x3) lines=1 end=FFFE bytes=4
+  珥珥
+= 
+
+<R0221> @0x1D3ED0 (x1) lines=1 end=FFFF bytes=2
+  俘
+= 
+
+<R0222> @0x1D404E (x1) lines=1 end=FFFF bytes=4
+  涇艇
+= 
+
+<R0223> @0x1D4C64 (x1) lines=1 end=FFFE bytes=4
+  醯毳
+= 
+
+<R0224> @0x1D50D3 (x2) lines=1 end=FFFF bytes=2
+  Å
+= 
+
+<R0225> @0x1D5C6E (x1) lines=1 end=FFFF bytes=2
+  脛
+= 
+
+<R0226> @0x1D5D01 (x1) lines=1 end=FFFE bytes=2
+  窈
+= 
+
+<R0227> @0x1D6DC8 (x1) lines=1 end=FFFE bytes=4
+  鍠暗
+= 
+
+<R0228> @0x1D6E61 (x1) lines=1 end=FFFE bytes=2
+  渮
+= 
+
+<R0229> @0x1D7622 (x1) lines=1 end=FFFF bytes=2
+  酖
+= 
+
+<R0230> @0x1D783A (x2) lines=1 end=FFFF bytes=2
+  銷
+= 
+
+<R0231> @0x1D8093 (x1) lines=1 end=FFFE bytes=2
+  練
+= 
+
+<R0232> @0x1D9985 (x1) lines=1 end=FFFE bytes=2
+  驎
+= 
+
+<R0233> @0x1DA1C1 (x1) lines=1 end=FFFE bytes=2
+  眥
+= 
+
+<R0234> @0x1DA405 (x1) lines=1 end=FFFF bytes=2
+  烙
+= 
+
+<R0235> @0x1DE64D (x1) lines=1 end=FFFE bytes=2
+  涸
+= 
+
+<R0236> @0x1DF670 (x1) lines=1 end=FFFE bytes=2
+  矣
+= 
+
+<R0237> @0x1DF96D (x1) lines=1 end=FFFE bytes=2
+  上
+= 
+
+<R0238> @0x1E04DB (x1) lines=1 end=FFFF bytes=2
+  楨
+= 
+
+<R0239> @0x1E05CF (x1) lines=1 end=FFFF bytes=2
+  狐
+= 
+
+<R0240> @0x1E0B42 (x3) lines=1 end=FFFE bytes=2
+  鉐
+= 
+
+<R0241> @0x1E0CBD (x1) lines=1 end=FFFF bytes=2
+  珸
+= 
+
+<R0242> @0x1E1501 (x1) lines=1 end=FFFF bytes=2
+  繆
+= 
+
+<R0243> @0x1E1A43 (x1) lines=1 end=FFFF bytes=4
+  ＝∫
+= 
+
+<R0244> @0x1E5707 (x1) lines=1 end=FFFE bytes=4
+  濵珥
+= 
+
+<R0245> @0x1E570E (x1) lines=1 end=FFFE bytes=2
+  瑜
+= 
+
+<R0246> @0x1EA617 (x1) lines=1 end=FFFF bytes=2
+  艟
+= 
+
+<R0247> @0x1EA72D (x1) lines=1 end=FFFF bytes=2
+  蓐
+= 
+
+<R0248> @0x1EAA21 (x1) lines=1 end=FFFF bytes=2
+  暹
+= 
+
+<R0249> @0x1EAE6E (x1) lines=1 end=FFFE bytes=2
+  瀾
+= 
+
+<R0250> @0x1EAEDB (x1) lines=1 end=FFFF bytes=2
+  驥
+= 
+
+<R0251> @0x1EB280 (x1) lines=1 end=FFFE bytes=2
+  ≪
+= 
+
+<R0252> @0x1ECF59 (x1) lines=1 end=FFFE bytes=2
+  涕
+= 
+
+<R0253> @0x1F0991 (x2) lines=1 end=FFFF bytes=2
+  樹
+= 
+
+<R0254> @0x1F11D0 (x2) lines=1 end=FFFE bytes=2
+  荏
+= 
+
+<R0255> @0x1F2015 (x2) lines=1 end=FFFF bytes=2
+  濤
+= 
+
+<R0256> @0x1F6C46 (x3) lines=1 end=FFFF bytes=2
+  ＼
+= 
+
+<R0257> @0x1F6FB9 (x3) lines=1 end=FFFF bytes=4
+  珥狢
+= 
+
+<R0258> @0x1FCD12 (x1) lines=1 end=FFFF bytes=2
+  漱
+= 
+
+<R0259> @0x1FD7F8 (x1) lines=1 end=FFFE bytes=4
+  ぼ滿
+= 
+
+<R0260> @0x21181B (x2) lines=1 end=FFFF bytes=2
+  懊
+= 
+
+<R0261> @0x2133A2 (x2) lines=1 end=FFFF bytes=2
+  琥
+= 
+
+<R0262> @0x21342C (x2) lines=1 end=FFFF bytes=2
+  佗
+= 
+
+<R0263> @0x2141D4 (x2) lines=1 end=FFFE bytes=2
+  胱
+= 
+
+<R0264> @0x218F21 (x1) lines=1 end=FFFE bytes=2
+  賚
+= 
+
+<R0265> @0x219943 (x1) lines=1 end=FFFE bytes=2
+  眦
+= 
+
+<R0266> @0x219B89 (x1) lines=1 end=FFFE bytes=2
+  猊
+= 
+
+<R0267> @0x21B9BE (x1) lines=1 end=FFFE bytes=2
+  狐
+= 
+
+<R0268> @0x21DB15 (x4) lines=1 end=FFFF bytes=2
+  崗
+= 
+
+<R0269> @0x21EFCB (x1) lines=1 end=FFFF bytes=2
+  瑜
+= 
+
+<R0270> @0x21F5D8 (x1) lines=1 end=FFFE bytes=2
+  珞
+= 
+
+<R0271> @0x2DB5E7 (x1) lines=1 end=FFFF bytes=2
+  服
+= 
+
+<R0272> @0x3465E1 (x1) lines=1 end=FFFF bytes=2
+  缺
+= 
+
+<R0273> @0x365DF9 (x1) lines=1 end=FFFF bytes=2
+  錏
+= 
+
+<R0274> @0x37C74C (x1) lines=1 end=FFFE bytes=2
+  橾
+= 
+
+<R0275> @0x37C8EB (x1) lines=1 end=FFFF bytes=2
+  踉
+= 
+
+<R0276> @0x39BFD4 (x2) lines=1 end=FFFF bytes=2
+  繽
+= 
+
+<R0277> @0x39C462 (x2) lines=1 end=FFFF bytes=2
+  鞨
+= 
+
+<R0278> @0x3B2803 (x2) lines=1 end=FFFF bytes=2
+  鉐
+= 
+
+<R0279> @0x3B2D73 (x2) lines=1 end=FFFF bytes=2
+  眥
+= 
+
+<R0280> @0x3B3A51 (x1) lines=1 end=FFFF bytes=2
+  淺
+= 
+
+<R0281> @0x3B3B93 (x1) lines=1 end=FFFF bytes=2
+  褞
+= 
+
+<R0282> @0x3B3BDE (x1) lines=1 end=FFFE bytes=6
+  煙謝撞
+= 
+
+<R0283> @0x3B4E81 (x1) lines=1 end=FFFE bytes=2
+  榔
+= 
+
+<R0284> @0x3B4FC7 (x1) lines=1 end=FFFE bytes=4
+  γ瑩
+= 
+
+<R0285> @0x3B5F4C (x1) lines=1 end=FFFF bytes=2
+  瓔
+= 
+
+<R0286> @0x3B76B9 (x1) lines=1 end=FFFF bytes=2
+  漿
+= 
+
+<R0287> @0x3BB39F (x1) lines=1 end=FFFE bytes=2
+  瑞
+= 
+
+<R0288> @0x3BB553 (x1) lines=1 end=FFFE bytes=2
+  淆
+= 
+
+<R0289> @0x3BBC6E (x1) lines=1 end=FFFE bytes=2
+  緘
+= 
+
+<R0290> @0x3BBE9E (x1) lines=1 end=FFFF bytes=2
+  醸
+= 
+
+<R0291> @0x3C050C (x1) lines=1 end=FFFE bytes=4
+  狢炙
+= 
+
+<R0292> @0x3C08DD (x1) lines=1 end=FFFF bytes=2
+  瓏
+= 
+
+<R0293> @0x3C25DC (x1) lines=1 end=FFFF bytes=2
+  碾
+= 
+
+<R0294> @0x3C34D8 (x1) lines=1 end=FFFF bytes=2
+  √
+= 
+
+<R0295> @0x3C8F79 (x1) lines=1 end=FFFF bytes=2
+  轌
+= 
+
+<R0296> @0x3C9254 (x1) lines=1 end=FFFF bytes=6
+  珱\n珱
+= 
+
+<R0297> @0x3C9B0D (x1) lines=1 end=FFFE bytes=4
+  ャャ
+= 
+
+<R0298> @0x3CA929 (x1) lines=1 end=FFFE bytes=2
+  擾
+= 
+
+<R0299> @0x3CAB95 (x1) lines=1 end=FFFE bytes=4
+  粃裘
+= 
+
+<R0300> @0x3CB3EB (x1) lines=1 end=FFFF bytes=2
+  和
+= 
+
+<R0301> @0x3CBA73 (x1) lines=1 end=FFFF bytes=4
+  菎簪
+= 
+
+<R0302> @0x3CCB9B (x1) lines=1 end=FFFF bytes=2
+  条
+= 
+
+<R0303> @0x3D0386 (x1) lines=1 end=FFFF bytes=2
+  擾
+= 
+
+<R0304> @0x3D0F9B (x1) lines=1 end=FFFE bytes=2
+  拭
+= 
+
+<R0305> @0x3D14E2 (x1) lines=1 end=FFFE bytes=2
+  ⅰ
+= 
+
+<R0306> @0x3D2E95 (x1) lines=1 end=FFFF bytes=2
+  紆
+= 
+
+<R0307> @0x3D2FD5 (x1) lines=1 end=FFFF bytes=2
+  沛
+= 
+
+<R0308> @0x3D4FC5 (x1) lines=1 end=FFFE bytes=2
+  綷
+= 
+
+<R0309> @0x3D4FD7 (x1) lines=1 end=FFFE bytes=6
+  矣珥狒
+= 
+
+<R0310> @0x3D7264 (x4) lines=1 end=FFFF bytes=2
+  濱
+= 
+
+<R0311> @0x3DBD69 (x2) lines=1 end=FFFE bytes=2
+  恊
+= 
+
+<R0312> @0x3DD09A (x1) lines=1 end=FFFF bytes=2
+  釶
+= 
+
+<R0313> @0x3E2E5D (x2) lines=1 end=FFFE bytes=2
+  靫
+= 
+
+<R0314> @0x3E31F1 (x2) lines=1 end=FFFF bytes=2
+  埔
+= 
+
+<R0315> @0x3E343E (x2) lines=1 end=FFFE bytes=2
+  璞
+= 
+
+<R0316> @0x3E3985 (x2) lines=1 end=FFFF bytes=2
+  鑵
+= 
+
+<R0317> @0x3E7B3D (x1) lines=1 end=FFFE bytes=2
+  櫤
+= 
+
+<R0318> @0x3E8AC4 (x1) lines=1 end=FFFE bytes=2
+  蝉
+= 
+
+<R0319> @0x3EE00E (x1) lines=1 end=FFFF bytes=2
+  燾
+= 
+
+<R0320> @0x3F1576 (x2) lines=1 end=FFFF bytes=2
+  熾
+= 
+
+<R0321> @0x3F16B8 (x2) lines=1 end=FFFF bytes=2
+  謠
+= 
+
+<R0322> @0x3F1EE4 (x2) lines=1 end=FFFF bytes=2
+  鞜
+= 
+
+<R0323> @0x3F4AB7 (x1) lines=1 end=FFFF bytes=2
+  驎
+= 
+
+<R0324> @0x3F4C9F (x1) lines=1 end=FFFF bytes=2
+  戻
+= 
+
+<R0325> @0x3F4DB1 (x1) lines=1 end=FFFF bytes=2
+  茵
+= 
+
+<R0326> @0x3F608E (x1) lines=1 end=FFFF bytes=2
+  鷽
+= 
+
+<R0327> @0x3FA4EF (x1) lines=1 end=FFFE bytes=2
+  午
+= 
+
+<R0328> @0x3FA90C (x1) lines=1 end=FFFF bytes=2
+  缶
+= 
+
+<R0329> @0x3FB090 (x1) lines=1 end=FFFF bytes=2
+  Α
+= 
+
+<R0330> @0x3FB25B (x1) lines=1 end=FFFE bytes=2
+  ぱ
+= 
+
+<R0331> @0x3FB454 (x1) lines=1 end=FFFF bytes=2
+  已
+= 
+
+<R0332> @0x3FB53A (x1) lines=1 end=FFFF bytes=2
+  卅
+= 
+
+<R0333> @0x3FC56C (x1) lines=1 end=FFFF bytes=2
+  璞
+= 
+
+<R0334> @0x3FE781 (x1) lines=1 end=FFFF bytes=2
+  狒
+= 
+
+<R0335> @0x3FE8DF (x1) lines=1 end=FFFF bytes=2
+  頏
+= 
+
+<R0336> @0x3FF98B (x1) lines=1 end=FFFE bytes=2
+  弧
+= 
+
+<R0337> @0x40207B (x1) lines=1 end=FFFE bytes=2
+  笘
+= 
+
+<R0338> @0x403B9A (x1) lines=1 end=FFFF bytes=2
+  迴
+= 
+
+<R0339> @0x4096CB (x1) lines=1 end=FFFE bytes=2
+  迴
+= 
+
+<R0340> @0x409703 (x1) lines=1 end=FFFE bytes=2
+  駮
+= 
+
+<R0341> @0x4097D9 (x1) lines=1 end=FFFE bytes=2
+  ┨
+= 
+
+<R0342> @0x40AB40 (x1) lines=1 end=FFFF bytes=2
+  傴
+= 
+
+<R0343> @0x40B288 (x1) lines=1 end=FFFE bytes=2
+  踐
+= 
+
+<R0344> @0x40D1A4 (x1) lines=1 end=FFFF bytes=2
+  矣
+= 
+
+<R0345> @0x40D25A (x1) lines=1 end=FFFF bytes=2
+  ㎜
+= 
+
+<R0346> @0x43811F (x1) lines=1 end=FFFF bytes=4
+  ∞勝
+= 
+
+<R0347> @0x438A66 (x1) lines=1 end=FFFE bytes=2
+  毯
+= 
+
+<R0348> @0x439B45 (x1) lines=1 end=FFFE bytes=2
+  沆
+= 
+
+<R0349> @0x439E2E (x1) lines=1 end=FFFE bytes=2
+  褶
+= 
+
+<R0350> @0x43B2AA (x1) lines=1 end=FFFE bytes=2
+  找
+= 
+
+<R0351> @0x43C479 (x1) lines=1 end=FFFF bytes=2
+  ∽
+= 
+
+<R0352> @0x43D492 (x1) lines=1 end=FFFE bytes=2
+  靤
+= 
+
+<R0353> @0x43D683 (x1) lines=1 end=FFFF bytes=2
+  浅
+= 
+
+<R0354> @0x43E287 (x1) lines=1 end=FFFF bytes=2
+  沺
+= 
+
+<R0355> @0x44056D (x1) lines=1 end=FFFF bytes=2
+  飾
+= 
+

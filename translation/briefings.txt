@@ -1,0 +1,1335 @@
+# Mission briefings (scrolling intro text). One block per briefing.
+# Each "= " line is one screen line: max 28 characters (14 cells). Use "." for an empty line.
+# Rendered in CAPITALS (lower case is folded to upper case). Full-width Japanese characters are allowed
+# (e.g. the original "ＭＩＳＳＩＯＮ　０１" header) and take 2 characters of width each.
+# Limits per briefing: no more lines than the Japanese, and no more bytes (shown as bytes=).
+
+## M01 @0x414831 lines=17 bytes=306
+  ＭＩＳＳＩＯＮ　０１
+  　「リアル・ファイト」
+  ·
+  　月面で戦闘訓練中のキリュウ
+  とレトラーデの近くに正体不明
+  の飛行体が接近
+  　正規の部隊が到着するまでの
+  間、２機に迎撃が指示された。
+  　２人にとって初めての実戦で
+  あった・・・。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プレーヤー全滅
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０１
+=  "REAL FIGHT"
+= .
+=  KIRYU AND RETLARDE ARE
+= TRAINING ON THE MOON WHEN
+= UNKNOWN CRAFT APPEAR.
+=  THE TWO MUST HOLD THEM OFF
+= UNTIL REGULAR UNITS ARRIVE.
+= THEIR FIRST REAL BATTLE...
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  ALL PLAYER UNITS LOST
+= *TURN LIMIT
+=  NONE
+
+## M02 @0x4161E3 lines=21 bytes=448
+  ＭＩＳＳＩＯＮ　０２
+  　「ミンメイ・アタック」
+  ·
+  　敵はゼントラーディ軍と判明
+  した。前回の戦闘での活躍で正
+  規兵となったキリュウとレトラ
+  ーデの２人は、カイ・ローダ小
+  尉長率いるアップル小隊へ配属
+  になった。最初の任務は今度の
+  戦闘を引き起こした敵艦の偵察
+  及び撃沈である。
+  　今回の任務はミンメイ・アタ
+  ックを使用する事により、有利
+  な状況で戦えるはずであった。
+  ·
+  ＊勝利条件
+  　敵艦の破壊
+  ＊敗北条件
+  　プレーヤー全滅
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０２
+=  "MINMAY ATTACK"
+= .
+=  THE ENEMY PROVES TO BE THE
+= ZENTRADI. PROMOTED AFTER THE
+= LAST BATTLE, KIRYU AND
+= RETLARDE JOIN APPLE PLATOON
+= UNDER LT. KAI RODA. THEIR
+= FIRST TASK: SCOUT AND SINK
+= THE SHIP BEHIND THE ATTACK.
+=  WITH THE MINMAY ATTACK, THE
+= BATTLE SHOULD BE IN THEIR
+= FAVOR.
+= .
+= *VICTORY
+=  DESTROY THE ENEMY SHIP
+= *DEFEAT
+=  ALL PLAYER UNITS LOST
+= *TURN LIMIT
+=  NONE
+
+## M03 @0x4176CB lines=25 bytes=544
+  ＭＩＳＳＩＯＮ　０３
+  　「エスコート」
+  ·
+  　ミンメイ・アタックをやぶら
+  れたキリュウ達は苦戦しつつも
+  敵艦を撃破。その後、空母コン
+  ステレーションへ転属となる。
+  　そのころ土星空域にゼントラ
+  ーディ本体がデ・フォールド。
+  その中には、かつてのブリタイ
+  の部下、カムジンの姿もあり、
+  彼の策略によりミンメイ・アタ
+  ックはその効果を失った。
+  　彼らは歌を入手し、全宇宙を
+  制圧する事をもくろみ、地球の
+  前衛基地である月に攻撃をかけ
+  てきた。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　アームドの破壊
+  　およびデストロイヤーの破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０３
+=  "ESCORT"
+= .
+=  THOUGH THE MINMAY ATTACK
+= FAILED, KIRYU'S TEAM STILL
+= SANK THE ENEMY SHIP, THEN
+= TRANSFERRED TO THE CARRIER
+= CONSTELLATION.
+=  MEANWHILE, THE ZENTRADI
+= MAIN FLEET DEFOLDED NEAR
+= SATURN. AMONG THEM WAS
+= KAMJIN, ONCE BRITAI'S MAN,
+= WHOSE SCHEME ROBBED THE
+= MINMAY ATTACK OF ITS POWER.
+=  SEEKING SONG TO CONQUER THE
+= UNIVERSE, THEY STRIKE THE
+= MOON, EARTH'S FORWARD BASE.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  ARMD AND DESTROYER LOST
+= *TURN LIMIT
+=  NONE
+
+## M04 @0x419178 lines=26 bytes=550
+  ＭＩＳＳＩＯＮ　０４
+  　「エスケープ」
+  ·
+  　ゼントラーディ軍を追い、メ
+  ルトランディー軍までも戦線に
+  乱入。戦況はますます混乱の度
+  合いを深めていった。
+  　メルトランディーは女ばかり
+  の巨人兵で、ゼントラーディと
+  は逆の構成である。
+  　このままでは不利と判断した
+  ブリタイは一旦地球へ撤退する
+  事を決意。残存の全艦隊が集結
+  し、地球へと発進した。しかし
+  地球との間には、メルトランデ
+  ィー軍の追撃部隊が待機してい
+  た。
+  ·
+  ＊勝利条件
+  　敵全滅
+  　または統合軍全艦船の脱出
+  ＊敗北条件
+  　アームドの破壊
+  　および統合軍艦船の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０４
+=  "ESCAPE"
+= .
+=  CHASING THE ZENTRADI, THE
+= MELTRANDI JOIN THE FRAY, AND
+= THE WAR GROWS EVER MORE
+= CHAOTIC.
+=  THE MELTRANDI ARE GIANT
+= WOMEN WARRIORS, THE MIRROR
+= IMAGE OF THE ZENTRADI.
+=  AS THE ODDS TURN, BRITAI
+= RETREATS TO EARTH. HIS FLEET
+= REGROUPS AND SETS OFF, BUT A
+= MELTRANDI FORCE LIES IN WAIT
+= ALONG THE WAY.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES OR
+=  ALL U.N. SHIPS ESCAPE
+= *DEFEAT
+=  ARMD AND U.N. SHIPS LOST
+= *TURN LIMIT
+=  NONE
+
+## M05 @0x41A719 lines=26 bytes=578
+  ＭＩＳＳＩＯＮ　０５
+  　「タイムリミット」
+  ·
+  　敵の包囲網をからくも突破し
+  キリュウ達。
+  　敵の追撃隊の指揮官であった
+  ミスティーは、部下を倒した統
+  合軍に対し、反撃にでた。
+  　大気圏突入中の艦艇は、きわ
+  めて無防備で、敵に攻撃された
+  ら、ひとたまりもない。キリュ
+  ウ達は突入時の安全を確保する
+  ため、敵の迎撃に発進した。タ
+  イムリミットは９００秒。時間
+  内に敵を突破できなければ、作
+  戦は失敗してしまう。
+  　今、大気圏上で激しい戦いが
+  行われようとしていた・・・。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　アームドの破壊
+  　またはターンオーバー
+  ＊ターン制限
+  　１５ターンまで
+= ＭＩＳＳＩＯＮ　０５
+=  "TIME LIMIT"
+= .
+=  KIRYU'S TEAM BARELY BROKE
+= THROUGH THE ENEMY'S NET.
+=  MISTY, WHO LED THE PURSUIT,
+= STRIKES BACK AT THE U.N. FOR
+= DOWNING HER TROOPS.
+=  SHIPS ENTERING THE
+= ATMOSPHERE ARE ALL BUT
+= DEFENSELESS, SO KIRYU'S TEAM
+= LAUNCHES TO COVER THEM.
+= THE TIME LIMIT: 900 SECONDS.
+= IF THEY CAN'T BREAK THROUGH
+= IN TIME, THE MISSION FAILS.
+=  A FIERCE BATTLE IS ABOUT TO
+= BEGIN HIGH ABOVE EARTH...
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  ARMD LOST OR TIME RUNS OUT
+= *TURN LIMIT
+=  15 TURNS
+
+## M06 @0x41C088 lines=18 bytes=346
+  ＭＩＳＳＩＯＮ　０６
+  　「ミスティー」
+  ·
+  　地球に撤退した統合軍は戦力
+  の再建に必死になっていた。地
+  球の防衛体勢はまだ完成されて
+  いないので、偵察機によるパト
+  ロールが行われた。地球に降り
+  たキリュウ達も、そんなパトロ
+  ール隊の護衛任務に出撃してい
+  た。
+  ·
+  ＊勝利条件
+  　ミスティー機の破壊
+  ＊敗北条件
+  　アームドの破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０６
+=  "MISTY"
+= .
+=  BACK ON EARTH, THE U.N.
+= RACES TO REBUILD ITS FORCES.
+= WITH EARTH'S DEFENSES STILL
+= INCOMPLETE, RECON PLANES
+= PATROL THE SKIES. KIRYU'S
+= TEAM FLIES ESCORT FOR ONE.
+= .
+= *VICTORY
+=  DESTROY MISTY
+= *DEFEAT
+=  ARMD LOST
+= *TURN LIMIT
+=  NONE
+
+## M07 @0x41D953 lines=18 bytes=382
+  ＭＩＳＳＩＯＮ　０７
+  　「インサイダー」
+  ·
+  　今までの功績を認められたキ
+  リュウは、中隊長として、新造
+  空母「プロメテウス２」に配属
+  された。
+  　そのころメルトランディーの
+  指揮官ミスティーは初めての敗
+  北を知り、怒りを覚えていた。
+  彼女はプロトカルチャーの文化
+  の力に負けたと思い込み、潜入
+  作戦を開始したのであった。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+= ＭＩＳＳＩＯＮ　０７
+=  "INSIDER"
+= .
+=  FOR HIS ACHIEVEMENTS, KIRYU
+= IS NAMED COMPANY LEADER
+= ABOARD THE NEW CARRIER
+= PROMETHEUS 2.
+=  MEANWHILE, MISTY SEETHES AT
+= HER FIRST DEFEAT. SURE SHE
+= LOST TO PROTOCULTURE'S
+= CULTURE, SHE BEGINS AN
+= INFILTRATION OPERATION.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+
+## M08 @0x41F3C9 lines=26 bytes=568
+  ＭＩＳＳＩＯＮ　０８
+  　「インターセプト」
+  ·
+  　地球の都市の潜入に成功した
+  ミスティー。しかし文化を持た
+  ぬ彼女達にとって、そこは非常
+  に理解できない事の多い場所で
+  あった。
+  　特に男と女が別々に暮らし、
+  争い合ってきた彼女達にとって
+  男と女が一緒に暮らしている事
+  実は、彼女を驚かせた。
+  　一方、ゼントラーディ軍の指
+  揮官ゲランは、都市を破壊する
+  ために部下を率いて出撃する。
+  　そのためキリュウ達、ホーン
+  ド中隊はゲランの迎撃に向かっ
+  たのであった。
+  ·
+  ＊勝利条件
+  　ゲラン機の破壊
+  ＊敗北条件
+  　プロメテウス２の破壊
+  　またはＮＰＣの全滅
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０８
+=  "INTERCEPT"
+= .
+=  MISTY HAS SLIPPED INTO AN
+= EARTH CITY. BUT FOR WOMEN
+= WITHOUT CULTURE, IT IS A
+= PLACE FULL OF MYSTERIES.
+=  HAVING LIVED APART FROM MEN
+= AND AT WAR WITH THEM, SHE IS
+= STUNNED TO SEE MEN AND WOMEN
+= LIVING TOGETHER.
+=  MEANWHILE, ZENTRADI LEADER
+= GERAN SORTIES TO DESTROY THE
+= CITY, AND KIRYU'S HORNED
+= COMPANY MOVES TO INTERCEPT.
+= .
+= *VICTORY
+=  DESTROY GERAN
+= *DEFEAT
+=  PROMETHEUS 2 LOST OR
+=  ALL ALLIES LOST
+= *TURN LIMIT
+=  NONE
+
+## M09 @0x421081 lines=23 bytes=474
+  ＭＩＳＳＩＯＮ　０９
+  　「コンタクト」
+  ·
+  　久しぶりに街に出てみたキリ
+  ュウは、ミスティーという女性
+  と知り合う。気が合った２人は
+  一緒に街で遊ぶが、途中ゼント
+  ラーディ軍の攻撃が始まった。
+  　都市は前回の戦闘で多大な被
+  害を受けており、これ以上の損
+  害は避ける必要がある。
+  　敵の都市侵攻を未然に防ぎ、
+  敵を迎撃しなければならないの
+  だ。
+  ·
+  ＊勝利条件
+  　ゲラン機の撃破
+  ＊敗北条件
+  　プロメテウス２の破壊
+  　または敵の都市侵攻
+  　（左下への侵入）
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　０９
+=  "CONTACT"
+= .
+=  ON A RARE TRIP INTO TOWN,
+= KIRYU MEETS A WOMAN NAMED
+= MISTY. THEY HIT IT OFF AND
+= SPEND THE DAY TOGETHER UNTIL
+= A ZENTRADI ATTACK BEGINS.
+=  THE CITY WAS BADLY DAMAGED
+= IN THE LAST BATTLE AND MUST
+= BE SPARED ANY MORE HARM.
+=  THE ENEMY MUST BE STOPPED
+= BEFORE IT REACHES THE CITY.
+= .
+= *VICTORY
+=  DESTROY GERAN
+= *DEFEAT
+=  PROMETHEUS 2 LOST OR
+=  ENEMY INVADES THE CITY
+=  (REACHES BOTTOM LEFT)
+= *TURN LIMIT
+=  NONE
+
+## M10 @0x42387C lines=16 bytes=318
+  ＭＩＳＳＩＯＮ　１０
+  　「ストライク・ミッション」
+  ·
+  　たびたび都市を攻撃してくる
+  ゲランに対し、統合軍は反撃を
+  決意。海岸付近に展開中のゲラ
+  ン艦隊を捕捉。総攻撃をしかけ
+  た。目標は艦隊旗艦、一撃必殺
+  の強襲作戦が開始された。
+  ·
+  ＊勝利条件
+  　ゲラン艦破壊
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１０
+=  "STRIKE MISSION"
+= .
+=  TIRED OF GERAN'S RAIDS ON
+= THE CITY, THE U.N. STRIKES
+= BACK, CORNERING HIS FLEET
+= NEAR THE COAST. TARGET: HIS
+= FLAGSHIP, IN ONE DECISIVE
+= ASSAULT.
+= .
+= *VICTORY
+=  SINK GERAN'S SHIP
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M11 @0x425185 lines=22 bytes=448
+  ＭＩＳＳＩＯＮ　１１
+  　「アゲイン」
+  ·
+  　メルトランディーの地球での
+  行動が活発になっていた。そん
+  な中、プロメテウス２はメルト
+  ランディーの偵察艦を捕捉した
+  偵察艦を逃せば、じきに他の部
+  隊が応援に来てしまうため、敵
+  艦を逃してはならない。
+  　確実に敵艦を沈める事が、今
+  回の任務の全てだ。
+  ·
+  ＊勝利条件
+  　敵艦の全滅
+  ＊敗北条件
+  　プロメテウス２
+  　およびキリュウ機の撃破
+  　または敵艦に撤退された時
+  　（右端への移動）
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１１
+=  "AGAIN"
+= .
+=  MELTRANDI ACTIVITY ON EARTH
+= IS ON THE RISE. AMID THIS,
+= PROMETHEUS 2 SPOTS A
+= MELTRANDI RECON SHIP. IF IT
+= ESCAPES, REINFORCEMENTS WILL
+= SOON FOLLOW, SO IT MUST NOT
+= GET AWAY.
+=  SINKING THE ENEMY SHIPS IS
+= THE WHOLE MISSION.
+= .
+= *VICTORY
+=  SINK ALL ENEMY SHIPS
+= *DEFEAT
+=  PROMETHEUS 2 OR KIRYU
+=  DOWNED, OR ENEMY SHIPS
+=  ESCAPE (REACH RIGHT EDGE)
+= *TURN LIMIT
+=  NONE
+
+## M12 @0x42718A lines=20 bytes=420
+  ＭＩＳＳＩＯＮ　１２
+  　「バーニング・ポイント」
+  ·
+  　哨戒行動中のプロメテウス２
+  は、ゼントランとメルトランと
+  の激しい戦闘を確認した。
+  　メルトランディー軍の劣勢は
+  あきらかで、全滅も時間の問題
+  と思われた。
+  　その中にミスティーの姿を見
+  つけたキリュウは、彼女を助け
+  るために仲間と共に出撃した。
+  ·
+  ＊勝利条件
+  　ゼントラーディ軍の全滅
+  ＊敗北条件
+  　プロメテウス２
+  　及びミスティー機の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１２
+=  "BURNING POINT"
+= .
+=  ON PATROL, PROMETHEUS 2
+= SPOTS A FIERCE BATTLE
+= BETWEEN ZENTRAN AND MELTRAN.
+=  THE MELTRANDI ARE CLEARLY
+= LOSING, AND THEIR DEFEAT
+= SEEMS ONLY A MATTER OF TIME.
+=  SPOTTING MISTY AMONG THEM,
+= KIRYU SORTIES WITH HIS
+= FRIENDS TO SAVE HER.
+= .
+= *VICTORY
+=  ROUT THE ZENTRADI
+= *DEFEAT
+=  PROMETHEUS 2 OR MISTY
+=  DOWNED
+= *TURN LIMIT
+=  NONE
+
+## M13 @0x428978 lines=26 bytes=566
+  ＭＩＳＳＩＯＮ　１３
+  　「ディフェンス・ライン」
+  ·
+  　敵であるキリュウ達に助けら
+  れ、悩むミスティー。また人間
+  をプロトカルチャーと判断した
+  レプレンティスは、メルトラン
+  ディーの部隊の地球撤退を決意
+  した。
+  　その頃ゼントラーディ軍では
+  部下のゲラン部隊を全滅された
+  ブラザードの激しい反撃が始ま
+  った。
+  　今回の戦闘も敵の都市侵攻を
+  食い止めなければならない。
+  　非常に苦しい戦いになる事は
+  誰の目にも明らかだった。
+  ·
+  ＊勝利条件
+  　ブラザード艦の破壊。
+  ＊敗北条件
+  　プロメテウス２の破壊
+  　または敵の都市侵攻
+  　（左下都市部への侵攻）
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１３
+=  "DEFENSE LINE"
+= .
+=  SAVED BY KIRYU AND HIS
+= FRIENDS, HER ENEMIES, MISTY
+= IS TORN. LAPRENTIS, JUDGING
+= HUMANS TO BE PROTOCULTURE,
+= ORDERS THE MELTRANDI OFF
+= EARTH.
+=  MEANWHILE, BRAZARD, WHOSE
+= SUBORDINATE GERAN'S UNIT WAS
+= WIPED OUT, LAUNCHES A FIERCE
+= COUNTERATTACK.
+=  ONCE AGAIN THE ENEMY MUST
+= BE KEPT OUT OF THE CITY.
+=  ALL KNOW IT WILL BE A
+= GRUELING BATTLE.
+= .
+= *VICTORY
+=  SINK BRAZARD'S SHIP
+= *DEFEAT
+=  PROMETHEUS 2 LOST OR
+=  ENEMY INVADES THE CITY
+=  (BOTTOM-LEFT CITY AREA)
+= *TURN LIMIT
+=  NONE
+
+## M14 @0x429F03 lines=23 bytes=466
+  ＭＩＳＳＩＯＮ　１４
+  　「アンブッシュ」
+  ·
+  　自分の気持ちが整理できず、
+  悩み続けるミスティー。そこで
+  キリュウに合って話しだけでも
+  してみようと、再びマイクロー
+  ン化を行うのであった。
+  　その頃キリュウ達は、哨戒中
+  のライルからの連絡が途絶えた
+  事を知り、至急現場に向かって
+  いた。
+  　そこでキリュウ達は信じられ
+  ないものを見る事になる・・・
+  ·
+  ＊勝利条件
+  　敵全滅
+  　またはＰＣの脱出
+  　（画面端への移動）
+  ＊敗北条件
+  　キリュウ機の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１４
+=  "AMBUSH"
+= .
+=  UNABLE TO SORT OUT HER
+= FEELINGS, MISTY MICRONIZES
+= AGAIN, HOPING AT LEAST TO
+= TALK WITH KIRYU.
+=  MEANWHILE, KIRYU'S TEAM
+= LEARNS THAT LYLE, OUT ON
+= PATROL, HAS GONE SILENT, AND
+= RUSHES TO THE SCENE.
+=  THERE, THEY WILL WITNESS
+= THE UNBELIEVABLE...
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES OR
+=  PLAYER ESCAPES
+=  (REACH MAP EDGE)
+= *DEFEAT
+=  KIRYU DOWNED
+= *TURN LIMIT
+=  NONE
+
+## M15 @0x42C05F lines=27 bytes=606
+  ＭＩＳＳＩＯＮ　１５
+  　「ピケット・ライン」
+  ·
+  　ライルの策略により、キリュ
+  ウ達がいない間に、母艦プロメ
+  テウス２が攻撃を受けていた。
+  　その事を知り、慌てて帰艦し
+  たキリュウ達の見たものは、無
+  事な姿の母艦とたった１機のバ
+  ルキリーであった。
+  　そのバルキリーにはミスティ
+  ーが搭乗しており、彼女がゼン
+  トランの攻撃から母艦を守った
+  のだ。そして彼女は亡命を認め
+  られ、ついにキリュウと共に戦
+  う事になる。
+  　今、大気圏を脱出しようとす
+  るキリュウ達の前には、衛星軌
+  道上で待ち構えるメルトランデ
+  ィー軍の姿があった。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１５
+=  "PICKET LINE"
+= .
+=  THANKS TO LYLE'S SCHEME,
+= PROMETHEUS 2 CAME UNDER
+= ATTACK WHILE KIRYU'S TEAM
+= WAS AWAY.
+=  RUSHING BACK, THEY FIND THE
+= SHIP UNHARMED, WITH A LONE
+= VALKYRIE BESIDE IT.
+=  ITS PILOT: MISTY. SHE HAD
+= DEFENDED THE SHIP FROM THE
+= ZENTRAN. NOW GRANTED ASYLUM,
+= SHE AT LAST FIGHTS ALONGSIDE
+= KIRYU.
+=  AS THEY TRY TO LEAVE THE
+= ATMOSPHERE, MELTRANDI FORCES
+= AWAIT THEM IN ORBIT.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M16 @0x1FA500 lines=20 bytes=420
+  ＭＩＳＳＩＯＮ　１６
+  　「ストライク・スルー」
+  ·
+  　ゼントラーディと統合軍を相
+  手に２面戦争を続けてきたメル
+  トランディーは、多くの戦力を
+  失い疲弊しきっていた。ここを
+  一撃すれば、メルトランディー
+  の撤退は確実とみられ、時を移
+  さず、統合軍の攻撃がメルトラ
+  ンディーに集中。キリュウ達、
+  プロメテウス２も敵前衛艦隊へ
+  突入して行った。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１６
+=  "STRIKE THROUGH"
+= .
+=  FIGHTING A TWO-FRONT WAR
+= AGAINST THE ZENTRADI AND THE
+= U.N., THE MELTRANDI ARE
+= BADLY WEAKENED. ONE MORE
+= BLOW SHOULD FORCE A RETREAT,
+= SO THE U.N. QUICKLY FOCUSES
+= ITS ATTACK ON THEM. KIRYU'S
+= TEAM AND PROMETHEUS 2 CHARGE
+= THE ENEMY VANGUARD.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M17 @0x42E6A8 lines=18 bytes=338
+  ＭＩＳＳＩＯＮ　１７
+  　「キル・ゾーン」
+  ·
+  　統合軍は、ついにレプレンテ
+  ィス本体と決戦状態に突入。こ
+  こにゼントラーディが乱入し、
+  戦闘は混乱状態となった。
+  　そんな中、キリュウ達もこの
+  バトルロイヤルを生き残るべく
+  連日連夜の出撃を繰り返してい
+  た。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１７
+=  "KILL ZONE"
+= .
+=  THE U.N. FINALLY CLASHES
+= WITH LAPRENTIS'S MAIN FORCE.
+= THEN THE ZENTRADI BARGE IN,
+= AND CHAOS ERUPTS.
+=  KIRYU'S TEAM SORTIES DAY
+= AND NIGHT TO SURVIVE THIS
+= BATTLE ROYALE.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M18 @0x4300A4 lines=21 bytes=446
+  ＭＩＳＳＩＯＮ　１８
+  　「ストライクス・バック」
+  ·
+  　著しく戦力を失ったメルトラ
+  ンディー軍は、全軍一斉フォー
+  ルドを行い、戦場を離脱してい
+  った。
+  　ライルは、統合軍がこの戦闘
+  で少なからぬ被害を受けたのを
+  見てとり、配下の部隊に出撃命
+  令を下した。プロトカルチャー
+  にとどめをさすために・・・。
+  　キリュウ達はライル部隊の迎
+  撃に向かったのであった。
+  ·
+  ＊勝利条件
+  　ライル機の撃破
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１８
+=  "STRIKES BACK"
+= .
+=  BADLY DEPLETED, THE
+= MELTRANDI FOLD OUT ALL AT
+= ONCE AND LEAVE THE FIELD.
+=  SEEING THE U.N. BADLY HURT
+= BY THE BATTLE, LYLE ORDERS
+= HIS FORCES OUT TO FINISH OFF
+= THE PROTOCULTURE...
+=  KIRYU'S TEAM HEADS OUT TO
+= INTERCEPT LYLE'S UNIT.
+= .
+= *VICTORY
+=  DESTROY LYLE
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M19 @0x221CAA lines=20 bytes=394
+  ＭＩＳＳＩＯＮ　１９
+  　「リベレーション」
+  ·
+  　自分の心に迷いがある事に気
+  付いたライルだが、彼にはゼン
+  トランのエースパイロットとし
+  ての誇りを捨てる事はできなか
+  った。
+  　再度、彼はプロメテウス２を
+  撃沈するべくギルーザ・フリー
+  を駆り出撃する。
+  　ライルとキリュウ達との戦い
+  が、再び始まろうとしていた。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　１９
+=  "LIBERATION"
+= .
+=  LYLE REALIZES HIS HEART IS
+= WAVERING, YET HE CANNOT
+= ABANDON HIS PRIDE AS A
+= ZENTRAN ACE.
+=  ONCE AGAIN HE SORTIES IN
+= HIS GILUZA FREE TO SINK
+= PROMETHEUS 2.
+=  THE BATTLE BETWEEN LYLE AND
+= KIRYU'S TEAM BEGINS ANEW.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M20 @0x2C131D lines=26 bytes=606
+  ＭＩＳＳＩＯＮ　２０
+  　「ムーン・ベース」
+  ·
+  　ライルの情報によって、敵に
+  ミンメイ・アタックが効かない
+  理由が判明した。カムジンがプ
+  ロトカルチャーの通信装置を起
+  動させ、こちらの通信が割り込
+  めないようにしていたのだ。そ
+  のためキリュウ達は別動隊とし
+  て統合軍主力から分離し、カム
+  ジンから通信装置を奪う任務を
+  命じられ、まず陽動として月基
+  地の奪回作戦が開始された。
+  　今回の作戦は奇襲作戦のため
+  敵の本隊が来る前に基地を制圧
+  する必要がある。迅速な行動の
+  求められる戦いになりそうだ。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２の破壊
+  　およびターンオーバー
+  ＊ターン制限
+  　１０ターン
+= ＭＩＳＳＩＯＮ　２０
+=  "MOON BASE"
+= .
+=  LYLE'S INTEL REVEALS WHY
+= THE MINMAY ATTACK FAILED:
+= KAMJIN ACTIVATED A
+= PROTOCULTURE COMM DEVICE
+= THAT BLOCKS OUR SIGNAL.
+=  SO KIRYU'S TEAM SPLITS FROM
+= THE MAIN U.N. FORCE TO SEIZE
+= THE DEVICE FROM KAMJIN. AS A
+= DIVERSION, AN OPERATION TO
+= RETAKE MOON BASE BEGINS.
+=  IT IS A SURPRISE ATTACK:
+= THE BASE MUST FALL BEFORE
+= ENEMY MAIN FORCES ARRIVE.
+= SPEED WILL BE EVERYTHING.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2 LOST OR
+=  TURN LIMIT REACHED
+= *TURN LIMIT
+=  10 TURNS
+
+## M21 @0x2CFAD1 lines=18 bytes=366
+  ＭＩＳＳＩＯＮ　２１
+  　「マース・エリア」
+  ·
+  　月面基地を奪回後、キリュウ
+  達統合軍は、カムジンを追って
+  火星に向かった。
+  　それを察知したカムジンは部
+  下のグリムゾに迎撃を命じる。
+  プロメテウス２は、今、ゼント
+  ラーディの大部隊が待ち受ける
+  空域に突入しようとしていた。
+  ·
+  ＊勝利条件
+  　クリムゾ機の破壊
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　２１
+=  "MARS AREA"
+= .
+=  AFTER RETAKING MOON BASE,
+= KIRYU AND THE U.N. CHASE
+= KAMJIN TO MARS.
+=  SENSING THIS, KAMJIN ORDERS
+= HIS MAN CRIMZO TO INTERCEPT.
+= PROMETHEUS 2 NOW ENTERS AN
+= AREA WHERE A HUGE ZENTRADI
+= FORCE LIES IN WAIT.
+= .
+= *VICTORY
+=  DESTROY CRIMZO
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M22 @0x2DEBA6 lines=27 bytes=626
+  ＭＩＳＳＩＯＮ　２２
+  　「カウンター・アタック」
+  ·
+  　激闘のすえ、ついにカムジン
+  艦を捕捉したキリュウ達。
+  　カムジンは時間をかせぐため
+  もう１人の部下、ジンナを迎撃
+  に向かわせた。
+  　そこでジンナは、強力な対要
+  塞攻撃用の大型主砲搭載艦で出
+  撃、プロメテウス２を狙ってい
+  た。しかし、この主砲は発射ま
+  でのエネルギー充填に多大な時
+  間を消費する。だがその威力は
+  衛星程度のものなら一撃で破壊
+  できる程の物である。
+  　キリュウ達は、この大型主砲
+  のエネルギー充填までの間に、
+  撃沈しなければならないのだ。
+  ·
+  ＊勝利条件
+  　ジンナ艦の破壊
+  ＊敗北条件
+  　プロメテウス２の破壊
+  　およびターンオーバー
+  ＊ターン制限
+  　１０ターン
+= ＭＩＳＳＩＯＮ　２２
+=  "COUNTERATTACK"
+= .
+=  AFTER FIERCE FIGHTING,
+= KIRYU'S TEAM HAS KAMJIN'S
+= SHIP IN ITS SIGHTS.
+=  TO BUY TIME, KAMJIN SENDS
+= ANOTHER SUBORDINATE, JINNA,
+= TO INTERCEPT THEM.
+=  JINNA SORTIES IN A WARSHIP
+= WITH A HUGE ANTI-FORTRESS
+= CANNON, TARGETING
+= PROMETHEUS 2. IT TAKES LONG
+= TO CHARGE, BUT ONE SHOT CAN
+= DESTROY A WHOLE MOON.
+=  KIRYU'S TEAM MUST SINK IT
+= BEFORE THE CANNON CHARGES.
+= .
+= *VICTORY
+=  SINK JINNA'S SHIP
+= *DEFEAT
+=  PROMETHEUS 2 LOST OR
+=  TURN LIMIT REACHED
+= *TURN LIMIT
+=  10 TURNS
+
+## M23 @0x2EE436 lines=22 bytes=454
+  ＭＩＳＳＩＯＮ　２３
+  　「ブラド、フリート」
+  ·
+  　統合軍は通信装置を奪回する
+  ため、執拗にカムジン艦を追っ
+  ていた。
+  　カムジンは強襲機動ポット、
+  「ミッグ・ピット」の修理を急
+  ぐが間に合わず、事態を見かね
+  た総指令ボドル・ブラドはカム
+  ジンを援護するため、主力部隊
+  の一部を増援に向かわせたので
+  あった。
+  ·
+  ＊勝利条件
+  　敵全滅
+  　またはカムジン艦脱出まで
+  　生き残る事
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　カムジン艦の脱出により終了
+= ＭＩＳＳＩＯＮ　２３
+=  "BODOLZAA FLEET"
+= .
+=  TO SEIZE THE COMM DEVICE,
+= THE U.N. RELENTLESSLY CHASES
+= KAMJIN'S SHIP.
+=  KAMJIN RUSHES TO REPAIR HIS
+= ASSAULT POD, THE MIGPIT, BUT
+= TIME IS SHORT. SEEING THIS,
+= SUPREME COMMANDER BODOLZAA
+= SENDS PART OF HIS MAIN FORCE
+= TO BACK KAMJIN UP.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES OR
+=  SURVIVE UNTIL KAMJIN'S
+=  SHIP ESCAPES
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  ENDS WHEN KAMJIN ESCAPES
+
+## M24 @0x2FE372 lines=24 bytes=522
+  ＭＩＳＳＩＯＮ　２４
+  　「ダイダロス・アタック」
+  ·
+  　ついにカムジン艦を完全に捕
+  捉したキリュウ達。プロメテウ
+  ス２はこのままカムジン艦にダ
+  イダロス・アタックを行い、艦
+  内部に侵入。通信装置を奪取す
+  る強襲作戦が発動された。
+  　プロメテウス２の接舷を強行
+  すべく、全艦載機が出撃する。
+  キリュウ達、ホーンド中隊は、
+  カムジン艦へ向け発進していっ
+  た。
+  ·
+  ＊勝利条件
+  　プロメテウス２の
+  　カムジン艦への接触
+  　またはカムジン艦の機能停止
+  　（ＨＰを半分以下に）
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　２４
+=  "DAEDALUS ATTACK"
+= .
+=  KIRYU'S TEAM AT LAST HAS
+= KAMJIN'S SHIP CORNERED.
+= PROMETHEUS 2 WILL RAM IT IN
+= A DAEDALUS ATTACK, BOARD IT,
+= AND SEIZE THE COMM DEVICE.
+=  TO FORCE PROMETHEUS 2
+= ALONGSIDE, EVERY FIGHTER
+= LAUNCHES, AND KIRYU'S HORNED
+= COMPANY HEADS FOR KAMJIN.
+= .
+= *VICTORY
+=  PROMETHEUS 2 REACHES
+=  KAMJIN'S SHIP, OR KAMJIN'S
+=  SHIP DISABLED
+=  (HP BELOW HALF)
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  NONE
+
+## M25 @0x30D2A3 lines=24 bytes=512
+  ＭＩＳＳＩＯＮ　２５
+  　「アサルト・チーム」
+  ·
+  　カムジン艦にダイダロス・ア
+  タックを行い、艦内に突入した
+  キリュウ達。目指す通信装置の
+  あるカムジン艦の中枢部は、目
+  の前の通路を進んだ場所から上
+  に向かった所にある。
+  　しかしここは敵艦内であり、
+  たちまち敵の迎撃隊に囲まれて
+  しまう。たがここを突破しなけ
+  れば、作戦の全ては失敗に終っ
+  てしまう。なんとしても敵を排
+  除するのだ。
+  ·
+  ＊勝利条件
+  　敵全滅
+  ＊敗北条件
+  　プロメテウス２、キリュウ
+  　ミスティー、ライル機
+  　いずれかの破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　２５
+=  "ASSAULT TEAM"
+= .
+=  AFTER THE DAEDALUS ATTACK,
+= KIRYU'S TEAM STORMS KAMJIN'S
+= SHIP. THE CORE HOLDING THE
+= COMM DEVICE LIES DOWN THE
+= CORRIDOR AHEAD AND UP.
+=  BUT IN ENEMY TERRITORY,
+= THEY ARE SOON SURROUNDED.
+= FAIL TO BREAK THROUGH, AND
+= THE WHOLE OPERATION FAILS.
+= THE ENEMY MUST BE CLEARED!
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES
+= *DEFEAT
+=  PROMETHEUS 2, KIRYU, MISTY,
+=  OR LYLE LOST
+= *TURN LIMIT
+=  NONE
+
+## M26 @0x31C369 lines=22 bytes=474
+  ＭＩＳＳＩＯＮ　２６
+  　「サタン・ドール」
+  ·
+  　カムジン艦中枢部へ達したキ
+  リュウ達。今まで探し求めてき
+  た通信装置は目の前にあった。
+  　しかし、その前にはミッグ・
+  ピットに乗るカムジンの姿があ
+  った。
+  　通信装置を手に入れるために
+  は、カムジンとの戦いは避けら
+  れない。生き残った物だけが勝
+  利を手にできる、過酷なサバイ
+  バル・ゲームが開始された。
+  ·
+  ＊勝利条件
+  　カムジン機の破壊
+  ＊敗北条件
+  　キリュウ、ミスティー、
+  　ライル機のいずれかの破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　２６
+=  "SATAN DOLL"
+= .
+=  KIRYU'S TEAM REACHES THE
+= CORE OF KAMJIN'S SHIP. THE
+= COMM DEVICE THEY HAVE SOUGHT
+= IS RIGHT BEFORE THEM.
+=  BUT KAMJIN STANDS IN THE
+= WAY, IN HIS MIGPIT.
+=  TO GET THE DEVICE, THEY
+= MUST FIGHT HIM. ONLY THE
+= SURVIVORS WILL CLAIM VICTORY
+= IN THIS BRUTAL SURVIVAL
+= GAME.
+= .
+= *VICTORY
+=  DESTROY KAMJIN
+= *DEFEAT
+=  KIRYU, MISTY, OR LYLE
+=  DOWNED
+= *TURN LIMIT
+=  NONE
+
+## M27 @0x32BD2C lines=26 bytes=580
+  ＭＩＳＳＩＯＮ　２７
+  「クロス・オブ・ファイヤー」
+  ·
+  　カムジンを倒し、ついに通信
+  装置を手にいれたキリュウ達。
+  しかし離脱途中、ライルはキリ
+  ュウ達と別れ、１人去って行っ
+  てしまう。
+  　そして通信システムの解析を
+  急ぐプロメテウス２は、ブラド
+  が送り出した大艦隊に包囲され
+  てしまった。
+  　何としても通信システム解析
+  までの間、プロメテウス２を死
+  守しなければならない。解析さ
+  え終了すれば、再び「ミンメイ
+  ・アタック」が発動できる。今
+  は耐えるしかないのだ。
+  ·
+  ＊勝利条件
+  　敵全滅
+  　または２０ターン生き残る
+  ＊敗北条件
+  　プロメテウス２の破壊
+  ＊ターン制限
+  　２０ターン
+= ＭＩＳＳＩＯＮ　２７
+=  "CROSS OF FIRE"
+= .
+=  KAMJIN DEFEATED, KIRYU'S
+= TEAM FINALLY HOLDS THE COMM
+= DEVICE. BUT ON THE WAY OUT,
+= LYLE PARTS WAYS AND LEAVES
+= ALONE.
+=  THEN, WHILE RUSHING TO
+= DECODE THE DEVICE,
+= PROMETHEUS 2 IS SURROUNDED
+= BY BODOLZAA'S HUGE FLEET.
+=  PROMETHEUS 2 MUST BE HELD
+= UNTIL THE ANALYSIS IS DONE.
+= ONCE IT IS, THE MINMAY
+= ATTACK CAN BE USED AGAIN.
+= FOR NOW, THEY MUST ENDURE.
+= .
+= *VICTORY
+=  DESTROY ALL ENEMIES OR
+=  SURVIVE 20 TURNS
+= *DEFEAT
+=  PROMETHEUS 2 LOST
+= *TURN LIMIT
+=  20 TURNS
+
+## M28 @0x33BAD3 lines=25 bytes=568
+  ＭＩＳＳＩＯＮ　２８
+  　「ラスト・アタック」
+  ·
+  　とうとう通信システムの解析
+  が終了し、統合軍はついに決戦
+  を決意。ミンメイ・アタックを
+  発動させた。ブリタイ司令率い
+  る統合軍主力艦隊と合流したプ
+  ロメテウス２も、その全戦力を
+  もって、この戦闘に参加する。
+  　今回の作戦は、歌によって敵
+  が混乱している間に、一気にブ
+  ラド旗艦へ突入する事だ。
+  　宇宙に歌声が響き渡り、長い
+  戦いが、やっと終局を迎えよう
+  としていた。
+  ·
+  ＊勝利条件
+  　プロメテウス２の突破
+  　または敵の全滅
+  ＊敗北条件
+  　プロメテウス２、キリュウ、
+  　ミスティー機いずれかの破壊
+  ＊ターン制限
+  　なし
+= ＭＩＳＳＩＯＮ　２８
+=  "LAST ATTACK"
+= .
+=  THE ANALYSIS IS COMPLETE,
+= AND THE U.N. COMMITS TO A
+= FINAL BATTLE, LAUNCHING THE
+= MINMAY ATTACK. PROMETHEUS 2
+= JOINS BRITAI'S MAIN FLEET
+= AND THROWS IN ALL IT HAS.
+=  THE PLAN: WHILE THE SONG
+= CONFUSES THE ENEMY, CHARGE
+= STRAIGHT AT BODOLZAA'S SHIP.
+=  AS SONG FILLS SPACE, THE
+= LONG WAR AT LAST NEARS ITS
+= END.
+= .
+= *VICTORY
+=  P2 BREAKS THROUGH OR
+=  ALL ENEMIES DESTROYED
+= *DEFEAT
+=  PROMETHEUS 2, KIRYU, OR
+=  MISTY LOST
+= *TURN LIMIT
+=  NONE
+
+## M30 @0x40F44F lines=27 bytes=620
+  ＦＩＮＡＬ　ＭＩＳＳＩＯＮ
+  　「ボドル・ブラド」
+  ·
+  　「ミンメイ・アタック」によ
+  り混乱した敵の大艦隊の中を、
+  統合軍は進んで行く。さらにラ
+  イルが艦隊を率いて来援し、そ
+  れに刺激されたゼントラーディ
+  兵も次々とブラドに反旗をひる
+  がえし、統合軍に合流する。
+  　あの奇跡が再び甦ったのだ。
+  　重力子キャノンを搭載したキ
+  リュウとミスティーの２人は、
+  ライル艦隊が一斉射撃で開いた
+  突破口よりブラド旗艦内部へ突
+  入した。ターゲットはボドル・
+  ブラド。一撃必殺の槍をたずさ
+  え、サイレーンが戦場を駆け抜
+  ける。
+  ·
+  ＊勝利条件
+  　？？？の破壊
+  ＊敗北条件
+  　キリュウ、ミスティー機の
+  　いずれかの破壊。
+  ＊ターン制限
+  　なし
+= ＦＩＮＡＬ　ＭＩＳＳＩＯＮ
+=  "BODOLZAA"
+= .
+=  THE U.N. ADVANCES THROUGH
+= THE VAST ENEMY FLEET, THROWN
+= INTO CHAOS BY THE MINMAY
+= ATTACK. LYLE ARRIVES WITH A
+= FLEET. INSPIRED, ZENTRADI
+= TROOPS LEAVE BODOLZAA ONE BY
+= ONE TO JOIN THE U.N.
+=  THE MIRACLE HAS RETURNED.
+=  WITH GRAVITON CANNONS,
+= KIRYU AND MISTY STORM THE
+= FLAGSHIP THROUGH A BREACH
+= OPENED BY LYLE'S FLEET.
+= TARGET: BODOLZAA. BEARING
+= A ONE-SHOT LANCE, THE SIRENS
+= RACE ACROSS THE BATTLEFIELD.
+= .
+= *VICTORY
+=  DESTROY ???
+= *DEFEAT
+=  KIRYU OR MISTY LOST
+= *TURN LIMIT
+=  NONE
+

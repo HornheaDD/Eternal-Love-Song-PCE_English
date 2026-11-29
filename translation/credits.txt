@@ -1,0 +1,91 @@
+# Staff credits (ending). Exactly 87 lines, one per original line (keeps the scroll in time with the music).
+# Drawn 2 characters per 16-pixel cell from the capitals font: A-Z 0-9 space . , - ' & ( ) : ! ? /
+# Max 30 characters per line; total size must fit the original block (checked by build.py).
+# "." alone = empty line. Everything after the first "|" is the line; text before it is a note.
+title1|  SUPER DIMENSION FORTRESS
+title2|  MACROSS: ETERNAL LOVE SONG
+|.
+|.
+|  CAST
+緑川光|    HIKARU MIDORIKAWA
+佐久間レイ|    REI SAKUMA
+本多知恵子|    CHIEKO HONDA
+速水奨|    SHO HAYAMI
+勝生真沙子|    MASAKO KATSUKI
+玄田哲章|    TESSHO GENDA
+塩屋浩三|    KOZO SHIOYA
+目黒裕一|    YUICHI MEGURO
+田中和実|    KAZUMI TANAKA
+辻新八|    SHINPACHI TSUJI
+田中宏幸|    HIROYUKI TANAKA
+新山志保|    SHIHO NIIYAMA
+井上美紀|    MIKI INOUE
+笠原留美|    RUMI KASAHARA
+録音スタジオ|  RECORDING STUDIO
+アバコスタジオ|    AVACO STUDIO
+録音ディレクター|  RECORDING DIRECTOR
+溝口功|    ISAO MIZOGUCHI (TWO FIVE)
+Ａ・ディレクター|  ASSISTANT DIRECTOR
+大熊謙一|    KENICHI OKUMA
+（ツーファイブ）|            (TWO FIVE)
+ミキサー|  MIXER
+名倉靖|    YASUSHI NAKURA
+|  STAFF
+|.
+エグゼクティブプロデューサー|  EXECUTIVE PRODUCER
+渋谷実夫|    JITSUO SHIBUYA
+プロデューサー|  PRODUCER
+土田俊郎|    TOSHIO TSUCHIDA
+ディレクター|  DIRECTOR
+高田慎二郎|    SHINJIRO TAKADA
+メインプログラマー|  MAIN PROGRAMMER
+新妻人志|    HITOSHI NIIZUMA (JTS)
+プログラマー|  PROGRAMMERS
+金沢晋|    SUSUMU KANAZAWA (JTS)
+前岡伸和|    NOBUKAZU MAEOKA (JTS)
+大内英樹|    HIDEKI OUCHI (JTS)
+メイングラフィック|  LEAD GRAPHICS
+鈴木政幸|    MASAYUKI SUZUKI
+グラフィック|  GRAPHICS
+堂本篤史|    ATSUSHI DOMOTO
+原動画|  KEY ANIMATION
+鎌田均|    HITOSHI KAMATA
+ビジュアル|  VISUALS
+黒沢正記|    MASAKI KUROSAWA (JTS)
+宮本恭子|    KYOKO MIYAMOTO (JTS)
+音楽|  MUSIC
+葉山宏治|    KOJI HAYAMA
+企画・シナリオ|  PLANNING & SCENARIO
+夜刀風魔|    FUMA YATO
+企画アドバイザー|  PLANNING ADVISOR
+鈴木政幸|    MASAYUKI SUZUKI
+シナリオアドバイザー|  SCENARIO ADVISOR
+葉月陽|    YO HAZUKI
+キャラクターデザイン|  CHARACTER DESIGN
+尾関和彦|    KAZUHIKO OZEKI
+鎌田均|    HITOSHI KAMATA
+パッケージデザイン|  PACKAGE ILLUSTRATION
+美樹本晴彦|    HARUHIKO MIKIMOTO
+セールス|  SALES
+内田正紀|    MASANORI UCHIDA
+片桐京子|    KYOKO KATAGIRI
+三村淳|    JUN MIMURA
+横江靖明|    YASUAKI YOKOE
+松田一宏|    KAZUHIRO MATSUDA
+肥田泰治|    TAIJI HIDA
+プロモーション|  PROMOTION
+松田明生|    AKIO MATSUDA
+米坂典彦|    NORIHIKO YONESAKA
+岩本紀彦|    NORIHIKO IWAMOTO
+パブリックリレイション|  PUBLIC RELATIONS
+菊池隆|    TAKASHI KIKUCHI
+スペシャルサンクス|  SPECIAL THANKS
+八坂圭祐|    KEISUKE YASAKA
+石塚輝|    HIKARU ISHIZUKA
+沼田充基|    MITSUKI NUMATA
+|.
+|  AND ALL STAFF
+|          OF NCS
+|  COPYRIGHT 1992
+|        BIG WEST
+|            NCS

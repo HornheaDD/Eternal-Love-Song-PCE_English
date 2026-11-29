@@ -1,0 +1,235 @@
+# 27_323000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　ミッグピット破壊\n＊敗北条件\n　キリュウ機破壊\n　ミスティー機破壊\n　ライル機破壊
+= *Win: Destroy Migpit\n*Lose:\n Kiryu, Misty, or\n Lyle downed
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰艦しないと\n機体が持たないぞ。
+= Gotta get back to the\nship before my plane\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] エ～イ！！
+= Hiyaaah!!
+
+<006> [0701] もうダメー。\nそろそろ\n帰艦したいよー。
+= I can't take any more!\nI wanna go back\nto the ship...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0F02] 総員退避！\n急いで下さい！
+= All hands, evacuate!\nHurry!
+
+<017> [0F02] キャー！！
+= Aaaah!!
+
+<018> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<019> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<020> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<021> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<022> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<023> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<024> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<025> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<026> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<027> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<028> [1705] 地獄にいきな。
+= Go to hell.
+
+<029> [1405] よくもやりやがったな！\nおぼえてろー！
+= You'll pay for that!\nI won't forget this!
+
+<030> [1906] くらえ！
+= Eat this!
+
+<031> [1406] しまった！\n脱出！
+= Damn!\nEjecting!
+
+<032> [1A03] ゴメンね。
+= Sorry about that!
+
+<033> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<034> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<035> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<036> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<037> [1F09] まじーな、\nそろそろ修理しに\n帰艦すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<038> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<039> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<040> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<041> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<042> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<043> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<044> [2608] 弾が切れたわ。\n帰艦しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<045> [0000] お前がカムジンか！\nおとなしく\n通信装置を渡せ！
+= So you're Kamjin!\nHand over the comm\ndevice quietly!
+
+<046> [0115] 通信装置が欲しけりゃ\n力ずくで\n奪って行きな！
+= If you want the comm\ndevice, take it by\nforce!
+
+<047> [0115] お前ら程度で\nこの俺に勝てたらの\n話しだがな。
+= That is, if small fry\nlike you can beat me.
+
+<048> [0004] 奴の乗っているのは\n俺も見た事の無い奴だ。\n気をつけろ！
+= Even I've never seen\nthe machine he's in.\nBe careful!
+
+<049> [0100] 壁を有効に使って\n攻撃するんだ！！
+= Use the walls to your\nadvantage!!
+
+<050> [0204] カムジン！\nお前と戦うとは\n不思議なものだな。
+= Kamjin! Strange,\nfighting you like\nthis.
+
+<051> [0315] 裏切り者が\n何を言いやがる！
+= Big talk from a\ntraitor!
+
+<052> [0315] 文化なんぞに\n惑わされおって！
+= Seduced by culture!
+
+<053> [0204] 惑わされてはいない。\n今でも自分の選択が\n正しい自信がある。
+= I wasn't seduced.\nI'm still sure my\nchoice was right.
+
+<054> [0301] ここで勝ったら\n通信装置が\n手にはいるのね。
+= If we win here, we\nget the comm device.
+
+<055> [0301] そうすれば\nミンメイ・アタックが\nできるわ
+= Then we can do a\nMinmay Attack!
+
+<056> [0301] これで戦いも終わるね。\n長い道のり\nだったなぁ～。
+= Then the war will end.\nIt's been such a long\nroad~.
+
+<057> [1307] まだ終わってないのに\n幸せなやつ・・・。
+= It's not over yet.\nSo carefree...
+
+<058> [0301] 私はライルと一緒なら\nいつでも\n幸せだも～ん！
+= As long as I'm with\nLyle, I'm always\nhappy~!
+
+<059> [0415] もしもの事を考えて\nミッグピットを修理して\n良かったぜ！
+= Good thing I fixed up\nthe Migpit, just in\ncase!
+
+<060> [0415] これがあれば\n奴らのメカなど\n取るに足りねぇ！
+= With this, their\nmechs are nothing!
+
+<061> [0526] 敵を確認。\n攻撃に移ります。
+= Enemy confirmed.\nMoving to attack.
+
+<062> [1515] いいタイミングだ！\nマイクローンを\n挟み込め！
+= Perfect timing! Catch\nthe Micronians in a\npincer!
+
+<063> [0526] サ！\nエセケスタ！
+= Sa!\nEsekesta!
+
+<064> [071A] しまった・・・\nグワー！！
+= Damn...\nGwaaah!!
+
+<065> [091D] デ・カルチャー
+= Deculture
+
+<066> [0B20] マイクローンごときに\n負けるなんて・・・
+= Beaten by mere\nMicronians...
+
+<067> [0B20] グワー！！
+= Gwaaah!!
+
+<068> [0D15] この俺を倒すとは\nやるじゃねぇか。
+= Beating me? Not bad\nat all.
+
+<069> [0D15] 今回は俺の負けだ。\nだが\n覚えていろよ。
+= This time, I lose.\nBut remember this.
+
+<070> [0D15] 最後に笑うのは\nこの俺様だ！
+= I'll be the one who\nlaughs last!
+
+<071> [0E00] やったぞ！\nこれで通信装置を\n解析できる！
+= We did it! Now we\ncan analyze the comm\ndevice!
+
+<072> [0E03] この装置を艦に\n持って帰って\n解析すれば
+= If we take this\ndevice back to the\nship and analyze it,
+
+<073> [0E03] ゼントランに対して\nミンメイ・アタックが\nできるのね。
+= we can use the Minmay\nAttack against the\nZentran.
+
+<074> [0E04] そういう事だな。
+= That's right.
+
+<075> [0E04] これで他のゼントランに\n文化を伝える事が\nできそうだ。
+= Now we may be able to\nshare culture with\nthe other Zentran.
+

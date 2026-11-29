@@ -1,0 +1,289 @@
+# 28_32F000_stage — English translation
+# Format: <index> [header] Japanese  /  "= " English on the next line.  (spk = speaker hint)
+# Limits: 22 characters per line, 3 lines per page (\n = new line), and at most 29 cells per page
+# (a cell = 2 characters; odd-length lines round up). Story pages may continue with \p; barks must fit one page.
+# Message <000> is the victory-conditions window: max 20 characters per line, 29 cells total.
+# An empty "= " keeps the Japanese.
+
+<000> [----] ＊勝利条件\n　敵全滅\n　２０ターン生き残る\n＊敗北条件\n　プロメテウス２破壊\n＊ターン制限\n　２０ターン
+= *Win:\n Destroy all enemies\n or survive 20 turns\n*Lose:\n Prometheus 2 lost\n*Turn Limit: 20
+
+<001> [0100] そこか！
+= There you are!
+
+<002> [0200] そろそろ帰還しないと\n機体が持たないぞ。
+= I need to head back\nbefore my fighter\nfalls apart.
+
+<003> [0300] くそ。やられた！\n脱出っ！！
+= Damn, I'm hit!\nEjecting!!
+
+<004> [0400] エネルギーが切れる。\n補給をしないと\n武器が使えない。
+= Low on energy!\nMust resupply to\nuse my weapons.
+
+<005> [0601] エ～イ！！
+= Hiyaaah!!
+
+<006> [0701] もうダメー。\nそろそろ\n帰還したいよー。
+= I can't take it!\nI wanna go home\nalready...
+
+<007> [0801] キャー！\n脱出しちゃえ！
+= Eek!\nTime to bail out!
+
+<008> [0901] あー！\n弾が切れるー。\nもう補給しなきゃ。
+= Oh no!\nI'm low on ammo!\nGotta resupply.
+
+<009> [0B02] 目標捕捉！\nセーフティーロック解除\n主砲発射します。
+= Target locked!\nSafety off.\nMain cannon, fire!
+
+<010> [0C02] 左舷後部に被弾。\n防御能力が\n低下しつつあります。
+= Aft port side hit!\nOur defenses are\nweakening!
+
+<011> [0C02] 応急修理班は\nただちに\n出動して下さい
+= Damage control teams,\ndeploy immediately!
+
+<012> [0D02] 居住ブロックに\n被弾。
+= The residential block\nhas been hit!
+
+<013> [0D02] 第３、第４ブロックを\n閉鎖します。
+= Sealing off blocks\n3 and 4!
+
+<014> [0E02] 右舷第３ブロック\n大破・・・\n生存者確認できません。
+= Starboard block 3 is\ndestroyed...\nNo survivors found.
+
+<015> [0E02] このままでは・・・
+= At this rate...
+
+<016> [0D04] 生きて帰れると\n思うなよ。
+= Don't think you'll\nget out of here alive.
+
+<017> [0E04] 私とした事が\nかなりのダメージを\n負ってしまったな。
+= How careless...\nI've taken heavy\ndamage.
+
+<018> [0F04] ちっ！\n仕方ない。\n脱出だ！
+= Tch!\nNo choice...\nEjecting!
+
+<019> [1004] 派手にやり過ぎたか？\nエネルギーを\n補給しなければ。
+= Did I overdo it?\nI need to replenish\nmy energy.
+
+<020> [1207] 俺から逃げられると\n思わない事だな
+= Don't think you can\nescape from me!
+
+<021> [1307] （ゲゲッ！\nみんなにバレないように\nこっそり修理しとこ。）
+= (Yikes! Better fix\nthis before anyone\nnotices.)
+
+<022> [1407] どうやら\n名誉の負傷を受けて\nしまったようだ。
+= It seems I have\nsuffered a glorious\nbattle wound.
+
+<023> [1401] 素直にやられたって\n言ったらどう？
+= Why not just admit\nyou got shot up?
+
+<024> [1407] うるさい！\n脱出だ！！
+= Shut up!\nI'm bailing out!!
+
+<025> [1507] オオッと！\nつい活躍し過ぎたぜ！\nひとまず補給だ。
+= Whoa there!\nGot carried away.\nTime to refuel.
+
+<026> [1705] 地獄にいきな。
+= Go to hell.
+
+<027> [1906] くらえ！
+= Eat this!
+
+<028> [1A03] ゴメンね。
+= Sorry about that!
+
+<029> [1B03] 修理しなきゃ。
+= I need repairs.
+
+<030> [1C03] あと少しなのに・・・\n脱出！
+= And I was so close...\nEjecting!
+
+<031> [1D03] あっ！\nもうエネルギーが\n切れそうだわ
+= Oh!\nMy energy's about\nto run out!
+
+<032> [1E09] 逃しはしないぜ！
+= You're not getting\naway from me!
+
+<033> [1F09] まじーな、\nそろそろ修理しに\n帰還すっかな。
+= This is bad...\nTime to head back\nfor repairs.
+
+<034> [2008] ドジねー。\nそんな事じゃ\nあなたもまだまだね。
+= What a klutz.\nGuess you've still\ngot a lot to learn.
+
+<035> [2009] えーい、\n脱出だ！！
+= Argh!\nI'm bailing out!!
+
+<036> [2109] せっかく調子が\nあがって来たのに\n弾が切れそうだぜ！
+= Just as I got going,\nI'm running out of\nammo!
+
+<037> [2308] これでも\nくらいなさい
+= Try this on for size!
+
+<038> [2408] まいったなー。\n修理しなきゃ。
+= Oh, great...\nI need repairs.
+
+<039> [2508] あ～あ\nやっちゃった。\n脱出！
+= Aww...\nI blew it.\nEjecting!
+
+<040> [2608] 弾が切れたわ。\n帰還しなきゃ。
+= I'm out of ammo.\nGotta head back.
+
+<041> [0024] ブラド様より\n命令だ。
+= Orders from Lord\nBodolzaa.
+
+<042> [0024] 奴らが通信装置を\n解析する前に\n叩きつぶせ！
+= Crush them before\nthey analyze the comm\ndevice!
+
+<043> [102D] 了解！\nこれより包囲攻撃を\n行なう！
+= Roger! Commencing\nencirclement attack!
+
+<044> [0002] ゼントラーディ艦隊\n全周にデフォールド！
+= Zentradi fleet\ndefolding all around\nus!
+
+<045> [0000] 何だって？！
+= What?!
+
+<046> [0006] カムジンめ。\n逃げる際にボドルに\n空間座標を知らせたな！
+= Kamjin! He sent\nBodolzaa our coords\nwhen he ran!
+
+<047> [0001] ゲロゲロ～。
+= Bleeegh~.
+
+<048> [0002] 戦闘可能な機体は\n全機スクランブル！
+= All combat-ready\nunits, scramble!
+
+<049> [0002] 通信装置の\n解析終了までの\n時間をかせいで下さい！
+= Buy us time until the\ncomm device analysis\nis complete!
+
+<050> [0000] 了解！\nみんな行くぞ！
+= Roger! Let's go,\neveryone!
+
+<051> [0100] ホーンド・リーダー\n発艦します。
+= Horned Leader,\nlaunching.
+
+<052> [0203] 解析が終るまで\n敵の接近を\n阻止しなくては。
+= We must keep the\nenemy away until the\nanalysis is done.
+
+<053> [0305] これだけの敵と\n正面からやり合ったら\nこっちが持たねぇな。
+= Take on this many\nhead-on and we won't\nlast.
+
+<054> [0408] もう少しがんばれば\nミンメイアタックが\n使えて
+= If we hold out a bit\nlonger, we can use the\nMinmay Attack
+
+<055> [0408] 戦いが楽になるわ。
+= and the fight will\nget easier.
+
+<056> [0509] 通信装置を\n取られたもんで\n敵さんも必死だな。
+= They lost the comm\ndevice, so they're\ndesperate.
+
+<057> [0636] 時間がないぞ！\n速攻で敵をつぶせ！
+= No time! Crush the\nenemy fast!
+
+<058> [0724] 突撃艦だ！\n奴らの突撃艦を\n集中攻撃しろ！！
+= Their assault ship!\nConcentrate fire on\nit!!
+
+<059> [083F] 邪魔だ！
+= Out of my way!
+
+<060> [0948] 奴らを\n一気にひねりつぶせ！
+= Crush them all in\none go!
+
+<061> [0A02] ？・・・！。\n空間振動をキャッチ！
+= ?...! Picking up\nspace vibrations!
+
+<062> [0A02] この空域に\nデ・フォールド\nしてきます！
+= Something's defolding\ninto this area!
+
+<063> [1A00] またか！
+= Again?!
+
+<064> [0A06] さすがは旗艦艦隊。\nすごい物量だな。
+= As expected of the\nflagship fleet. Huge\nnumbers.
+
+<065> [1A07] もう\nやめてくれ～！
+= Give us a break~!
+
+<066> [0A01] ヴ～。
+= Ugh~.
+
+<067> [0B02] デ・フォールド反応\n多数確認！
+= Multiple defold\nsignatures detected!
+
+<068> [1B00] ついに来たか！
+= So they're finally\nhere!
+
+<069> [0B15] プロメテウス２の諸君。\n通信装置の奪取作戦\n成功おめでとう。
+= Prometheus 2 crew,\ncongratulations on\nseizing the device.
+
+<070> [0B15] 通信装置を解析するまで\n我々も援護する。
+= We'll cover you until\nthe analysis is done.
+
+<071> [1B00] ブリタイ指令！
+= Commander Britai!
+
+<072> [0B08] おじさま！
+= Uncle!
+
+<073> [1B02] 援護に感謝します。\n通信装置の解析は\nもう少しで終わります。
+= Thanks for the help.\nThe analysis is\nalmost done.
+
+<074> [0B15] それは助かる\nできるだけ\n急いでくれ。
+= Good to hear. Please\nhurry as best you\ncan.
+
+<075> [1B02] 了解！
+= Roger!
+
+<076> [0C15] 目標\n敵艦隊！\n全艦突入せよ
+= Target: the enemy\nfleet! All ships,\ncharge!
+
+<077> [0D15] 今、沈んでしまう\nわけにはいかん。\n{0E}{15}まさか！！・・・
+= We can't sink now...\n{0E}{15}What?! No...!
+
+<078> [0E15] しかたが無い。\n脱出だ！
+= No choice.\nAbandon ship!
+
+<079> [0E15] 後は任せたぞ！\nプロメテウス２よ！
+= I leave the rest to\nyou, Prometheus 2!
+
+<080> [0F24] やはり\nプロトカルチャーには\n勝てないのか・・・
+= We truly can't beat\nthe Protoculture...
+
+<081> [0F24] グワー！
+= Gwaaah!
+
+<082> [102D] やはり\nプロトカルチャーには\n勝てないのか・・・
+= We truly can't beat\nthe Protoculture...
+
+<083> [102D] グワー！
+= Gwaaah!
+
+<084> [1136] ヤック！\nデ・カルチャー！！
+= Yack!\nDeculture!!
+
+<085> [123F] ヤック！\nデ・カルチャー！！
+= Yack!\nDeculture!!
+
+<086> [1348] ここまでか・・・
+= So this is it...
+
+<087> [1451] ここまでか・・・
+= So this is it...
+
+<088> [1502] 通信装置の解析が\n終了します。
+= The comm device\nanalysis is done.
+
+<089> [1502] バルキリー隊は\n生存者を救出後\n帰還して下さい！
+= Valkyrie squads,\nrescue survivors,\nthen return to base!
+
+<090> [0515] よくやってくれた
+= Well done.
+
+<091> [0515] 解析が終了しだい\nこちらにデータを\n送って欲しい。
+= Once the analysis is\ncomplete, send the\ndata to us.
+
+<092> [0502] 了解しました。
+= Understood.
+
+<093> [0515] これでこの戦いに\n終止符をうつことが\nできそうだな・・・。
+= With this, we may\nfinally bring this\nwar to an end...
+

@@ -1,0 +1,106 @@
+# Status-window names (8x8 tile font: CAPITALS, digits and . - ' ! ? : / only; no lower case).
+# The table has 29 identical copies (one per mission program); every copy is patched.
+# name|<index 0-75>|<english, max 8 chars>      (8-byte records: pilots, ranks, unit types)
+# weapon|<index 0-23>|<english, max 8 chars>    (9-byte records, first 8 shown)
+
+name|0|KIRYU
+name|1|RETLARDE
+name|2|NANASHII
+name|3|MISTY
+name|4|LYLE
+name|5|GRAY
+name|6|GUY
+name|7|KANE
+name|8|MARIA
+name|9|LOTT
+name|10|KAI RODA
+name|11|BRITAI
+name|12|OPERATOR
+name|13|CMDR
+name|14|OFFICER
+name|15|LEADER
+name|16|SOLDIER
+name|17|LYLE
+name|18|KAMJIN
+name|19|CRIMZO
+name|20|JINNA
+name|21|GERAN
+name|22|BODOLZAA
+name|23|BRAZARD
+name|24|CMDR
+name|25|OFFICER
+name|26|ZENTRAN
+name|27|MISTY
+name|28|LAPRENTS
+name|29|CMDR
+name|30|OFFICER
+name|31|MELTRAN
+name|32|VALKYRIE
+name|33|SUPER V
+name|34|STRIKE V
+name|35|ATTACK V
+name|36|ARMOR V
+name|37|VE-1
+name|38|SPARTAN
+name|39|TOMAHAWK
+name|40|DEFENDER
+name|41|PHALANX
+name|42|DEHAWK
+name|43|MONSTER
+name|44|PROMETH2
+name|45|ARMD
+name|46|DESTROYR
+name|47|N.BAGNIS
+name|48|PICKET
+name|49|REGULT
+name|50|REGLT-LM
+name|51|REGLT-HM
+name|52|REGULT E
+name|53|GLAUG
+name|54|EX GLAUG
+name|55|GILUZA-F
+name|56|FIGHTPOD
+name|57|NOUS GER
+name|58|SHUNKEL
+name|59|B.GLAUG
+name|60|H.ATTACK
+name|61|MIGPIT
+name|62|BTLSHIP
+name|63|FLAGSHIP
+name|64|GANDURA
+name|65|Q-RAU S
+name|66|MAKZEMIG
+name|67|ZIGNOMUL
+name|68|QUAD-RAU
+name|69|LOGLEN-R
+name|70|ATK SHIP
+name|71|FLAGSHIP
+name|72|VF-4
+name|73|VF-4 ST
+name|74|VF-4 SP
+name|75|FUNNEL
+
+weapon|0|GUN POD
+weapon|1|CLUSTER
+weapon|2|AA MSL
+weapon|3|MM MSL
+weapon|4|AS MSL
+weapon|5|L-MSL MM
+weapon|6|H-MSL AS
+weapon|7|AA CAN.
+weapon|8|BEAM CAN
+weapon|9|LONG CAN
+weapon|10|BRST CAN
+weapon|11|GRENADE
+weapon|12|AA LASER
+weapon|13|BEAM
+weapon|14|AA BEAM
+weapon|15|AS BEAM
+weapon|16|IMP.BEAM
+weapon|17|BST BEAM
+weapon|18|IMP.GUN
+weapon|19|ASLT GUN
+weapon|20|L.VULCAN
+weapon|21|FLEX B
+weapon|22|RAILGUN
+weapon|23|FUNNEL

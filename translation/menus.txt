@@ -1,0 +1,30 @@
+# In-mission menus and messages (one copy per mission program; every copy is patched).
+#
+# menu|<japanese character list>|<item 1>|<item 2>|...
+#   Each item keeps the original width in cells (1 cell = 2 characters; widths are checked).
+#   Text is padded with spaces on the right; add leading spaces yourself to center.
+#   Identical 2-character cells are shared, and the total must fit the original cell count.
+# msg|<japanese text>|<english>
+#   One-line messages drawn by the dialogue routine; English must not be longer (in bytes).
+#   Lines of a multi-line message are separated with \n.
+
+menu|移動攻撃特殊警戒修理発進|Move|Fire|Spec|Def.|Fix|Fly
+menu|　変形アーマの除去ファンネル|  Transform| Purge Armor|    Funnel
+menu|ファイターガウォークバトロイド| Fighter| GERWALK| Battroid
+menu|　ターン終了メモリセブロド勝利条件戦闘ユニット詳細|End Turn|Save|Load|Objectives|Battle Mode|Unit Info
+
+msg|ユニットを選択してください。|Select a unit.
+msg|メモリセーブ完了|Game saved.
+msg|ユニットを選択して下さい。|Select a unit.
+msg|ユニットが変更されました。|Unit changed.
+
+# Save-file screen (main program; drawn by the dialogue routine; 32 characters per line, centred)
+msg|　　ファイルを選択して下さい。　|          Select a file.
+msg|　　　　セーブしました。　　　　|           Game saved.
+msg|　　データが壊れています。　　　|     The save data is corrupted.
+msg|バックアップメモリが足りません。|     Not enough backup memory.
+msg|　　フォーマットエラーです。　　|          Format error.
+msg|　　ファイルがありません。　　　|        No save file found.
+
+# Unused line left in Mission 29's data (never loaded; translated anyway)
+msg|ん！\nお前達も道連れに\nしてやる！！|Ngh!\nYou're all\ncoming with me!!

@@ -83,6 +83,7 @@ def chunk(text, w):
 
 def maxw_for(nblocks):
     k = min(8, nblocks - 1)         # text columns available; a centred line of n chars spans <= k columns
+    if k <= 0: return 28
     return max(n for n in range(1, 29) if len({b // 4 for b in range((32 - n) // 2, (32 - n) // 2 + n)}) <= k)
 
 
@@ -131,6 +132,7 @@ def layout(lines):
 
 
 MARGIN = 4.0
+DROPPED = []
 
 
 def free_at(v, a, b):
@@ -147,24 +149,28 @@ def width_for(v):
 
 
 def scene_block(sc, msf, v):
-    """blocks: VRAM cell numbers (4-aligned); [0] = black block."""
-    blocks = []                             # union of the blocks the cards use
-    for a, b, lines in sc['lines']:
-        fb = free_at(v, a, b)
-        for c in fb[:8]:
-            if c not in blocks: blocks.append(c)
-    if len(blocks) > 60: raise SystemExit('too many subtitle blocks')
-    hdr = bytearray(msf) + bytes([len(sc['lines'])]) + b'\0\0'
-    for c in [0] + list(blocks):           # entry 0 unused (columns without text keep the game's sprite)
-        a = c * 64; hdr += bytes([a & 0xFF, a >> 8, (a >> 5) & 0xFF, a >> 13])
-    ev_addr = 0x9000 + len(hdr)
-    events = bytearray(); cmds = bytearray()
-    cmd_base = ev_addr + 14 * len(sc['lines'])
+    """v: list of free VRAM cell numbers (4-aligned blocks), or {'timeline': [[t, [blocks]], ...]}."""
+    kept = []
     for a, b, lines in sc['lines']:
         cl, cols = layout(lines)
         fb = free_at(v, a, b)
         if len(cols) > len(fb):
-            raise SystemExit('subtitle %r needs %d text columns, only %d VRAM blocks free then' % (lines, len(cols), len(fb)))
+            if isinstance(v, list):
+                raise SystemExit('subtitle %r needs %d text columns, only %d VRAM blocks free' % (lines, len(cols), len(fb)))
+            DROPPED.append('%.1fs %r' % (a, ' / '.join(lines))); continue
+        kept.append((a, b, lines, cl, cols, fb))
+    blocks = []                             # union of the blocks the cards use
+    for a, b, lines, cl, cols, fb in kept:
+        for c in fb[:8]:
+            if c not in blocks: blocks.append(c)
+    if len(blocks) > 60: raise SystemExit('too many subtitle blocks')
+    hdr = bytearray(msf) + bytes([len(kept)]) + b'\0\0'
+    for c in [0] + list(blocks):           # entry 0 unused (columns without text keep the game's sprite)
+        a = c * 64; hdr += bytes([a & 0xFF, a >> 8, (a >> 5) & 0xFF, a >> 13])
+    ev_addr = 0x9000 + len(hdr)
+    events = bytearray(); cmds = bytearray()
+    cmd_base = ev_addr + 14 * len(kept)
+    for a, b, lines, cl, cols, fb in kept:
         m = [0] * 8
         for c, blkc in zip(sorted(cols), fb): m[c] = 1 + blocks.index(blkc)
         ptr = cmd_base + len(cmds)
@@ -209,6 +215,8 @@ def apply(d, orig):
             scene_block(scenes[n], b'\0\0\0', vram[str(n)])
         except SystemExit as ex:
             report.append('scene %d: SKIPPED (%s)' % (n, ex)); continue
+        finally:
+            DROPPED.clear()
         o, cnt = entry(orig, n)
         prog = bytearray(d[o:o + cnt * 0x800])
         fr = FIRST_READ.get(n, 0x27)
@@ -225,7 +233,9 @@ def apply(d, orig):
         directory.append((ck, sec, ns))
         blocks_out.append((sec, blk)); sec += ns
         report.append('scene %d (track %d): %d subtitles, %d JSR $44C9 hooked, %d bytes' %
-                      (n, scenes[n]['track'], len(scenes[n]['lines']), nw, len(blk)))
+                      (n, scenes[n]['track'], blk[3], nw, len(blk)))
+        for x in DROPPED: report.append('  scene %d: card dropped (no free VRAM): %s' % (n, x))
+        DROPPED.clear()
     if sec > END_SECTOR: raise SystemExit('subtitles: out of free sectors')
     # engine block
     src = open(os.path.join(ROOT, 'asm', 'subtitles.asm')).read()

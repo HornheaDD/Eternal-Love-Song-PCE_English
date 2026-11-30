@@ -73,6 +73,15 @@ def asm(text, org=0):
             if mn == '.DB':
                 bs = [val(x, sym) & 0xFF for x in op.split(',')]
                 out += bytes(bs); pc += len(bs); continue
+            if mn in ('TII', 'TDD', 'TIN', 'TIA', 'TAI'):       # block transfer: src,dst,len
+                try:
+                    vs = [val(x, sym) for x in op.split(',')]
+                except KeyError:
+                    if pas == 2: raise
+                    vs = [0, 0, 0]
+                out.append(OPC[(mn, 'blk')])
+                for x in vs: out += bytes([x & 0xFF, (x >> 8) & 0xFF])
+                pc += 7; continue
             mode, expr = parse_operand(op, sym, mn)
             try:
                 v = val(expr, sym) if expr is not None else None
@@ -83,7 +92,8 @@ def asm(text, org=0):
                 if mn in ('BPL', 'BMI', 'BVC', 'BVS', 'BCC', 'BCS', 'BNE', 'BEQ', 'BRA', 'BSR'):
                     mode = 'rel'
                 else:
-                    zp = v is not None and v < 0x100 and (mn, {'x': 'zpx', 'y': 'zpy', 'addr': 'zp'}[mode]) in OPC
+                    zp = v is not None and v < 0x100 and (mn, {'x': 'zpx', 'y': 'zpy', 'addr': 'zp'}[mode]) in OPC \
+                        and not re.fullmatch(r'\$[0-9A-Fa-f]{4}', expr.strip())   # $00xx written with 4 digits = absolute
                     mode = {'x': 'zpx' if zp else 'abx', 'y': 'zpy' if zp else 'aby', 'addr': 'zp' if zp else 'abs'}[mode]
             key = (mn, mode)
             if key not in OPC: raise ValueError('bad instruction: %s %s (%s)' % (mn, op, mode))

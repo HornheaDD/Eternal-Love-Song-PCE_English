@@ -2,12 +2,9 @@
 
 ## Remaining work
 
-- [ ] **Subtitles for the voiced cutscenes** — the intro before the title screen and the cutscenes before
-      missions are voice-only (no on-screen text in the original).
-  - [ ] Get a Japanese transcript (from a script source, or by speech recognition of the ADPCM/CD-DA audio)
-  - [ ] Translate and time the lines
-  - [ ] Reverse-engineer the cutscene engine and add a subtitle overlay (needs free VRAM/sprites and a
-        timing hook synced to the audio)
+- [ ] Subtitles: review timing by ear in every scene (transcripts are machine-made; a few names/terms are
+      best guesses, see `translation/subtitles.txt`); test on real hardware / other emulators
+- [ ] Ending (track 46, 6.4 min) has no speech detected - check whether the ending song needs lyrics subtitles
 - [ ] Full playtest of later missions and briefings (mission 1, briefings, menus, credits, title, attract
       and save screen have been checked; story missions 2–30 only spot-checked)
 - [ ] Confirm romanizations of staff names in the credits (e.g. JITSUO SHIBUYA, FUMA YATO) and a few
@@ -32,4 +29,5 @@
 - [x] Title logo (tile recompression, swash "Eternal Love Song" subtitle)
 - [x] Attract-mode character / voice-actor cards (sprite recompression and re-layout)
 - [x] Fixed: dialogue hook overwritten after the first battle (moved hooks to `$5E60`/`$5F00`)
+- [x] Cutscene subtitles: Whisper transcripts + translation, subtitle engine for the intro and all 29 scenes
 - [x] Use the official name **Bodolzaa** (ボドル・ブラド in this game) throughout

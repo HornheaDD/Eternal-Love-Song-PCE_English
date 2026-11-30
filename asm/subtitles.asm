@@ -1,0 +1,650 @@
+; Cutscene subtitle engine for Macross ELS (English patch).
+;
+; Lives in CD-RAM bank $87 (dead while a scene plays: it only holds leftovers of the previous mission) and
+; runs with that bank mapped at $8000 (MPR4) by the resident stubs in sub_stubs.asm:
+;   stubLoad - replaces the scene program's first JSR $E009 (graphics load at program start): does that read,
+;              reads this 4 KB engine block into bank $87, calls $8000 (state 0 -> init)
+;   wrap     - replaces every JSR $44C9 (per-frame copy of the sprite table $3600 -> VRAM $7F00) in the scene
+;              program: does the copy, then calls $8000 (tick)
+; init identifies the scene by a checksum of its program bytes $6000-$603F and reads that scene's subtitle
+; block to $9000. tick waits until the program asks for the scene's voice track (the CD_PLAY parameters
+; are copied to $2730 before every CD_PLAY), then counts frames with the BIOS vsync counter $2241 and shows
+; each subtitle by overwriting sprite-table slots 8-15 in VRAM (the bottom black border sprites, or unused)
+; with eight 32x32 sprites forming a black 256x32 band at screen y 192-223 holding up to two text lines.
+; When the program plays anything else (scene end / skipped: track 13), the subtitles stop.
+;
+; Scene block at $9000 (built by tools/subs.py):
+;   +0..2  voice MSF (as in $2730..$2732)      +3 number of events
+;   +4,+5  address of the event table          +6.. blocks: 4 bytes each (VRAM addr lo/hi, SAT pattern lo/hi);
+;                                                  block 0 = all black, used by columns without text
+;   event (14 bytes): start frame (2), end frame (2), draw-command address (2), block index per column (8)
+;   draw commands: row, byte column, length, chars ... ; $FF ends
+
+        .equ CLK   $2241        ; BIOS vsync counter
+        .equ MSFV  $2730        ; copy of the last CD_PLAY parameters (start M, S, F)
+        .equ SD    $9000        ; scene block
+        .equ SATB  $9A00        ; new sprite table built here (512 bytes)
+        .equ BM    $9C00        ; text bitmap, 32 bytes x 32 rows (1 bit per pixel, MSB left)
+        .equ VREG  $F7          ; BIOS shadow of the selected VDC register
+        .equ P     $1A          ; zero-page temporaries (saved and restored)
+        .equ Q     $1C
+        .equ G     $1E
+        .equ D     $20
+        .equ T     $22
+
+        .org $8000
+        JMP main
+state:  .db 0                   ; 0 fresh, 1 waiting for the voice track, 2 running, 3 off
+last:   .db 0
+elo:    .db 0
+ehi:    .db 0
+evi:    .db 0
+shown:  .db 0
+col:    .db 0
+tmp:    .db 0
+satt:   .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
+        .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
+
+main:   LDX #0
+sv:     LDA P,X
+        PHA
+        INX
+        CPX #10
+        BNE sv
+        LDA state
+        BNE m1
+        JSR init
+        BRA mx
+m1:     CMP #3
+        BEQ mx
+        JSR tick
+mx:     LDX #9
+rs:     PLA
+        STA P,X
+        DEX
+        BPL rs
+        RTS
+
+; ---------------------------------------------------------------- init
+init:   STZ Q
+        STZ Q+1
+        CLX
+ck:     ASL Q                   ; Q = rol16(Q) + byte
+        ROL Q+1
+        LDA Q
+        ADC #0
+        CLC
+        ADC $6000,X
+        STA Q
+        BCC ck1
+        INC Q+1
+ck1:    INX
+        CPX #$40
+        BNE ck
+        CLX
+        LDY dir
+ds:     CPY #0
+        BEQ notf
+        LDA dir+1,X
+        CMP Q
+        BNE dn
+        LDA dir+2,X
+        CMP Q+1
+        BNE dn
+        LDA dir+3,X
+        STA $FD
+        LDA dir+4,X
+        STA $FE
+        LDA dir+5,X             ; local-address mode: length in bytes = sectors * $800
+        ASL A
+        ASL A
+        ASL A
+        STA $F9
+        STZ $F8
+        STZ $FC
+        STZ $FF                 ; local address mode
+        STZ $FA
+        LDA #$90
+        STA $FB                 ; -> $9000
+        JSR $E009
+        LDA #1
+        STA state
+        RTS
+dn:     TXA
+        CLC
+        ADC #5
+        TAX
+        DEY
+        BRA ds
+notf:   LDA #3
+        STA state
+        RTS
+
+; ---------------------------------------------------------------- tick
+msfeq:  LDA MSFV                ; Z=1 if the last CD_PLAY was our voice track
+        CMP SD
+        BNE mq
+        LDA MSFV+1
+        CMP SD+1
+        BNE mq
+        LDA MSFV+2
+        CMP SD+2
+mq:     RTS
+
+tick:   LDA state
+        CMP #2
+        BEQ run
+        JSR msfeq
+        BNE tx
+        LDA CLK
+        STA last
+        STZ elo
+        STZ ehi
+        STZ evi
+        STZ shown
+        LDA #2
+        STA state
+tx:     RTS
+
+run:    JSR msfeq
+        BEQ r1
+        LDA #3
+        STA state
+        RTS
+r1:     LDA CLK
+        TAX
+        SEC
+        SBC last
+        STX last
+        CLC
+        ADC elo
+        STA elo
+        BCC ev
+        INC ehi
+ev:     LDA evi
+        CMP SD+3
+        BCS tx
+        JSR evptr
+        LDA shown
+        BEQ ns
+        LDY #2                  ; shown: past its end?
+        LDA elo
+        CMP (P),Y
+        INY
+        LDA ehi
+        SBC (P),Y
+        BCC putsat
+        STZ shown
+        INC evi
+        BRA ev
+ns:     CLY                     ; not shown: reached its start?
+        LDA elo
+        CMP (P),Y
+        INY
+        LDA ehi
+        SBC (P),Y
+        BCC tx
+        LDY #2                  ; already past its end (long stall): skip it
+        LDA elo
+        CMP (P),Y
+        INY
+        LDA ehi
+        SBC (P),Y
+        BCC dr
+        INC evi
+        BRA ev
+dr:     JSR render
+        LDA #1
+        STA shown
+        ; fall through
+putsat: LDA #$F1                ; sprite palette 15: colour 1 black, colour 2 white
+        STA $0402
+        LDA #$01
+        STA $0403
+        STZ $0404
+        STZ $0405
+        LDA #$FF
+        STA $0404
+        LDA #$01
+        STA $0405
+        ; find the game's black border sprite (pattern $3D0) to copy its attributes for column fills
+        STZ mfound
+        JSR g0
+fm:     LDY #4
+        LDA (G),Y
+        CMP #$D0
+        BNE fm1
+        INY
+        LDA (G),Y
+        CMP #$03
+        BNE fm1
+        INY
+        LDA (G),Y
+        STA mattr
+        INY
+        LDA (G),Y
+        STA mattr+1
+        INC mfound
+        BRA fm2
+fm1:    JSR gnext
+        BNE fm
+fm2:    LDA #<SATB              ; build the new table at SATB
+        STA D
+        LDA #>SATB
+        STA D+1
+        STZ T                   ; entries written
+        ; 1) our text sprites
+        STZ col
+sp1:     JSR colmap
+        BEQ sp1n
+        JSR emitcol
+sp1n:    INC col
+        LDA col
+        CMP #8
+        BNE sp1
+        ; 2) border fills for the columns without text
+        LDA mfound
+        BEQ sp3
+        STZ col
+sp2:     JSR colmap
+        BNE sp2n
+        JSR emitfill
+sp2n:    INC col
+        LDA col
+        CMP #8
+        BNE sp2
+        ; 3) the game's sprites, without empty entries and without its own bottom border
+sp3:     JSR g0
+sp3a:    LDY #1
+        LDA (G),Y               ; y hi
+        BNE sp3b
+        LDA (G)                 ; y lo < 16: off screen (empty)
+        CMP #16
+        BCC sp3s
+        BRA sp3c
+sp3b:    LDY #4                  ; y >= 256 and pattern $3D0: bottom border -> replaced by ours
+        LDA (G),Y
+        CMP #$D0
+        BNE sp3c
+        INY
+        LDA (G),Y
+        CMP #$03
+        BEQ sp3s
+sp3c:    LDA T
+        CMP #64
+        BEQ sp3s
+        CLY
+sp3d:    LDA (G),Y
+        STA (D),Y
+        INY
+        CPY #8
+        BNE sp3d
+        JSR dadv
+sp3s:    JSR gnext
+        BNE sp3a
+        ; 4) fills under the text columns (lines 224+), while there is room
+        LDA mfound
+        BEQ sp5
+        STZ col
+sp4:     LDA T
+        CMP #64
+        BEQ sp5
+        JSR colmap
+        BEQ sp4n
+        JSR emitfill
+sp4n:    INC col
+        LDA col
+        CMP #8
+        BNE sp4
+sp5:     LDA T                   ; 5) clear the rest
+        CMP #64
+        BEQ sp6
+        CLY
+        CLA
+sp5a:    STA (D),Y
+        INY
+        CPY #8
+        BNE sp5a
+        JSR dadv
+        BRA sp5
+sp6:     CLA
+        LDX #$7F
+        JSR mawr
+        TIA SATB,$0002,512
+        RTS
+
+g0:     LDA #$00                ; G = $3600 (the game's sprite table), X = 64 entries
+        STA G
+        LDA #$36
+        STA G+1
+        LDX #64
+        RTS
+gnext:  LDA G                   ; G += 8, DEX (Z set at the end)
+        CLC
+        ADC #8
+        STA G
+        BCC gn1
+        INC G+1
+gn1:    DEX
+        RTS
+dadv:   LDA D                   ; D += 8, T++
+        CLC
+        ADC #8
+        STA D
+        BCC da1
+        INC D+1
+da1:    INC T
+        RTS
+colmap: LDA col                 ; A = block index of column col in the current event (Z if no text)
+        CLC
+        ADC #6
+        TAY
+        LDA (P),Y
+        RTS
+emitcol: LDA col                ; copy satt[col] (8 bytes)
+        ASL A
+        ASL A
+        ASL A
+        TAX
+        CLY
+ec1:    LDA satt,X
+        STA (D),Y
+        INX
+        INY
+        CPY #8
+        BNE ec1
+        JMP dadv
+emitfill: LDA #$00              ; y = 256 (screen 192), x = 32 + 32*col, pattern $3D0, attr = the border's
+        STA (D)
+        LDY #1
+        LDA #$01
+        STA (D),Y
+        LDA col
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        CLC
+        ADC #32
+        INY
+        STA (D),Y
+        LDA #0
+        ADC #0
+        INY
+        STA (D),Y
+        INY
+        LDA #$D0
+        STA (D),Y
+        INY
+        LDA #$03
+        STA (D),Y
+        INY
+        LDA mattr
+        STA (D),Y
+        INY
+        LDA mattr+1
+        STA (D),Y
+        JMP dadv
+mfound: .db 0
+mattr:  .db 0,0
+
+
+evptr:  LDA SD+4                ; P = event table + evi*14
+        STA P
+        LDA SD+5
+        STA P+1
+        LDX evi
+ep1:    CPX #0
+        BEQ ep2
+        LDA P
+        CLC
+        ADC #14
+        STA P
+        BCC ep3
+        INC P+1
+ep3:    DEX
+        BRA ep1
+ep2:    RTS
+
+mawr:   STA tmp                 ; VRAM write address = X:A, then select the data register
+        LDA #0
+        STA VREG
+        STA $0000
+        LDA tmp
+        STA $0002
+        STX $0003
+        LDA #2
+        STA VREG
+        STA $0000
+        RTS
+
+; ---------------------------------------------------------------- render
+render: STZ BM
+        TII BM,BM+1,1023
+        LDY #4                  ; draw commands
+        LDA (P),Y
+        STA Q
+        INY
+        LDA (P),Y
+        STA Q+1
+cmd:    LDA (Q)
+        CMP #$FF
+        BNE cmd1
+        JMP cdone
+cmd1:   STA D                   ; D = BM + row*32 + column
+        STZ D+1
+        LDX #5
+sh:     ASL D
+        ROL D+1
+        DEX
+        BNE sh
+        LDY #1
+        LDA (Q),Y
+        CLC
+        ADC D
+        STA D
+        LDA D+1
+        ADC #>BM
+        STA D+1
+        INY
+        LDA (Q),Y
+        STA T                   ; characters left
+        LDA Q
+        CLC
+        ADC #3
+        STA Q
+        BCC chr
+        INC Q+1
+chr:    LDA T
+        BNE chr0
+        JMP cmd
+chr0:
+        LDA (Q)                 ; G = font + (c - 32) * 12
+        SEC
+        SBC #32
+        STA G
+        STZ G+1
+        ASL G
+        ROL G+1
+        ASL G
+        ROL G+1                 ; *4
+        LDA G
+        STA T+1
+        LDA G+1
+        PHA
+        ASL G
+        ROL G+1                 ; *8
+        LDA G
+        CLC
+        ADC T+1
+        STA G
+        PLA
+        ADC G+1
+        STA G+1                 ; *12
+        LDA G
+        CLC
+        ADC #<font
+        STA G
+        LDA G+1
+        ADC #>font
+        STA G+1
+        LDA D                   ; copy 12 rows, 32 bytes apart
+        PHA
+        LDA D+1
+        PHA
+        CLY
+gr:     LDA (G),Y
+        STA (D)
+        LDA D
+        CLC
+        ADC #32
+        STA D
+        BCC gr1
+        INC D+1
+gr1:    INY
+        CPY #12
+        BNE gr
+        PLA
+        STA D+1
+        PLA
+        STA D
+        INC D                   ; next column (never crosses a page: rows are 32-byte aligned)
+        INC Q
+        BNE ch1
+        INC Q+1
+ch1:    DEC T
+        BRA chr
+cdone:
+        ; the eight columns
+        STZ col
+cl:     LDA col
+        CLC
+        ADC #6
+        TAY
+        LDA (P),Y               ; block index of this column
+        ASL A
+        ASL A
+        TAX                     ; X = block*4 (offset in the block table)
+        LDA col                 ; SAT entry: y=256 (screen 192), x=32+32*col, pattern, attr $118F
+        ASL A
+        ASL A
+        ASL A
+        TAY                     ; Y = col*8
+        LDA #$00
+        STA satt,Y
+        LDA #$01
+        STA satt+1,Y
+        LDA col
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        CLC
+        ADC #32
+        STA satt+2,Y
+        LDA #0
+        ADC #0
+        STA satt+3,Y
+        LDA SD+8,X
+        STA satt+4,Y
+        LDA SD+9,X
+        STA satt+5,Y
+        LDA #$8F
+        STA satt+6,Y
+        LDA #$11
+        STA satt+7,Y
+        CPX #0
+        BEQ cn                  ; black column: nothing to draw
+        LDA SD+6,X
+        STA G                   ; G = VRAM address of the block
+        LDA SD+7,X
+        STA G+1
+        JSR upcol
+cn:     INC col
+        LDA col
+        CMP #8
+        BNE cl
+        RTS
+
+; upload bitmap column col (32x32) to the 4 cells at VRAM G
+upcol:  STZ T                   ; cell 0..3
+uc1:    LDA T                   ; MAWR = G + T*64
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        ASL A
+        CLC
+        ADC G
+        PHA
+        LDA G+1
+        ADC #0
+        TAX
+        PLA
+        JSR mawr
+        LDA T                   ; D = BM + (T>>1)*16*32 + col*4 + (T&1)*2
+        AND #2                  ; 0 or 2 = +$000 / +$200
+        CLC
+        ADC #>BM
+        STA D+1
+        LDA col
+        ASL A
+        ASL A
+        STA D
+        LDA T
+        AND #1
+        ASL A
+        ADC D
+        STA D
+        LDA D                   ; plane 0: background (inverted text)
+        PHA
+        LDX #16
+p0:     LDY #1
+        LDA (D),Y
+        EOR #$FF
+        STA $0002
+        LDA (D)
+        EOR #$FF
+        STA $0003
+        JSR dnext
+        DEX
+        BNE p0
+        PLA
+        STA D
+        LDA D+1
+        SEC
+        SBC #2
+        STA D+1
+        LDX #16                 ; plane 1: text
+p1:     LDY #1
+        LDA (D),Y
+        STA $0002
+        LDA (D)
+        STA $0003
+        JSR dnext
+        DEX
+        BNE p1
+        LDX #32                 ; planes 2 and 3
+p2:     STZ $0002
+        STZ $0003
+        DEX
+        BNE p2
+        INC T
+        LDA T
+        CMP #4
+        BNE uc1
+        RTS
+
+dnext:  LDA D                   ; D += 32
+        CLC
+        ADC #32
+        STA D
+        BCC dx
+        INC D+1
+dx:     RTS
+
+; ---------------------------------------------------------------- data (filled by the build)
+dir:                            ; directory: count, then per scene key lo, key hi, sector mid, lo, count (appended by tools/subs.py)

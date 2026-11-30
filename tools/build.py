@@ -443,6 +443,8 @@ def apply_credits(path):
 
 
 apply_credits(os.path.join(ROOT, 'translation', 'credits.txt'))
+import subs
+for _r in subs.apply(d, orig): note('subtitles: ' + _r)
 if os.environ.get('ELS_TEST_CREDITS'):     # TEST ONLY: program-table entry 1 (Mission 1) loads the ending instead
     T = RES + 0x5481
     d[T:T + 8] = d[T + 61 * 8:T + 62 * 8]

@@ -1,0 +1,278 @@
+#!/usr/bin/env python3
+"""Cutscene subtitles: builds the engine block (asm/subtitles.asm + directory + font), one subtitle block per
+scene, patches the scene programs and the resident stubs.
+
+translation/subtitles.txt   timed English lines per scene (see its header)
+tools/subs_vram.json        per scene: free VRAM 4-cell blocks usable for the text sprites (measured from
+                            snapshots of every scene, see work/vram_blocks.py); first one = the black block
+
+  subs.py preview SCENE out.png      render the subtitles of one scene as they will look (text band only)
+"""
+import os, re, sys, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from asm6280 import asm
+from font import build as build_font
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RES = 0x1000 - 0x4000
+LOADTAB = RES + 0x5481
+ENG_SECTOR = 0x894                 # first free sector at the end of the data track (0x44A000)
+END_SECTOR = 2346
+FPS = 59.94
+MAXW = 28                          # characters per line (224 px, inside the picture width)
+SCENE_MAX = 0x9A00 - 0x9000        # scene block must not reach the sprite-table buffer / text bitmap
+FIRST_READ = {30: 0x5B}            # offset of the JSR $E009 that loads the engine (scene programs: 0x27)
+
+
+def entry(d, n):
+    e = d[LOADTAB + 8 * (n - 1):LOADTAB + 8 * n]
+    return (e[4] | e[5] << 8) * 0x800, e[2]
+
+
+def wrap(text, MAXW=MAXW):
+    words = text.split()
+    if len(text) <= MAXW: return [text]
+    best = None                     # two lines: the most balanced split that fits
+    for k in range(1, len(words)):
+        a, b = ' '.join(words[:k]), ' '.join(words[k:])
+        if len(a) <= MAXW and len(b) <= MAXW and (best is None or max(len(a), len(b)) < max(map(len, best))):
+            best = [a, b]
+    if best: return best
+    lines = []; cur = ''
+    for w in words:
+        if not cur: cur = w
+        elif len(cur) + 1 + len(w) <= MAXW: cur += ' ' + w
+        else: lines.append(cur); cur = w
+    if cur: lines.append(cur)
+    return lines
+
+
+def chunk(text, w):
+    """split text into cards of <= 2 lines, preferring sentence / clause boundaries"""
+    if len(wrap(text, w)) <= 2: return [wrap(text, w)]
+    pieces = re.findall(r'.+?(?:[.!?,;:](?:\s+|$)|$)', text.strip())
+    pieces = [x.strip() for x in pieces if x.strip()]
+    best = None                                       # two cards: most balanced clause split
+    for k in range(1, len(pieces)):
+        a, b = ' '.join(pieces[:k]), ' '.join(pieces[k:])
+        if len(wrap(a, w)) <= 2 and len(wrap(b, w)) <= 2 and (best is None or max(len(a), len(b)) < max(map(len, best))):
+            best = (a, b)
+    words = text.split()
+    for k in range(1, len(words)):                    # or a word split, if clearly better balanced
+        a, b = ' '.join(words[:k]), ' '.join(words[k:])
+        if len(wrap(a, w)) <= 2 and len(wrap(b, w)) <= 2 and (best is None or max(len(a), len(b)) + 12 < max(map(len, best))):
+            best = (a, b)
+    if best: return [wrap(best[0], w), wrap(best[1], w)]
+    cards = []; cur = ''
+    for pc in pieces:
+        cand = (cur + ' ' + pc).strip()
+        if len(wrap(cand, w)) <= 2: cur = cand
+        else:
+            if cur: cards.append(cur)
+            cur = pc
+    if cur: cards.append(cur)
+    out = []
+    for c in cards:
+        ls = wrap(c, w)
+        if len(ls) <= 2: out.append(ls); continue
+        words = c.split(); n = -(-len(ls) // 2)          # still too long: split words evenly
+        k = -(-len(words) // n)
+        for i in range(0, len(words), k): out.append(wrap(' '.join(words[i:i + k]), w))
+    return out
+
+
+def maxw_for(nblocks):
+    k = min(8, nblocks - 1)         # text columns available; a centred line of n chars spans <= k columns
+    return max(n for n in range(1, 29) if len({b // 4 for b in range((32 - n) // 2, (32 - n) // 2 + n)}) <= k)
+
+
+def load(path=os.path.join(ROOT, 'translation', 'subtitles.txt'), widths={}):
+    """-> {scene: {'track': t, 'lines': [(start_s, end_s, [line, line?]), ...]}}"""
+    scenes = {}; cur = None
+    for raw in open(path, encoding='utf-8'):
+        raw = raw.rstrip('\n')
+        if not raw.strip() or raw.startswith('#'): continue
+        m = re.match(r'\[scene (\d+) track (\d+)\]', raw)
+        if m: cur = scenes.setdefault(int(m[1]), {'track': int(m[2]), 'raw': []}); continue
+        t, jp, en = [x.strip() for x in raw.split('|', 2)]
+        a, b = map(float, t.split())
+        if en: cur['raw'].append((a, b, en))
+    for n_, sc in scenes.items():
+        subs = []
+        for a, b, en in sc['raw']:
+            parts = [p.strip() for p in en.split(' / ')]
+            chunks = []
+            for p in parts:
+                wd = widths.get(n_, MAXW)
+                for c in chunk(p, wd(a) if callable(wd) else wd): chunks.append(c)
+            total = sum(sum(len(x) for x in c) for c in chunks); t0 = a
+            for c in chunks:
+                n = sum(len(x) for x in c); t1 = t0 + (b - a) * n / total
+                subs.append([t0, t1, c]); t0 = t1
+        # display times: at least 1.2 s + reading time, linger 0.6 s, never into the next line
+        for i, s in enumerate(subs):
+            want = max(s[1] + 0.6, s[0] + 1.2 + 0.035 * sum(len(x) for x in s[2]))
+            nxt = subs[i + 1][0] - 0.05 if i + 1 < len(subs) else 1e9
+            s[1] = min(want, nxt)
+            if s[1] <= s[0]: raise SystemExit('subtitle overlaps: %r' % s)
+        sc['lines'] = subs
+    return scenes
+
+
+def layout(lines):
+    """-> draw commands [(row, col, text)], set of sprite columns that hold text"""
+    tops = [10] if len(lines) == 1 else [3, 17]
+    cmds = []; cols = set()
+    for ln, top in zip(lines, tops):
+        c0 = (32 - len(ln)) // 2
+        cmds.append((top, c0, ln))
+        for b in range(c0, c0 + len(ln)): cols.add(b // 4)
+    return cmds, cols
+
+
+MARGIN = 4.0
+
+
+def free_at(v, a, b):
+    """blocks usable for a card shown a..b seconds: fixed list, or the intersection of a timeline's free
+    lists within the margin (timeline = [[t, [blocks]], ...] measured from snapshots)"""
+    if isinstance(v, list): return list(v)
+    sets = [set(fb) for t, fb in v['timeline'] if a - MARGIN <= t <= b + MARGIN]
+    return sorted(set.intersection(*sets)) if sets else []
+
+
+def width_for(v):
+    if isinstance(v, list): return maxw_for(len(v) + 1)
+    return lambda a: maxw_for(len(free_at(v, a, a + 3)) + 1)
+
+
+def scene_block(sc, msf, v):
+    """blocks: VRAM cell numbers (4-aligned); [0] = black block."""
+    blocks = []                             # union of the blocks the cards use
+    for a, b, lines in sc['lines']:
+        fb = free_at(v, a, b)
+        for c in fb[:8]:
+            if c not in blocks: blocks.append(c)
+    if len(blocks) > 60: raise SystemExit('too many subtitle blocks')
+    hdr = bytearray(msf) + bytes([len(sc['lines'])]) + b'\0\0'
+    for c in [0] + list(blocks):           # entry 0 unused (columns without text keep the game's sprite)
+        a = c * 64; hdr += bytes([a & 0xFF, a >> 8, (a >> 5) & 0xFF, a >> 13])
+    ev_addr = 0x9000 + len(hdr)
+    events = bytearray(); cmds = bytearray()
+    cmd_base = ev_addr + 14 * len(sc['lines'])
+    for a, b, lines in sc['lines']:
+        cl, cols = layout(lines)
+        fb = free_at(v, a, b)
+        if len(cols) > len(fb):
+            raise SystemExit('subtitle %r needs %d text columns, only %d VRAM blocks free then' % (lines, len(cols), len(fb)))
+        m = [0] * 8
+        for c, blkc in zip(sorted(cols), fb): m[c] = 1 + blocks.index(blkc)
+        ptr = cmd_base + len(cmds)
+        for row, c0, txt in cl:
+            if any(not 32 <= ord(ch) < 128 for ch in txt): raise SystemExit('subtitle: bad character in %r' % txt)
+            cmds += bytes([row, c0, len(txt)]) + txt.encode('ascii')
+        cmds.append(0xFF)
+        fs, fe = round(a * FPS), round(b * FPS)
+        events += bytes([fs & 0xFF, fs >> 8, fe & 0xFF, fe >> 8, ptr & 0xFF, ptr >> 8] + m)
+    hdr[4] = ev_addr & 0xFF; hdr[5] = ev_addr >> 8
+    blk = bytes(hdr + events + cmds)
+    if len(blk) > SCENE_MAX: raise SystemExit('scene subtitle block too big: %d bytes' % len(blk))
+    return blk
+
+
+def play_msf(prog):
+    """voice-track MSF of a scene program = parameters of the CD_PLAY that is not track 13."""
+    out = []
+    for m in re.finditer(rb'\xa9(.)\x85\xf8\xa9(.)\x85\xf9\xa9(.)\x85\xfa', prog, re.S):
+        msf = bytes(x[0] for x in m.groups())
+        if msf != b'\x22\x36\x08': out.append(msf)
+    return out[0]
+
+
+def progkey(prog):
+    q = 0
+    for b in prog[:0x40]:
+        q = ((q << 1) | (q >> 15)) & 0xFFFF
+        q = (q + b) & 0xFFFF
+    return q
+
+
+def apply(d, orig):
+    vram = json.load(open(os.path.join(ROOT, 'tools', 'subs_vram.json')))
+    scenes = load(widths={int(k): width_for(v) for k, v in vram.items()})
+    sec = ENG_SECTOR + 2; directory = []; report = []
+    blocks_out = []
+    for n in sorted(scenes):
+        if str(n) not in vram:
+            report.append('scene %d: no VRAM data - skipped' % n); continue
+        try:
+            scene_block(scenes[n], b'\0\0\0', vram[str(n)])
+        except SystemExit as ex:
+            report.append('scene %d: SKIPPED (%s)' % (n, ex)); continue
+        o, cnt = entry(orig, n)
+        prog = bytearray(d[o:o + cnt * 0x800])
+        fr = FIRST_READ.get(n, 0x27)
+        assert prog[fr:fr + 3] == b'\x20\x09\xe0', 'scene %d: no JSR $E009 at +%X' % (n, fr)
+        prog[fr:fr + 3] = b'\x20\xe4\x5e'                       # JSR stubLoad
+        nw = 0
+        for m in list(re.finditer(rb'\x20\xc9\x44', bytes(prog))):
+            prog[m.start():m.start() + 3] = b'\x20\xef\x5f'; nw += 1   # JSR wrap
+        d[o:o + cnt * 0x800] = prog
+        blk = scene_block(scenes[n], play_msf(bytes(orig[o:o + cnt * 0x800])), vram[str(n)])
+        ns = -(-len(blk) // 0x800)
+        ck = progkey(prog)
+        if any(e[0] == ck for e in directory): raise SystemExit('subtitle directory: checksum clash for scene %d' % n)
+        directory.append((ck, sec, ns))
+        blocks_out.append((sec, blk)); sec += ns
+        report.append('scene %d (track %d): %d subtitles, %d JSR $44C9 hooked, %d bytes' %
+                      (n, scenes[n]['track'], len(scenes[n]['lines']), nw, len(blk)))
+    if sec > END_SECTOR: raise SystemExit('subtitles: out of free sectors')
+    # engine block
+    src = open(os.path.join(ROOT, 'asm', 'subtitles.asm')).read()
+    src += '\n        .db %d\n' % len(directory)
+    for ck, s, ns in directory:
+        src += '        .db %d,%d,%d,%d,%d\n' % (ck & 0xFF, ck >> 8, (s >> 8) & 0xFF, s & 0xFF, ns)
+    font = build_font()
+    src += 'font:\n' + ''.join('        .db %s\n' % ','.join(str(x) for x in font[i:i + 16]) for i in range(0, len(font), 16))
+    o, eng, sym = asm(src)
+    assert o == 0x8000 and len(eng) <= 0x1000, 'engine block too big: %d' % len(eng)
+    E = ENG_SECTOR * 0x800
+    assert not any(orig[E:sec * 0x800]), 'subtitle sectors not free'
+    d[E:E + len(eng)] = eng
+    for s, blk in blocks_out: d[s * 0x800:s * 0x800 + len(blk)] = blk
+    # resident stubs
+    o1, s1, _ = asm('.equ ESEC_MID %d\n.equ ESEC_LO %d\n' % (ENG_SECTOR >> 8, ENG_SECTOR & 0xFF)
+                    + open(os.path.join(ROOT, 'asm', 'sub_stubs.asm')).read())
+    o2, s2, sy2 = asm(open(os.path.join(ROOT, 'asm', 'sub_wrap.asm')).read())
+    assert (o1, o2, sy2['wrap2']) == (0x5EE4, 0x5FEF, 0x5FF2) and o1 + len(s1) <= 0x5F00 and o2 + len(s2) <= 0x6000
+    for oo, code in ((o1, s1), (o2, s2)):
+        assert not any(d[RES + oo:RES + oo + len(code)]), 'subtitle stub area $%04X not free' % oo
+        d[RES + oo:RES + oo + len(code)] = code
+    report.append('engine %d bytes at sector 0x%X, %d scenes, sectors used up to 0x%X of 0x%X'
+                  % (len(eng), ENG_SECTOR, len(directory), sec, END_SECTOR))
+    return report
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['preview']:
+    import zlib, struct
+    vram = json.load(open(os.path.join(ROOT, 'tools', 'subs_vram.json')))
+    scenes = load(widths={int(k): width_for(v) for k, v in vram.items()}); sc = scenes[int(sys.argv[2])]; g = {}
+    f = build_font()
+    rows = []
+    for a, b, lines in sc['lines']:
+        cmds, cols = layout(lines)
+        bm = [[0] * 256 for _ in range(32)]
+        for row, c0, txt in cmds:
+            for i, ch in enumerate(txt):
+                gl = f[(ord(ch) - 32) * 12:(ord(ch) - 32) * 12 + 12]
+                for r in range(12):
+                    for x in range(8):
+                        if gl[r] >> (7 - x) & 1: bm[row + r][(c0 + i) * 8 + x] = 1
+        rows += bm + [[2] * 256 for _ in range(2)]
+    sc_ = 2; W = 256 * sc_; H = len(rows) * sc_
+    pal = {0: b'\0\0\0', 1: b'\xff\xff\xff', 2: b'\x80\x00\x00'}
+    raw = b''.join(b'\0' + b''.join(pal[v] * sc_ for v in r) for r in rows for _ in range(sc_))
+    ch = lambda t, b: struct.pack('>I', len(b)) + t + b + struct.pack('>I', zlib.crc32(t + b))
+    open(sys.argv[3], 'wb').write(b'\x89PNG\r\n\x1a\n' + ch(b'IHDR', struct.pack('>IIBBBBB', W, H, 8, 2, 0, 0, 0))
+                                  + ch(b'IDAT', zlib.compress(raw)) + ch(b'IEND', b''))
+    for a, b, lines in sc['lines']: print('%6.2f-%6.2f %s' % (a, b, ' / '.join(lines)))

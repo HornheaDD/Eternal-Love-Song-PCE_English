@@ -3,8 +3,8 @@
 An English fan translation of **超時空要塞マクロス 永遠のラヴソング**
 (*Choujikuu Yousai Macross – Eien no Love Song*, NCS / Masaya, 1992) for the PC Engine Super CD-ROM².
 
-> **Status: work in progress — no public release yet.** The patch is playable from start to
-> finish in English, but the voiced cutscenes have no subtitles yet. See [TODO.md](TODO.md).
+> **Status: work in progress — no public release yet.** Everything is translated, including subtitles
+> for the voiced cutscenes; playtesting is ongoing. See [TODO.md](TODO.md).
 
 ## What's translated
 
@@ -18,7 +18,7 @@ An English fan translation of **超時空要塞マクロス 永遠のラヴソ�
 | Title-screen logo ("Super Dimension Fortress" / "Eternal Love Song") | ✅ done |
 | Attract-mode character / voice-actor cards | ✅ done |
 | Staff credits (ending) | ✅ done |
-| Voiced cutscenes (intro, pre-mission scenes) — subtitles | ⏳ to do |
+| Voiced cutscenes (intro + all 29 pre-mission scenes) — English subtitles | ✅ done (playtesting) |
 
 Some staff-name romanizations are best guesses; corrections are welcome
 (see `translation/credits.txt`).
@@ -54,9 +54,9 @@ No game data is included in this repository — the script dumps contain the Jap
 
 | Path | Contents |
 |---|---|
-| `translation/` | **The English script.** `NN_OFFSET_stage.txt` (mission dialogue), `briefings.txt`, `menus.txt`, `names.txt`, `credits.txt` |
+| `translation/` | **The English script.** `NN_OFFSET_stage.txt` (mission dialogue), `briefings.txt`, `menus.txt`, `names.txt`, `credits.txt`, `subtitles.txt` (voiced cutscenes) |
 | `script/` | Japanese dump of the original text (`dump.json` = lossless machine-readable dump used by the build) |
-| `asm/` | HuC6280 hooks: dialogue ASCII renderer (`$5E60`), briefing / credits caps renderer (`$5F00`) |
+| `asm/` | HuC6280 hooks: dialogue ASCII renderer (`$5E60`), briefing / credits caps renderer (`$5F00`), cutscene subtitle engine (`subtitles.asm`) and its resident stubs |
 | `font/` | Original 8x12 variable-width font for the dialogue |
 | `tools/` | Build, assembler / disassembler, (de)compressors and graphics editors (title, terrain, attract cards) |
 | `screens/` | Reference screenshots (Japanese originals and English previews) |
@@ -71,6 +71,8 @@ No game data is included in this repository — the script dumps contain the Jap
 - **Briefings** (`briefings.txt`): capitals only, max 28 characters per line, fixed number of lines per mission.
 - **Names** (`names.txt`): capitals, max 8 characters.
 - **Credits** (`credits.txt`): exactly 87 lines, max 30 characters, must fit the original byte budget.
+- **Subtitles** (`subtitles.txt`): `start end | Japanese | English` per voice line, times in seconds from
+  the start of the voice track; the build wraps the English into cards of up to two lines.
 - **Graphics text** (title logo, terrain labels, attract cards) is drawn by `tools/title.py`,
   `tools/terrain.py` and `tools/attract.py`; each has a `preview out.png` mode.
 

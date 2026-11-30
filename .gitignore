@@ -9,3 +9,4 @@ build/
 *.bs*
 __pycache__/
 *.pyc
+work/

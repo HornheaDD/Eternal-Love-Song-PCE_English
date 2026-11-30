@@ -1,0 +1,336 @@
+# Cutscene subtitles. Generated from Whisper transcripts (work/transcripts2) + translation.
+# Format: start end | Japanese (as heard) | English     times in seconds from the voice track start.
+# English is wrapped to 2 lines of max 28 characters by the build; " / " splits into timed parts.
+# [scene N track T] = load-table entry N plays audio track T.
+
+
+[scene 30 track 15]
+2.10 5.22 | 西暦1999年 | The year 1999.
+5.94 8.24 | 突如飛来した巨大な宇宙船は | A giant spaceship suddenly fell to Earth,
+8.70 12.60 | 人類のテクノロジーを遥かに超える異星人の存在と | revealing aliens whose technology far surpassed our own,
+13.34 17.34 | 宇宙が巨大な戦場であることを人類に知らしめた | and showing mankind that space was a vast battlefield.
+21.62 25.72 | 人類がマクロスと名付けたその戦艦の存在に気づいた | Learning of the battleship mankind had named Macross,
+26.18 28.48 | 男ばかりの巨人戦闘集団 | the Zentradi, a race of giant male warriors,
+28.86 33.00 | ゼントラーディー軍と / 女ばかりのメルトランディー軍は | and the all-female Meltrandi
+33.06 35.48 | 地球人の殲滅を図った | set out to wipe out the people of Earth.
+40.28 42.90 | 彼らは50万年以上の昔 | More than 500,000 years ago,
+43.40 47.64 | プロトカルチャーの遺伝子工学によって生み出された戦闘種族 | they were created as a warrior race by Protoculture genetics,
+47.64 52.98 | プロトカルチャーが滅びた後も互いに戦い続けていたのである | and they fought on against each other even after the Protoculture fell.
+56.62 59.16 | かくして勃発した地球人 | So began a three-way war
+59.16 64.20 | ゼントラン メルトランの三つ共への戦いは熾烈を極め | between Earth, the Zentran and the Meltran. It was fierce,
+64.96 69.96 | しかし文化を持たぬ彼らは地球人の文化に躊躇した | but the aliens, who had no culture, were shaken by Earth's culture.
+71.56 75.40 | その中でもリン・ミンメイの歌による精神攻撃 | Above all, Lynn Minmay's songs became a psychological weapon:
+75.40 76.90 | ミンメイアタック | the Minmay Attack.
+76.90 79.26 | 思いもよらぬ効果を生み | It had an unexpected effect.
+79.26 84.66 | その歌に魅了された者たちは地球人と共に戦うようになった | Those charmed by her songs began to fight alongside Earth.
+91.90 96.75 | そしてついに地球方面軍司令モドルザーを倒し | At last Bodolzaa, the Zentradi supreme commander, was defeated,
+96.75 100.15 | 長い戦いは幕を閉じたのである | and the long war came to an end.
+
+[scene 32 track 17]
+12.94 16.26 | ねえ、キリュウ。初めてVF1に乗るって感動だね。 | Hey, Kiryu! Flying a VF-1 for the first time is such a rush!
+16.58 17.92 | ああ、そうだな。 | Yeah, it sure is.
+21.37 25.69 | 正体不明の飛行隊が接近中。訓練中の2機は注意してください。 | Unidentified squadron approaching. Both training craft, use caution.
+26.82 27.36 | 了解。 | Roger.
+30.76 31.40 | そんな… | No way...
+
+[scene 33 track 18]
+1.23 3.37 | ベントンリーダーへ こちらバックゴール | Horned Leader, this is control.
+3.37 6.17 | アップルリーダーへ 目標は敵偵察官です | Apple Leader, your target is an enemy scout.
+6.59 9.01 | 戦闘空域到達まであと30秒 | 30 seconds until you reach the combat zone.
+13.66 15.96 | アップルリーダー 了解 | Apple Leader, roger.
+16.90 18.34 | そろそろ戦闘空域だ | We're nearly at the combat zone.
+18.74 20.80 | 未明アタックで敵の抵抗はほとんどない | Thanks to the Minmay Attack, they're barely resisting.
+21.20 23.06 | 無理はするなよ 了解 | Don't push it. / Roger.
+23.06 24.32 | 分かりました | Understood.
+30.23 32.02 | 来たぞ 全機散開 | Here they come! All units, break!
+32.58 33.22 | 了解 | Roger!
+
+[scene 34 track 19]
+1.01 8.81 | 諸君らは正式にアームドゼロロクコンステレーションへ配属され、頑張ってくれ。 | You are officially assigned to ARMD-06 Constellation. / Do your best.
+9.38 9.90 | はっ! | Sir!
+30.62 35.95 | カムジンよ。お前の報告は正しかったようだな。 | Kamjin. It seems your report was correct.
+36.71 44.85 | 歌に対する防御は成功です。これで、我々も歌を利用できれば、全宇宙の支配すら可能でしょう。 | Our defense against the song worked. / If we can use the song too, we could rule the whole universe.
+46.44 50.08 | よし。この件はお前に任せる。 | Good. I leave this matter to you.
+50.08 52.67 | さあSXだ | Sa, esekes!
+
+[scene 35 track 20]
+0.21 2.53 | メルトランまで来るとはな | I never thought the Meltran would come this far.
+4.85 7.83 | ここは持ちこたえられないかと | We can't hold out here.
+9.24 11.42 | 一時地球へ交代する | Fall back to Earth for now.
+12.04 13.08 | エセケスタ | Esekes!
+20.68 23.15 | モルクレープレンティス | Moruk Laprentis...
+23.75 25.25 | 衛星より艦隊が発進 | A fleet is launching from the satellite.
+25.25 26.67 | 母星へ向かっています | It's heading for the home planet.
+27.51 29.81 | 追撃隊を発進させなさい | Launch a pursuit force.
+30.25 30.67 | さあ | Now!
+
+[scene 36 track 21]
+3.25 7.18 | あの程度の敵にデカルチャー | Such weak enemies... Deculture!
+9.36 11.49 | 私が叩き潰してやる | I'll crush them myself!
+11.91 15.48 | 敵機接近 全機スクランブル | Enemy craft approaching! All units, scramble!
+15.48 19.50 | 危険効果まで時間がありません | There's no time before contact!
+19.92 20.84 | 注意してください | Be careful.
+
+[scene 37 track 22]
+5.63 12.18 | 私の部下が全滅。あのマイクロンはプロトカルチャーとでも言うのか。試してやる。 | My troops wiped out? Is that Micronian a Protoculture? / Then I'll test him.
+18.66 24.02 | 地球も前の戦争でボロボロになったけど、やっと治ってきたのね。 | Earth was wrecked in the last war, / but it's finally recovering.
+25.20 25.78 | そうだな。 | Yeah.
+29.20 34.64 | ラビット2よりホーンドリーダーへ。6時の方向に反応。IFFはレッド。 | Rabbit 2 to Horned Leader. Contact at six o'clock. / IFF is red.
+35.06 38.12 | ホーンドリーダー了解。これより迎撃する。 | Horned Leader, roger. Moving to intercept.
+
+[scene 38 track 23]
+2.83 7.47 | 君たちはFCV18プロメテフス2に転属 | You are transferred to FCV-18 Prometheus 2.
+7.47 12.58 | キリュウ中尉を隊長とし中隊を編成する | A squad will be formed under Lieutenant Kiryu.
+12.58 15.04 | こんな若造が隊長なんですか | This kid is our squad leader?
+16.83 19.81 | 彼は月からの交代戦を戦い抜いた | He fought his way through the retreat from the Moon.
+19.81 22.44 | 能力に不足はない | He's more than capable.
+23.58 24.84 | 他に質問はない | Any other questions?
+24.84 25.68 | ありません | No, sir.
+26.83 30.91 | まだ人員が揃ってないが後々送ることになるだろう | We're short-handed, but more pilots will follow.
+33.00 35.28 | 諸君らの検討を祈る | Good luck to you all.
+35.28 35.96 | はっ | Sir!
+39.23 41.11 | あのマイクローンはプロトカルチャーだ | That Micronian is Protoculture.
+41.63 42.47 | 間違いない | There's no doubt.
+43.04 44.78 | でなければ私が負けるなど | How else could I have lost?
+47.60 48.96 | 奴らの基地に入り込み | I'll infiltrate their base
+48.96 51.48 | プロトカルチャーの秘密を暴いてやる | and uncover the secret of the Protoculture.
+55.43 56.91 | これより作戦を開始する | Commencing the operation.
+57.33 57.83 | 行くぞ | Let's go!
+
+[scene 39 track 24]
+1.68 3.34 | これが奴らの基地か | So this is their base.
+6.68 9.49 | 何の種類の兵士がいるようだ | There seem to be many kinds of soldiers.
+10.07 12.35 | 交通もよく統制されている | Traffic is well controlled, too.
+16.11 18.45 | ゼントランとメルトランのマイクローンが一緒に | Zentran and Meltran Micronians, together...
+18.99 20.11 | デカルチャー | Deculture!
+24.93 26.59 | マイクローンども | Micronians!
+27.66 28.86 | 叩き潰せ | Crush them!
+33.36 35.32 | 紹介中の飛行隊へ | To all patrol squadrons:
+35.32 37.80 | ポイント6Bにゼントラーディ軍侵入 | Zentradi forces have entered Point 6B.
+37.80 39.46 | 直ちに迎撃せよ | Intercept at once.
+39.98 41.12 | ホーンドリーダー | Horned Leader,
+41.52 41.90 | 了解 | roger.
+
+[scene 40 track 25]
+4.91 7.87 | この基地は一体どこに情報中枢が | Where in this base is its information center?
+8.52 11.02 | 兵士の行動も不可解なものばかり | And the soldiers' behavior makes no sense...
+14.06 15.24 | あの大丈夫ですか | Um, are you all right?
+15.24 15.76 | 誰 | Who's there?
+17.84 21.26 | いやずいぶん苦しそうに見えたんで大丈夫 | Uh, you looked like you were in pain. You okay?
+23.99 27.31 | 大丈夫それよりあなたここの兵なの | I'm fine. More importantly, are you a soldier here?
+27.71 30.55 | えまあそんなもんだけど | Uh, well, something like that.
+32.70 35.88 | 私ここ初めてなの案内してもらえない | It's my first time here. Will you show me around?
+35.88 38.04 | うーん暇だからいいか | Hmm... I've got time, so sure.
+40.32 45.80 | 今度こそマイクローンの基地を制圧し歌を手に入れるのだ | This time we take the Micronian base and seize the song!
+46.40 49.82 | 第3第5第6戦隊出撃 | 3rd, 5th and 6th squadrons, launch!
+87.73 90.71 | さっき耳にしてたのは何通信機 | What were you listening to? A radio?
+90.71 94.51 | これウォークディスクだよ聞く | Oh, this? It's a Walk Disc. Want to listen?
+96.29 97.09 | 何これは | What... is this?
+99.20 101.14 | どうしたの大丈夫 | What's wrong? Are you all right?
+110.49 114.49 | 敵中だ危ないから君は避難するんだ | Enemy attack! It's dangerous, go take shelter!
+115.20 117.14 | 俺は行くところがあるからじゃあ | I've got somewhere to be. See you!
+
+[scene 41 track 26]
+2.22 4.36 | ホーンドリーダーよりプロメテフス2へ | Horned Leader to Prometheus 2,
+4.78 5.66 | 敵を確認 | enemy sighted.
+5.66 6.74 | 突入する | Going in.
+6.74 7.68 | 了解 | Roger.
+7.68 8.56 | グッドラン | Good luck!
+8.56 9.78 | 全機突入 | All units, charge!
+13.19 15.79 | マイクローンを生かして返すな | Don't let a single Micronian get away!
+16.93 18.25 | おいでなスタナ | Here they come.
+22.90 23.70 | やだ | Oh no!
+23.70 27.09 | なんとかなんだいの | Can't you do something?
+29.10 30.82 | なるわけないだろう | Of course I can't!
+
+[scene 42 track 27]
+2.00 3.62 | ゲランが全滅 | Geran's forces wiped out...
+3.62 6.36 | スパイの情報など無意味ではないか | Wasn't the spy's information worthless?
+6.36 7.88 | 次は私が | Let me go next.
+9.01 10.27 | よしやってみろ | Very well. Try it.
+10.27 10.89 | そう | I see...
+19.86 21.82 | 結局何もなかった | So there was nothing after all.
+
+[scene 43 track 28]
+3.86 5.92 | 俺たちが戦って何になるんだ | What good does it do for us to fight?
+6.42 8.04 | やめろ、ミスティ | Stop it, Misty!
+10.39 13.56 | なぜだ、なぜ私は逃げ出した | Why... Why did I run away?
+23.19 24.49 | この被弾した霧は | With this damaged fighter...
+26.06 28.90 | さよなら霧は、もう会えないわね | Goodbye, Kiryu. We'll never meet again.
+
+[scene 44 track 29]
+1.65 7.01 | この惑星のマイクローンがプロトカルチャーであるとの未確認情報があります | Unconfirmed reports say the Micronians of this planet are Protoculture.
+7.84 9.10 | プロトカルチャー | Protoculture...
+9.58 15.12 | 我々の最優先命令はプロトカルチャーへの関与を禁止しています | Our highest orders forbid any contact with the Protoculture.
+15.64 17.96 | 一時この惑星から撤退します | We will withdraw from this planet for now.
+21.72 27.84 | あなたの間には我々の撤退準備が終了するまでの桜任務を命じます | Your ship will guard our rear / until our withdrawal is ready.
+29.18 30.64 | 総員に告げる | Attention, all hands.
+31.42 33.00 | これは総力戦である | This is an all-out battle.
+33.54 35.80 | これ以上の失敗は許されない | No more failures will be tolerated.
+35.80 38.05 | 全員出撃 | All forces, launch!
+
+[scene 45 track 30]
+1.90 6.81 | キリオもう一度もう一度会いたい | Kiryu... I want to see you again, just once more.
+19.00 25.21 | ホーンドリーダー紹介中のホーンドゼロスリーからの連絡が途絶えました | Horned Leader, we've lost contact / with Horned 03 on patrol.
+25.77 27.79 | 至急ポイントA0へ向かってください | Head to Point A0 at once.
+30.03 32.16 | ライルがそうでしょ | Lyle? You're kidding!
+32.54 33.64 | とにかく行ってみよう | Let's just go and see.
+
+[scene 46 track 31]
+14.19 18.39 | 誰だ?あのヴァルキリーは一気で全部落としたぞ | Who is that Valkyrie? It shot them all down alone!
+20.01 20.95 | ミスティ | Misty!
+20.95 22.90 | 来ちゃった | I came.
+24.34 25.96 | 来たって、おい | You came? Hey...
+26.74 29.48 | どうしても、どうしても会いたくて | I just... I just had to see you.
+29.48 30.58 | ミスティ | Misty...
+34.22 35.84 | そうか、失敗か | I see. A failure.
+38.44 40.74 | お前がしくじるとはな | So even you botched it.
+41.30 43.18 | 次こそは必ず | Next time, without fail!
+43.18 46.11 | この件は任せる、やってみろ | I leave this to you. Go.
+46.65 47.47 | エセケス | Esekes!
+51.00 53.30 | 本艦は大気圏外へ進出 | This ship will leave the atmosphere
+54.52 56.36 | 衛星軌道上に展開 | and deploy in satellite orbit.
+56.36 58.34 | 作戦行動に入ります | Commencing operations.
+62.75 65.05 | 役員は戦闘体制で待機 | All crew, stand by at battle stations.
+67.48 67.80 | 大丈夫 | It's all right.
+68.58 70.28 | 君の亡命は認められたよ | Your defection has been approved.
+70.72 73.90 | それと正式に俺の中隊へ配属が決まった | And you've officially been assigned to my squad.
+74.74 75.38 | よかった | Thank goodness.
+77.35 78.27 | でもいいのかい | But are you sure?
+78.73 80.87 | メルトランディとも戦うことになるよ | You'll be fighting the Meltrandi, too.
+81.53 85.79 | 前の戦いで地球についたメルトランやゼントランがいたって聞いたわ | I heard some Meltran and Zentran sided with Earth in the last war.
+86.91 87.23 | 大丈夫 | It's all right.
+88.13 89.35 | 私も戦えるわ | I can fight too.
+
+[scene 47 track 32]
+2.10 5.26 | これよりメルトランディとの総力戦に入ります | Commencing all-out battle with the Meltrandi.
+5.26 8.29 | 全飛行中隊発進 | All squadrons, launch.
+9.79 11.43 | ホーンド中隊は前面 | Horned squad, take the front.
+11.43 14.45 | アップルジャック中隊は両翼へ展開 | Applejack squad, deploy to both flanks.
+16.53 19.01 | 戦闘空域まで360秒 | 360 seconds to the combat zone.
+20.09 21.41 | カウントダウン | Countdown.
+
+[scene 48 track 33]
+18.35 21.57 | 私は戦うために生まれた戦士 | I am a warrior, born to fight.
+22.64 24.80 | 何を悩む必要があるというのだ | What reason do I have to hesitate?
+25.63 26.23 | 何を | What...
+
+[scene 49 track 34]
+2.00 4.02 | 全艦一斉ホールド | All ships, hold position.
+18.48 20.70 | メルトランめ、逃げ出したか | Those Meltran... running away, are they?
+22.50 25.16 | この機に乗じ、攻撃をかける | We strike while we have the chance.
+25.62 26.34 | エセケル | Esekes!
+
+[scene 50 track 35]
+2.16 3.90 | まだケリがつかねえのか | Still haven't finished them off?
+4.36 6.20 | はっ 申し訳ありません | Sir! My apologies.
+7.12 11.12 | まさか貴様まで文化がどうのこうのとか言うんじゃねえだろうな | Don't tell me you're going on about 'culture' too!
+11.70 13.68 | まさか私がそのような | Me? Never!
+14.32 16.92 | ならいい 早く肩をつけろ | Fine, then. Settle this fast.
+20.25 23.06 | エセケス 私が文化に染まった | Esekes. Me, tainted by culture?
+23.68 24.42 | まさか | Never...
+
+[scene 51 track 36]
+1.84 3.80 | ライル君の情報により | Thanks to Lyle's information,
+4.16 7.12 | 民命アタックが効かないわけが判明した | we know why the Minmay Attack failed.
+8.89 11.09 | 昔私の部下であったカムキンが | Kamjin, once my subordinate,
+11.55 13.39 | 文化を嫌って脱走し | hated culture and deserted.
+14.20 16.22 | それまで得た知識をもとに | Using what he had learned,
+16.68 20.58 | プロトカルチャーの通信システムを再起動させたようだ | he seems to have restarted a Protoculture comm system.
+20.80 22.24 | プロトカルチャーの | A Protoculture...?
+22.24 26.99 | そのシステムに我々の通信は割り込めない | Our transmissions can't break into that system.
+26.99 30.15 | ではそのシステムを手に入れればいいわけですね | Then we just need to seize that system.
+31.12 33.34 | それを君たちにやってもらおう | That's what I want you to do.
+36.55 39.39 | 現在カムジンは火星空域にいる | Kamjin is now in Martian space.
+40.38 42.62 | 君たちは月基地を奪回後 | After you retake the Moon base,
+42.62 44.74 | カムジンを追ってほしい | go after Kamjin.
+49.04 52.06 | 我々は敵主力を引きつけておく | We'll draw off the enemy's main force.
+53.26 54.22 | 頑張ってくれ | Good luck.
+54.90 55.40 | はっ | Sir!
+
+[scene 52 track 37]
+4.72 7.38 | ライルが寝返ったそうですが | They say Lyle has defected.
+9.23 11.02 | で、どうします? | So what will we do?
+11.65 13.04 | ふん、決まってる | Hmph. Isn't it obvious?
+13.04 15.66 | ライル諸共叩き潰せ | Crush them, Lyle and all!
+17.10 18.38 | エセケス | Esekes!
+
+[scene 53 track 38]
+2.22 7.64 | カムジン艦隊捕捉!全艦攻撃準備!全バルキリー発進! | Kamjin's fleet sighted! All ships, prepare to attack! / All Valkyries, launch!
+12.23 14.53 | 調子に乗りやがって! | Getting cocky, are they?
+15.67 16.29 | おい、ジンヌ! | Hey, Jinna!
+19.59 19.91 | 何? | What?
+21.15 22.93 | ちょっと奴らの相手してこい! | Go and keep them busy for a bit!
+23.27 23.75 | はっ! | Sir!
+24.36 27.52 | 今は時間が欲しい!奴らを近づけるな! | I need time right now! Keep them away!
+
+[scene 54 track 39]
+17.33 19.15 | なんたるざまだ! | What a disgrace!
+19.65 21.31 | ボトルブラッド! | Lord Bodolzaa!
+21.89 25.59 | もうよい!増援部隊に援護させる! | Enough! Reinforcements will cover you!
+26.07 28.29 | 後退し本隊と合流しろ! | Fall back and join the main fleet!
+29.55 30.39 | エセケス! | Esekes!
+32.70 34.20 | 敵の一部が後退するぞ! | Some of the enemy are pulling back!
+34.50 37.36 | ニナスカ!電気追撃! | Not so fast! All units, pursue!
+
+[scene 55 track 40]
+0.85 3.77 | 後衛が突破されました!敵が突入してきます! | Our rear guard is broken! The enemy is breaking through!
+4.07 6.83 | ビビるんじゃねえ!全艦集結しろ! | Don't flinch! All ships, regroup!
+7.07 7.65 | ペセケス! | Esekes!
+9.50 12.14 | 敵も消耗しているはずだ!反撃するぞ! | They must be worn down too! Counterattack!
+15.67 21.88 | これより、ライダンスアタックを行います。出撃前期は突撃進路を確保してください。 | Commencing the assault run. / All units, secure the attack path.
+22.38 22.92 | 了解! | Roger!
+
+[scene 56 track 41]
+1.65 5.75 | コース固定、対ショック防御、突入します | Course locked. Brace for impact. Going in!
+12.88 14.08 | 全機突入! | All units, charge!
+
+[scene 57 track 42]
+1.65 2.79 | 敵が侵入しました | The enemy has gotten inside!
+3.45 4.57 | ミッグピットは | And the repairs?
+4.57 6.81 | ほぼ修理は完了してます | They're nearly complete.
+6.81 7.69 | 構わん | Never mind that.
+8.15 8.71 | 脱走 | Launch!
+9.27 10.01 | エステケス | Esekes!
+10.01 15.74 | たちに兵器を作る文化を教えたことを | They taught us the culture of building weapons...
+16.40 17.72 | 後悔させてやる | I'll make them regret it!
+
+[scene 58 track 43]
+1.49 3.13 | 通信システムダッシュしました | We've captured the comm system!
+3.94 5.32 | 全機離脱してください | All units, withdraw.
+6.02 7.80 | 了解、全速離脱 | Roger, withdrawing at full speed.
+9.65 10.97 | ライル、どうした? | Lyle, what's wrong?
+12.00 14.35 | キリン、ここでお別れだ | Kiryu, this is where we part.
+14.35 16.88 | ど、どうしたんだ、ライル | Wh-what's wrong, Lyle?
+17.70 20.86 | 俺には、ゼントラーディとしてやることがある | There's something I must do as a Zentradi.
+22.28 24.44 | 何?何言ってるの? | What? What are you saying?
+24.62 26.50 | ライル! | Lyle!
+32.15 32.51 | これは! | What's this?!
+38.93 40.03 | 目障り | Eyesores!
+40.86 41.90 | 叩き潰す! | I'll crush them!
+
+[scene 59 track 44]
+2.26 5.12 | 通信システムの解析が終了しました | Analysis of the comm system is complete.
+6.24 7.14 | そうか | I see.
+9.49 12.13 | 歌はどういたしましょうか | What shall we do about the song?
+14.37 18.81 | 本館には対ボドルザー戦の記録が残されておりますが | This ship has records of the battle against Bodolzaa...
+18.81 21.37 | あれか悪くないな | That one? Not bad.
+21.37 23.37 | ではそのように | Then it shall be done.
+27.44 30.56 | 敵艦隊接近全中隊出撃 | Enemy fleet approaching! All squadrons, launch!
+32.62 34.00 | これが最後だ | This is the last one.
+34.63 36.39 | 本土中隊出撃 | Horned squad, launch!
+
+[scene 61 track 45]
+20.82 21.40 | ギリュウ | Kiryu...
+24.02 25.56 | こちらホーンドリーダー | This is Horned Leader.
+25.56 27.33 | 目標破壊 | Target destroyed.
+27.68 28.52 | 以上 | Over.
+41.78 44.02 | 今回は悪戦しましたが | It was a hard fight this time.
+44.02 49.32 | しかし我々は文化を守り抜くために | But to protect culture,
+49.32 51.50 | 戦い続けなければなりません | we have to keep on fighting.
+52.04 52.50 | そうだ | That's right.
+52.50 56.48 | それが我々の選んだ道なんだから | Because that's the path we chose.
+56.48 62.05 | 結局我々は戦いから離れることはできないようですね | So in the end, we can never leave fighting behind.
+62.05 66.57 | だがこれは戦いを終わらせるための戦い | But this is a fight to end all fighting.
+66.57 68.46 | いつの日か | So that one day
+68.46 71.60 | 争いのない宇宙を築くため | we can build a universe without war.

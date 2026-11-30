@@ -75,3 +75,28 @@ copies (signature `b7d8adb320202020dac4d7b08d202020`). 76 names, then weapons at
 ## Save states (ares v148, uncompressed) — for debugging
 
 Work RAM at 0x25B, VRAM at 0x2689, super-RAM banks `$68–$7F` at 0x12A45, CD-RAM `$80–$87` at 0x242A87.
+
+## Cutscene subtitles
+
+The voiced scenes (intro = load-table entry 30, pre-mission scenes = entries 32-61) are separate programs run at
+`$6000` (bank `$81`) that play one CD-DA voice track each (`CD_PLAY` parameters are always copied to `$2730`
+first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the letterbox borders are opaque
+32x64 sprites (pattern `$3D0`). The per-frame sprite table is built in work RAM `$3600` and copied to VRAM
+`$7F00` by resident `$44C9`.
+
+- **Engine** (`asm/subtitles.asm`, 4 KB block at sector 0x894): runs in CD-RAM bank `$87` (dead while a scene
+  plays) mapped at `$8000`. Resident stubs (`asm/sub_stubs.asm` at `$5EE4`, `asm/sub_wrap.asm` at `$5FEF`):
+  the scene's start-up `JSR $E009` (gfx read) -> `stubLoad` (do the read, load the engine, init); every
+  `JSR $44C9` -> `wrap` (copy, then engine tick).
+- **init** identifies the scene by a rotate-add hash of `$6000-$603F` and reads its subtitle block to `$9000`
+  (CD_READ local mode: length in bytes). **tick** starts the clock when `$2730` = the scene's voice MSF, counts
+  frames with the BIOS vsync counter `$2241`, renders a card (8x12 font, up to 2 lines) into 32x32 sprite
+  patterns, and while a card is up rewrites the whole VRAM sprite table: text sprites first, black fills
+  (the game's border pattern) for the other band columns, then the game's entries (minus its bottom border).
+  Any other CD_PLAY (scene end / skip) stops it.
+- **VRAM**: text sprites need free 4-cell blocks; `tools/subs_vram.json` lists them per scene, measured from
+  emulator snapshots of every scene (VRAM never shown on screen and never changing near the card's time).
+  Scene 46 streams graphics during the scene, so it has a timeline of free blocks instead of a fixed list.
+  The number of free blocks limits the line width (8 blocks = 28 characters).
+- `translation/subtitles.txt` holds the timed lines (Whisper large-v3 transcripts of the voice tracks,
+  corrected and translated); `tools/subs.py` wraps them into cards and builds everything.

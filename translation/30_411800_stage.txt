@@ -159,7 +159,7 @@
 = Meanwhile, send the\nunits armed with the
 
 <051> [0715] 重力子キャノンの\n搭載機をブラド艦へ\n突入させるのだ！
-= anti-Bodolzaa graviton\ncannons into\nBodolzaa's ship!
+= anti-Burado graviton\ncannons into\nBurado's ship!
 
 <052> [0802] キリュウ機と\nミスティー機に
 = Kiryu's and Misty's\nunits
@@ -168,13 +168,13 @@
 = have been fitted with\ngraviton cannons.
 
 <054> [0802] ブラド戦の前には\n通信で使用方法を\n教えます。
-= We'll radio how to use\nthem before the fight\nwith Bodolzaa.
+= We'll radio how to use\nthem before the fight\nwith Burado.
 
 <055> [0802] あなた達２機は\n敵、防衛ラインを突破。
 = You two must break\nthrough the enemy's\ndefense line
 
 <056> [0802] ブラド艦に\n取りついて下さい。
-= and latch onto\nBodolzaa's ship.
+= and latch onto\nBurado's ship.
 
 <057> [0800] 了解！
 = Roger!
@@ -198,7 +198,7 @@
 = The Zentran are in\nchaos.
 
 <064> [0307] さすがにブラド艦は\nでけ～！\nビックリもんだぜ！
-= Bodolzaa's ship is\nhuuuge! What a\nshocker!
+= Burado's ship is\nhuuuge! What a\nshocker!
 
 <065> [0301] あの中枢まで\nキリュウと\nミスティーを送るのよ！
 = We have to get Kiryu\nand Misty to its\ncore!
@@ -222,7 +222,7 @@
 = Now's the time to\nstrike!
 
 <072> [0815] ブラド艦中枢までの\n突破口を開く。\n前進！
-= We'll open a path to\nthe core of Bodolzaa's\nship. Advance!
+= We'll open a path to\nthe core of Burado's\nship. Advance!
 
 <073> [0926] 私は第３６遊撃大隊\n指令官の\nライル・クレイズだ。
 = I am Lyle Crays,\ncommander of the\n36th Strike Battalion.
@@ -267,7 +267,7 @@
 = All who share this\nresolve!
 
 <087> [0926] 我々は今こそ立上がり\n共に\nボドル・ブラドを倒し
-= Rise up now, and\ntogether let us\ndefeat Bodolzaa,
+= Rise up now, and\ntogether let us\ndefeat Bodol Burado,
 
 <088> [0926] 文化を！\nいや心を\nこの手に取り戻すのだ！
 = and reclaim culture!\nNo, reclaim our\nhearts!
@@ -300,10 +300,10 @@
 = Lyle's come back!\nYaaaaay!!
 
 <098> [1029] 文化は滅ぼさせないぞ！\n死すべきは\nボドル・ブラドだ！
-= Culture won't die!\nIt's Bodolzaa\nwho must die!
+= Culture won't die!\nIt's Bodol Burado\nwho must die!
 
 <099> [1129] ブラドを倒し\n再び文化を\n我々のものとするのだ！
-= Defeat Bodolzaa, and\nmake culture ours\nonce more!
+= Defeat Burado, and\nmake culture ours\nonce more!
 
 <100> [123E] 裏切り者は\n生かしておかん。\n覚悟しろ！
 = Traitors will not\nlive. Prepare\nyourselves!
@@ -372,7 +372,7 @@
 = We'll punch straight\nthrough the Zentradi\nforces!
 
 <122> [0B16] 目指すは、\nボドルブラドのみ！！\n邪魔をするな！
-= Our only target is\nBodolzaa!! Out of\nour way!
+= Our only target is\nBodol Burado!! Out\nof our way!
 
 <123> [0C16] 文化を守るために\n我々は戦うのだ！
 = We fight to protect\nculture!
@@ -390,13 +390,13 @@
 = Nuooooh!
 
 <128> [1602] ブラド旗艦への\n突破口が開きました。
-= A path to Bodolzaa's\nflagship is open.
+= A path to Burado's\nflagship is open.
 
 <129> [1602] キリュウ機\nおよびミスティー機は
 = Kiryu and Misty,
 
 <130> [1602] ブラド旗艦中枢へ突入し\nブラドを倒して下さい。
-= storm the core of\nBodolzaa's flagship\nand defeat Bodolzaa!
+= storm the core of\nBurado's flagship\nand defeat Burado!
 
 <131> [1600] 了解
 = Roger.

@@ -22,7 +22,7 @@ CARDS = [
     (0xA1525, 0xBD726, 6, ['BRITAI', 'TESSHO GENDA', 'EXSEDOL', 'KAZUMI TANAKA']),
     (0xA15D4, 0xBDDFE, 0, ['MISTY', 'REI SAKUMA']),
     (0xA1644, 0xBE0A4, 0, ['KAMJIN', 'YUICHI MEGURO', 'JINNA', 'MASAKO KATSUKI', 'CRIMZO', 'SHINPACHI TSUJI']),
-    (0xA1729, 0xBE0A4, 23, ['BODOLZAA', 'KOZO SHIOYA']),
+    (0xA1729, 0xBE0A4, 23, ['BODOL BURADO', 'KOZO SHIOYA']),
 ]
 BG, INK = 1, 7          # label box colour / text colour (as in the original labels)
 TOP = 3                 # first text row inside the 16-pixel box (glyphs are 9 rows tall)

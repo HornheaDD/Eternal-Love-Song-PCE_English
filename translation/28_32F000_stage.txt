@@ -129,7 +129,7 @@
 = I'm out of ammo.\nGotta head back.
 
 <041> [0024] ブラド様より\n命令だ。
-= Orders from Lord\nBodolzaa.
+= Orders from Lord\nBurado.
 
 <042> [0024] 奴らが通信装置を\n解析する前に\n叩きつぶせ！
 = Crush them before\nthey analyze the comm\ndevice!
@@ -144,7 +144,7 @@
 = What?!
 
 <046> [0006] カムジンめ。\n逃げる際にボドルに\n空間座標を知らせたな！
-= Kamjin! He sent\nBodolzaa our coords\nwhen he ran!
+= Kamjin! He sent\nBodol our coords\nwhen he ran!
 
 <047> [0001] ゲロゲロ～。
 = Bleeegh~.

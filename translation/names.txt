@@ -25,7 +25,7 @@ name|18|KAMJIN
 name|19|CRIMZO
 name|20|JINNA
 name|21|GERAN
-name|22|BODOLZAA
+name|22|BURADO
 name|23|BRAZARD
 name|24|CMDR
 name|25|OFFICER

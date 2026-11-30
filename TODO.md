@@ -30,4 +30,4 @@
 - [x] Attract-mode character / voice-actor cards (sprite recompression and re-layout)
 - [x] Fixed: dialogue hook overwritten after the first battle (moved hooks to `$5E60`/`$5F00`)
 - [x] Cutscene subtitles: Whisper transcripts + translation, subtitle engine for the intro and all 29 scenes
-- [x] Use the official name **Bodolzaa** (ボドル・ブラド in this game) throughout
+- [x] Villain ボドル・ブラド = **Bodol Burado** (short form ブラド = Burado); **Bodolzaa** (ボドルザー) is the separate Zentradi supreme commander from the movie

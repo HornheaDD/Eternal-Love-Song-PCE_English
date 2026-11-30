@@ -42,13 +42,13 @@
 = Horned Leader to\nPrometheus 2.
 
 <012> [0000] ブラド艦中枢へ到着。\nこれより突撃します。
-= We've reached the core\nof Bodolzaa's ship.\nGoing in.
+= We've reached the core\nof Burado's ship.\nGoing in.
 
 <013> [0002] 了解！\n重力子キャノンの\n説明をします。
 = Roger! Let me explain\nthe graviton cannon.
 
 <014> [0002] ブラドの持つ\n高い防御能力を\n打破るために開発した
-= It was developed to\nbreak Bodolzaa's\nstrong defenses.
+= It was developed to\nbreak Burado's\nstrong defenses.
 
 <015> [0002] 高エネルギー弾で\n２機が同時に\n弾を命中させると
 = High-energy rounds:\nif two units hit at\nthe same moment,
@@ -57,7 +57,7 @@
 = the synergy doubles\ntheir destructive\npower.
 
 <017> [0002] この武器があれば\nブラドでも\n倒せるはずです。
-= With this weapon, you\nshould be able to\nbeat even Bodolzaa.
+= With this weapon, you\nshould be able to\nbeat even Burado.
 
 <018> [0000] 了解！
 = Roger!

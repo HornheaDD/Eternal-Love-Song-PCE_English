@@ -266,7 +266,7 @@
 
 [scene 54 track 39]
 17.33 19.15 | なんたるざまだ! | What a disgrace!
-19.65 21.31 | ボトルブラッド! | Lord Bodolzaa!
+19.65 21.31 | ボトルブラッド! | Bodol Burado!
 21.89 25.59 | もうよい!増援部隊に援護させる! | Enough! Reinforcements will cover you!
 26.07 28.29 | 後退し本隊と合流しろ! | Fall back and join the main fleet!
 29.55 30.39 | エセケス! | Esekes!

@@ -41,7 +41,7 @@ ehi:    .db 0
 evi:    .db 0
 shown:  .db 0
 col:    .db 0
-tmp:    .db 0
+tmp:    .db 0,0
 satt:   .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
         .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
 
@@ -244,7 +244,7 @@ sp1n:    INC col
         BNE sp1
         ; 2) border fills for the columns without text
         LDA mfound
-        BEQ sp3
+        BEQ ss3
         STZ col
 sp2:     JSR colmap
         BNE sp2n
@@ -253,49 +253,48 @@ sp2n:    INC col
         LDA col
         CMP #8
         BNE sp2
-        ; 3) the game's sprites, without empty entries and without its own bottom border
-sp3:     JSR g0
-sp3a:    LDY #1
-        LDA (G),Y               ; y hi
-        BNE sp3b
-        LDA (G)                 ; y lo < 16: off screen (empty)
-        CMP #16
-        BCC sp3s
-        BRA sp3c
-sp3b:    LDY #4                  ; y >= 256 and pattern $3D0: bottom border -> replaced by ours
-        LDA (G),Y
-        CMP #$D0
-        BNE sp3c
-        INY
-        LDA (G),Y
-        CMP #$03
-        BEQ sp3s
-sp3c:    LDA T
+        ; 3) fills under the text columns (lines 224-255, 32x32), if the table has room for them
+        LDA mfound
+        BEQ ss3
+        JSR gcount              ; A = number of game entries we keep
+        CLC
+        ADC T
+        STA tmp                 ; + entries so far
+        STZ col                 ; + text columns
+sc1:    JSR colmap
+        BEQ sc2
+        INC tmp
+sc2:    INC col
+        LDA col
+        CMP #8
+        BNE sc1
+        LDA tmp
+        CMP #65
+        BCS ss3                 ; no room: skip them (only overscan lines show the picture)
+        STZ col
+ss4:    JSR colmap
+        BEQ ss4n
+        JSR emitlow
+ss4n:   INC col
+        LDA col
+        CMP #8
+        BNE ss4
+        ; 4) the game's sprites, without empty entries and without its own bottom border
+ss3:    JSR g0
+ss3a:   JSR gkeep
+        BCC ss3s
+        LDA T
         CMP #64
-        BEQ sp3s
+        BEQ ss3s
         CLY
-sp3d:    LDA (G),Y
+ss3d:   LDA (G),Y
         STA (D),Y
         INY
         CPY #8
-        BNE sp3d
+        BNE ss3d
         JSR dadv
-sp3s:    JSR gnext
-        BNE sp3a
-        ; 4) fills under the text columns (lines 224+), while there is room
-        LDA mfound
-        BEQ sp5
-        STZ col
-sp4:     LDA T
-        CMP #64
-        BEQ sp5
-        JSR colmap
-        BEQ sp4n
-        JSR emitfill
-sp4n:    INC col
-        LDA col
-        CMP #8
-        BNE sp4
+ss3s:   JSR gnext
+        BNE ss3a
 sp5:     LDA T                   ; 5) clear the rest
         CMP #64
         BEQ sp6
@@ -386,6 +385,52 @@ emitfill: LDA #$00              ; y = 256 (screen 192), x = 32 + 32*col, pattern
         LDA mattr+1
         STA (D),Y
         JMP dadv
+gkeep:  LDY #1                  ; C=1 if the game entry at G is kept
+        LDA (G),Y               ; y hi
+        BNE gk2
+        LDA (G)                 ; y < 16: off screen (empty)
+        CMP #16
+        RTS                     ; C = (y >= 16)
+gk2:    LDY #4                  ; y >= 256 and pattern $3D0: bottom border -> replaced by ours
+        LDA (G),Y
+        CMP #$D0
+        BNE gk3
+        INY
+        LDA (G),Y
+        CMP #$03
+        BNE gk3
+        CLC
+        RTS
+gk3:    SEC
+        RTS
+gcount: JSR g0                  ; A = number of kept game entries
+        STZ tmp+1
+gc1:    JSR gkeep
+        BCC gc2
+        INC tmp+1
+gc2:    JSR gnext
+        BNE gc1
+        LDA tmp+1
+        RTS
+emitlow: JSR emitfill           ; a fill at y = 288 (screen 224), 32x32
+        LDA D                   ; (emitfill advanced D by 8: patch the entry just written)
+        SEC
+        SBC #8
+        STA Q
+        LDA D+1
+        SBC #0
+        STA Q+1
+        LDA #$20                ; y = $120 = 288
+        STA (Q)
+        LDY #1
+        LDA #$01
+        STA (Q),Y
+        LDY #7
+        LDA (Q),Y
+        AND #$CF                ; CGY = 1 (32 tall)
+        ORA #$10
+        STA (Q),Y
+        RTS
 mfound: .db 0
 mattr:  .db 0,0
 

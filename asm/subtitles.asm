@@ -45,7 +45,29 @@ tmp:    .db 0,0
 satt:   .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
         .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
 
-main:   LDX #0
+; Entered from two kinds of call sites (both through wrap2):
+;   after the sprite-table copy (wrap, replaces JSR $44C9): the copy leaves VDC register $13 selected
+;   in place of the BIOS vsync wait (replaces JSR $E07B): do that wait here; then run only when the game
+;   did no sprite-table copy since the previous wait (a hold loop), so subtitles keep running there too.
+; X and Y are preserved (the game's wait loops count in them).
+main:   PHX
+        PHY
+        LDA state
+        BEQ mgo                 ; fresh: init (called by stubLoad)
+        LDA VREG
+        CMP #$13
+        BEQ msat
+        JSR $E07B               ; the game's vsync wait
+        LDA satf
+        STZ satf
+        BNE mout                ; a sprite-table copy ran this frame: nothing to do
+        BRA mgo
+msat:   LDA #1
+        STA satf
+        LDA #2                  ; select the VRAM data register (as our uploads do), so that the next entry
+        STA VREG                ; from a vsync wait is never taken for one after the sprite-table copy
+        STA $0000
+mgo:    LDX #0
 sv:     LDA P,X
         PHA
         INX
@@ -63,7 +85,11 @@ rs:     PLA
         STA P,X
         DEX
         BPL rs
+mout:   PLY
+        PLX
         RTS
+satf:   .db 0
+rcol:   .db 0
 
 ; ---------------------------------------------------------------- init
 init:   STZ Q
@@ -173,7 +199,7 @@ ev:     LDA evi
         INY
         LDA ehi
         SBC (P),Y
-        BCC putsat
+        BCC refresh
         STZ shown
         INC evi
         BRA ev
@@ -197,6 +223,21 @@ dr:     JSR render
         LDA #1
         STA shown
         ; fall through
+refresh: LDA rcol               ; re-upload one text column per frame (the game may overwrite free blocks)
+        INC A
+        AND #7
+        STA rcol
+        STA col
+        JSR colmap
+        BEQ putsat
+        ASL A
+        ASL A
+        TAX
+        LDA SD+6,X
+        STA G
+        LDA SD+7,X
+        STA G+1
+        JSR upcol
 putsat: LDA #$F1                ; sprite palette 15: colour 1 black, colour 2 white
         STA $0402
         LDA #$01
@@ -391,18 +432,8 @@ gkeep:  LDY #1                  ; C=1 if the game entry at G is kept
         LDA (G)                 ; y < 16: off screen (empty)
         CMP #16
         RTS                     ; C = (y >= 16)
-gk2:    LDY #4                  ; y >= 256 and pattern $3D0: bottom border -> replaced by ours
-        LDA (G),Y
-        CMP #$D0
-        BNE gk3
-        INY
-        LDA (G),Y
-        CMP #$03
-        BNE gk3
-        CLC
-        RTS
-gk3:    SEC
-        RTS
+gk2:    CLC                     ; y >= 256 (top at screen line 192 or below): inside our band -> dropped
+        RTS                     ; (the bottom border, and e.g. the title screen's copyright line)
 gcount: JSR g0                  ; A = number of kept game entries
         STZ tmp+1
 gc1:    JSR gkeep

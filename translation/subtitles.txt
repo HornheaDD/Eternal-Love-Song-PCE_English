@@ -1,27 +1,17 @@
 # Cutscene subtitles. Generated from Whisper transcripts (work/transcripts2) + translation.
 # Format: start end | Japanese (as heard) | English     times in seconds from the voice track start.
-# English is wrapped to 2 lines of max 28 characters by the build; " / " splits into timed parts.
+# English is wrapped to 2 lines of max 28 characters by the build (~ = space that never breaks); " / " splits into timed parts.
 # [scene N track T] = load-table entry N plays audio track T.
 
 
 [scene 30 track 15]
 2.10 5.22 | 西暦1999年 | The year 1999.
-5.94 8.24 | 突如飛来した巨大な宇宙船は | A giant spaceship suddenly fell to Earth,
-8.70 12.60 | 人類のテクノロジーを遥かに超える異星人の存在と | revealing aliens whose technology far surpassed our own,
-13.34 17.34 | 宇宙が巨大な戦場であることを人類に知らしめた | and showing mankind that space was a vast battlefield.
-21.62 25.72 | 人類がマクロスと名付けたその戦艦の存在に気づいた | Learning of the battleship mankind had named Macross,
-26.18 28.48 | 男ばかりの巨人戦闘集団 | the Zentradi, a race of giant male warriors,
-28.86 33.00 | ゼントラーディー軍と / 女ばかりのメルトランディー軍は | and the all-female Meltrandi
-33.06 35.48 | 地球人の殲滅を図った | set out to wipe out the people of Earth.
-40.28 42.90 | 彼らは50万年以上の昔 | More than 500,000 years ago,
-43.40 47.64 | プロトカルチャーの遺伝子工学によって生み出された戦闘種族 | they were created as a warrior race by Protoculture genetics,
-47.64 52.98 | プロトカルチャーが滅びた後も互いに戦い続けていたのである | and they fought on against each other even after the Protoculture fell.
-56.62 59.16 | かくして勃発した地球人 | So began a three-way war
-59.16 64.20 | ゼントラン メルトランの三つ共への戦いは熾烈を極め | between Earth, the Zentran and the Meltran. It was fierce,
+5.94 17.34 | 突如飛来した巨大な宇宙船は人類のテクノロジーを遥かに超える異星人の存在と宇宙が巨大な戦場であることを人類に知らしめた | A giant spaceship suddenly fell to Earth, revealing aliens whose technology far surpassed our own, and showing mankind that space was a vast battlefield.
+21.62 35.48 | 人類がマクロスと名付けたその戦艦の存在に気づいた男ばかりの巨人戦闘集団ゼントラーディー軍と女ばかりのメルトランディー軍は地球人の殲滅を図った | Learning of the battleship mankind had named Macross, the Zentradi, an all-male army of giants, and the all-female Meltrandi set out to wipe out the people of Earth.
+40.28 52.98 | 彼らは50万年以上の昔プロトカルチャーの遺伝子工学によって生み出された戦闘種族プロトカルチャーが滅びた後も互いに戦い続けていたのである | More than 500,000 years ago, they were created as a warrior race by Protoculture genetics, and they fought on against each other even after the Protoculture fell.
+56.62 64.20 | かくして勃発した地球人ゼントランメルトランの三つ巴の戦いは熾烈を極め | So began a fierce war between Earth, the Zentran and the Meltran,
 64.96 69.96 | しかし文化を持たぬ彼らは地球人の文化に躊躇した | but the aliens, who had no culture, were shaken by Earth's culture.
-71.56 75.40 | その中でもリン・ミンメイの歌による精神攻撃 | Above all, Lynn Minmay's songs became a psychological weapon:
-75.40 76.90 | ミンメイアタック | the Minmay Attack.
-76.90 79.26 | 思いもよらぬ効果を生み | It had an unexpected effect.
+71.56 79.21 | その中でもリン・ミンメイの歌による精神攻撃ミンメイアタックは思いもよらぬ効果を生み | Above all, Lynn~Minmay's songs became a weapon against the mind, the Minmay Attack, with an unexpected effect.
 79.26 84.66 | その歌に魅了された者たちは地球人と共に戦うようになった | Those charmed by her songs began to fight alongside Earth.
 91.90 96.75 | そしてついに地球方面軍司令モドルザーを倒し | At last Bodolzaa, the Zentradi supreme commander, was defeated,
 96.75 100.15 | 長い戦いは幕を閉じたのである | and the long war came to an end.

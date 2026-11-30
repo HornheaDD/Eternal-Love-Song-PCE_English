@@ -87,16 +87,26 @@ first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the l
 - **Engine** (`asm/subtitles.asm`, 4 KB block at sector 0x894): runs in CD-RAM bank `$87` (dead while a scene
   plays) mapped at `$8000`. Resident stubs (`asm/sub_stubs.asm` at `$5EE4`, `asm/sub_wrap.asm` at `$5FEF`):
   the scene's start-up `JSR $E009` (gfx read) -> `stubLoad` (do the read, load the engine, init); every
-  `JSR $44C9` -> `wrap` (copy, then engine tick).
+  `JSR $44C9` -> `wrap` (copy, then engine tick); every `JSR $E07B` (BIOS vsync wait) in the program's main
+  page `$6000-$7FFF` -> `wrap2` (the engine does the wait itself, then ticks only if no sprite-table copy ran
+  that frame, i.e. inside the scene's hold loops - otherwise subtitles froze there and then raced to catch up).
+  The engine tells the two entries apart by the VDC register shadow `$F7` (`$13` right after `$44C9`), and
+  preserves X/Y. Upper-bank routines are not hooked: the intro calls `JSR $9FEE` (which waits) before the
+  engine is loaded.
 - **init** identifies the scene by a rotate-add hash of `$6000-$603F` and reads its subtitle block to `$9000`
   (CD_READ local mode: length in bytes). **tick** starts the clock when `$2730` = the scene's voice MSF, counts
   frames with the BIOS vsync counter `$2241`, renders a card (8x12 font, up to 2 lines) into 32x32 sprite
   patterns, and while a card is up rewrites the whole VRAM sprite table: text sprites first, black fills
-  (the game's border pattern) for the other band columns, then the game's entries (minus its bottom border).
+  (the game's border pattern) for the other band columns, then the game's entries (minus everything with its
+  top inside the band: the bottom border, the title screen's copyright line). One text column is re-uploaded
+  every frame, because the game rewrites some "free" blocks (never shown) with its own data.
   Any other CD_PLAY (scene end / skip) stops it.
 - **VRAM**: text sprites need free 4-cell blocks; `tools/subs_vram.json` lists them per scene, measured from
   emulator snapshots of every scene (VRAM never shown on screen and never changing near the card's time).
-  Scene 46 streams graphics during the scene, so it has a timeline of free blocks instead of a fixed list.
-  The number of free blocks limits the line width (8 blocks = 28 characters).
+  Scenes 30, 43, 46 and 61 stream graphics, so they have a timeline of free blocks instead of a fixed list
+  (for the intro, rewritten-but-never-shown blocks count as free, `REWRITE_OK`). The number of free blocks k
+  limits the line width to 4k characters (max 28); lines shift off-centre to fit the free columns if needed.
+  Long lines are split into cards by a best-split search (even lengths, breaks at punctuation, no tiny cards);
+  `~` in the English is a space that never breaks.
 - `translation/subtitles.txt` holds the timed lines (Whisper large-v3 transcripts of the voice tracks,
   corrected and translated); `tools/subs.py` wraps them into cards and builds everything.

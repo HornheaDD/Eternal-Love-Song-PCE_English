@@ -48,43 +48,33 @@ def wrap(text, MAXW=MAXW):
 
 
 def chunk(text, w):
-    """split text into cards of <= 2 lines, preferring sentence / clause boundaries"""
+    """split text into cards of <= 2 lines of <= w characters: the split with the most even card lengths,
+    ending cards at punctuation where possible and never leaving a tiny card"""
     if len(wrap(text, w)) <= 2: return [wrap(text, w)]
-    pieces = re.findall(r'.+?(?:[.!?,;:](?:\s+|$)|$)', text.strip())
-    pieces = [x.strip() for x in pieces if x.strip()]
-    best = None                                       # two cards: most balanced clause split
-    for k in range(1, len(pieces)):
-        a, b = ' '.join(pieces[:k]), ' '.join(pieces[k:])
-        if len(wrap(a, w)) <= 2 and len(wrap(b, w)) <= 2 and (best is None or max(len(a), len(b)) < max(map(len, best))):
-            best = (a, b)
-    words = text.split()
-    for k in range(1, len(words)):                    # or a word split, if clearly better balanced
-        a, b = ' '.join(words[:k]), ' '.join(words[k:])
-        if len(wrap(a, w)) <= 2 and len(wrap(b, w)) <= 2 and (best is None or max(len(a), len(b)) + 12 < max(map(len, best))):
-            best = (a, b)
-    if best: return [wrap(best[0], w), wrap(best[1], w)]
-    cards = []; cur = ''
-    for pc in pieces:
-        cand = (cur + ' ' + pc).strip()
-        if len(wrap(cand, w)) <= 2: cur = cand
-        else:
-            if cur: cards.append(cur)
-            cur = pc
-    if cur: cards.append(cur)
-    out = []
-    for c in cards:
-        ls = wrap(c, w)
-        if len(ls) <= 2: out.append(ls); continue
-        words = c.split(); n = -(-len(ls) // 2)          # still too long: split words evenly
-        k = -(-len(words) // n)
-        for i in range(0, len(words), k): out.append(wrap(' '.join(words[i:i + k]), w))
-    return out
+    words = text.split(); n = len(words)
+    ok = lambda i, j: len(wrap(' '.join(words[i:j]), w)) <= 2
+    total = len(text); ncards = None
+    best = {n: (0, [])}
+    for i in range(n - 1, -1, -1):
+        cands = []
+        for j in range(i + 1, n + 1):
+            if not ok(i, j): break
+            if j not in best: continue
+            ln = len(' '.join(words[i:j]))
+            cost = (2 * w - ln) ** 2 // 4                       # prefer full cards
+            if j < n and not re.search(r'[.!?,;:]$', words[j - 1]): cost += 60   # mid-clause break
+            if ln < w * 0.6: cost += 200                         # tiny card
+            cands.append((cost + 150 + best[j][0], [j] + best[j][1]))   # + per card (fewer cards)
+        if cands: best[i] = min(cands)
+    if 0 not in best: raise SystemExit('subtitle: cannot split %r' % text)
+    cuts = [0] + best[0][1]
+    return [wrap(' '.join(words[cuts[k]:cuts[k + 1]]), w) for k in range(len(cuts) - 1)]
 
 
 def maxw_for(nblocks):
-    k = min(8, nblocks - 1)         # text columns available; a centred line of n chars spans <= k columns
+    k = min(8, nblocks - 1)         # text columns available; layout() aligns lines to columns when needed
     if k <= 0: return 28
-    return max(n for n in range(1, 29) if len({b // 4 for b in range((32 - n) // 2, (32 - n) // 2 + n)}) <= k)
+    return min(MAXW, 4 * k)
 
 
 def load(path=os.path.join(ROOT, 'translation', 'subtitles.txt'), widths={}):
@@ -120,15 +110,20 @@ def load(path=os.path.join(ROOT, 'translation', 'subtitles.txt'), widths={}):
     return scenes
 
 
-def layout(lines):
-    """-> draw commands [(row, col, text)], set of sprite columns that hold text"""
+def layout(lines, k=8):
+    """-> draw commands [(row, col, text)], set of sprite columns that hold text.
+    Lines are centred, or shifted the least needed so that they use at most k sprite columns."""
     tops = [10] if len(lines) == 1 else [3, 17]
-    cmds = []; cols = set()
-    for ln, top in zip(lines, tops):
-        c0 = (32 - len(ln)) // 2
-        cmds.append((top, c0, ln))
-        for b in range(c0, c0 + len(ln)): cols.add(b // 4)
-    return cmds, cols
+    span = lambda c0, n: {b // 4 for b in range(c0, c0 + n)}
+    best = None
+    import itertools
+    for c0s in itertools.product(*[range(0, 33 - len(ln)) for ln in lines]):
+        cols = set().union(*[span(c, len(ln)) for c, ln in zip(c0s, lines)])
+        off = sum(abs(c - (32 - len(ln)) // 2) for c, ln in zip(c0s, lines))
+        key = (len(cols) > k, len(cols) if len(cols) > k else 0, off)
+        if best is None or key < best[0]: best = (key, c0s, cols)
+    cmds = [(top, c0, ln) for ln, top, c0 in zip(lines, tops, best[1])]
+    return cmds, best[2]
 
 
 MARGIN = 4.0
@@ -152,8 +147,8 @@ def scene_block(sc, msf, v):
     """v: list of free VRAM cell numbers (4-aligned blocks), or {'timeline': [[t, [blocks]], ...]}."""
     kept = []
     for a, b, lines in sc['lines']:
-        cl, cols = layout(lines)
         fb = free_at(v, a, b)
+        cl, cols = layout(lines, min(8, len(fb)))
         if len(cols) > len(fb):
             if isinstance(v, list):
                 raise SystemExit('subtitle %r needs %d text columns, only %d VRAM blocks free' % (lines, len(cols), len(fb)))
@@ -176,7 +171,7 @@ def scene_block(sc, msf, v):
         ptr = cmd_base + len(cmds)
         for row, c0, txt in cl:
             if any(not 32 <= ord(ch) < 128 for ch in txt): raise SystemExit('subtitle: bad character in %r' % txt)
-            cmds += bytes([row, c0, len(txt)]) + txt.encode('ascii')
+            cmds += bytes([row, c0, len(txt)]) + txt.replace('~', ' ').encode('ascii')   # ~ = non-breaking space
         cmds.append(0xFF)
         fs, fe = round(a * FPS), round(b * FPS)
         events += bytes([fs & 0xFF, fs >> 8, fe & 0xFF, fe >> 8, ptr & 0xFF, ptr >> 8] + m)
@@ -225,6 +220,11 @@ def apply(d, orig):
         nw = 0
         for m in list(re.finditer(rb'\x20\xc9\x44', bytes(prog))):
             prog[m.start():m.start() + 3] = b'\x20\xef\x5f'; nw += 1   # JSR wrap
+        nv = 0
+        # vsync waits: only in the main code page $6000-$7FFF. Routines in the upper banks can run before
+        # stubLoad has loaded the engine (the intro's first instruction is JSR $9FEE, which waits).
+        for m in list(re.finditer(rb'\x20\x7b\xe0', bytes(prog[:0x2000]))):
+            prog[m.start():m.start() + 3] = b'\x20\xf2\x5f'; nv += 1   # JSR wrap2 (engine does the vsync wait)
         d[o:o + cnt * 0x800] = prog
         blk = scene_block(scenes[n], play_msf(bytes(orig[o:o + cnt * 0x800])), vram[str(n)])
         ns = -(-len(blk) // 0x800)
@@ -232,8 +232,8 @@ def apply(d, orig):
         if any(e[0] == ck for e in directory): raise SystemExit('subtitle directory: checksum clash for scene %d' % n)
         directory.append((ck, sec, ns))
         blocks_out.append((sec, blk)); sec += ns
-        report.append('scene %d (track %d): %d subtitles, %d JSR $44C9 hooked, %d bytes' %
-                      (n, scenes[n]['track'], blk[3], nw, len(blk)))
+        report.append('scene %d (track %d): %d subtitles, %d JSR $44C9 + %d JSR $E07B hooked, %d bytes' %
+                      (n, scenes[n]['track'], blk[3], nw, nv, len(blk)))
         for x in DROPPED: report.append('  scene %d: card dropped (no free VRAM): %s' % (n, x))
         DROPPED.clear()
     if sec > END_SECTOR: raise SystemExit('subtitles: out of free sectors')
@@ -273,7 +273,7 @@ if __name__ == '__main__' and sys.argv[1:2] == ['preview']:
         cmds, cols = layout(lines)
         bm = [[0] * 256 for _ in range(32)]
         for row, c0, txt in cmds:
-            for i, ch in enumerate(txt):
+            for i, ch in enumerate(txt.replace('~', ' ')):
                 gl = f[(ord(ch) - 32) * 12:(ord(ch) - 32) * 12 + 12]
                 for r in range(12):
                     for x in range(8):

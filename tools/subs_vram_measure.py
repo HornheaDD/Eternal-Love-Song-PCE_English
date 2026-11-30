@@ -10,6 +10,8 @@ import glob, json, re, sys, os
 
 INTRO_MSF = b'\x23\x42\x09'
 END_MSF = b'\x22\x36\x08'
+# scenes where blocks the game rewrites but never shows may be used (the engine re-uploads its text columns)
+REWRITE_OK = {30}
 
 
 def load_runs(e):
@@ -76,7 +78,7 @@ def analyse(e):
         nb = [snaps[j][1] for j in (i - 1, i + 1) if 0 <= j < len(snaps)]
         later = [V[j] for j in range(len(snaps)) if snaps[j][0] >= t - 3]
         free = [c for c in range(64, 508, 4) if not any(v[c + q] for v in later for q in range(4))
-                and all(blk(n, c) == blk(r, c) for n in nb)]
+                and (e in REWRITE_OK or all(blk(n, c) == blk(r, c) for n in nb))]
         tl.append([round(t, 2), free])
     return {'timeline': tl}, len(snaps)
 

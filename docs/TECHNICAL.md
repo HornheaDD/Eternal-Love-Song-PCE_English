@@ -43,7 +43,8 @@ The resident program is track 0x1000 loaded at `$4000`.
 
 Resident `$5481`, 8-byte entries indexed by `$2721` (1-based): FC, FF, count, –, FE, FD, ptr.
 Entry 30 = intro/title (0x445800), 31 = attract (0xA1000), 62 = ending/credits (0x443800).
-`ELS_TEST_CREDITS=1 tools/build.py` copies entry 62 over entry 1 to jump straight to the credits.
+`ELS_TEST_CREDITS=1 tools/build.py` copies entry 62 over entry 1: a new game plays the opening scene and the
+Mission 1 briefing, then the ending (credits + song) instead of Mission 1.
 
 ## Names
 
@@ -78,7 +79,8 @@ Work RAM at 0x25B, VRAM at 0x2689, super-RAM banks `$68–$7F` at 0x12A45, CD-RA
 
 ## Cutscene subtitles
 
-The voiced scenes (intro = load-table entry 30, pre-mission scenes = entries 32-61) are separate programs run at
+The voiced scenes (intro = load-table entry 30, pre-mission scenes = entries 32-61) and the ending (entry 62,
+staff credits over the vocal song on track 46: lyrics subtitled) are separate programs run at
 `$6000` (bank `$81`) that play one CD-DA voice track each (`CD_PLAY` parameters are always copied to `$2730`
 first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the letterbox borders are opaque
 32x64 sprites (pattern `$3D0`). The per-frame sprite table is built in work RAM `$3600` and copied to VRAM
@@ -107,9 +109,12 @@ first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the l
 - **VRAM**: text sprites need free 4-cell blocks; `tools/subs_vram.json` lists them per scene, measured from
   emulator snapshots of every scene (VRAM never shown on screen and never changing near the card's time).
   Scenes 30, 43, 46 and 61 stream graphics, so they have a timeline of free blocks instead of a fixed list
-  (for the intro, rewritten-but-never-shown blocks count as free, `REWRITE_OK`). The number of free blocks k
+  (for the intro, rewritten-but-never-shown blocks count as free, `REWRITE_OK`). The ending loads pictures over
+  old ones all the time, so there a block counts as free while it is not shown within 3 s and the game reloads
+  it before showing it again (`RELOAD_OK`). Its credits scroll above screen line 192, so they never meet the band. The number of free blocks k
   limits the line width to 4k characters (max 28); lines shift off-centre to fit the free columns if needed.
   Long lines are split into cards by a best-split search (even lengths, breaks at punctuation, no tiny cards);
   `~` in the English is a space that never breaks.
 - `translation/subtitles.txt` holds the timed lines (Whisper large-v3 transcripts of the voice tracks,
-  corrected and translated); `tools/subs.py` wraps them into cards and builds everything.
+  corrected and translated; the song's vocals were first separated from the music with Demucs `htdemucs`,
+  Whisper finds almost nothing in the full mix); `tools/subs.py` wraps them into cards and builds everything.

@@ -324,3 +324,33 @@
 62.05 66.57 | だがこれは戦いを終わらせるための戦い | But this is a fight to end all fighting.
 66.57 68.46 | いつの日か | So that one day
 68.46 71.60 | 争いのない宇宙を築くため | we can build a universe without war.
+
+# Ending song (staff credits), sung in Japanese; lyrics transcribed from vocals separated with Demucs.
+# The coda after ~298 s is wordless ad-lib and has no subtitles.
+[scene 62 track 46]
+22.60 29.14 | 今あなたの声が聞こえる ここにおいでと | Now I can hear your voice / calling me to come to you,
+30.00 35.92 | 寂しさに負けそうな私に | to me, about to give~in to loneliness.
+40.34 47.02 | 今あなたの姿が見える 歩いてくる | Now I can see you / walking toward me,
+48.00 53.72 | 目を閉じて待っている私に | to me, waiting with~my eyes closed.
+57.40 64.80 | 昨日まで涙で曇ってた | Until yesterday, my heart was clouded with tears,
+65.10 71.28 | 心は今 | but now...
+75.20 83.10 | 覚えていますか 目と目が合った時を | Do you remember the~moment our eyes met?
+84.20 91.92 | 覚えていますか 手と手が触れた時 | Do you remember the~moment our hands touched?
+91.92 100.22 | それは初めての愛の旅立ちでした | That was the start of our love's first journey.
+100.22 104.44 | I love you so | I love you so.
+166.88 173.88 | 今あなたの視線感じる 離れてても | Now I can feel your gaze, even when we're apart,
+173.88 180.46 | 体中が温かくなるの | and it warms me through and through.
+184.70 189.04 | 今あなたの愛信じます | Now I believe in your love.
+189.04 197.62 | どうぞ私を遠くから見守ってください | Please watch over~me from far away.
+202.70 209.40 | 昨日まで涙で曇ってた | Until yesterday, the world was clouded with tears,
+210.00 216.00 | 世界は今 | but now...
+219.54 227.72 | 覚えていますか 目と目が合った時を | Do you remember the~moment our eyes met?
+228.52 236.22 | 覚えていますか 手と手が触れた時 | Do you remember the~moment our hands touched?
+236.22 244.96 | それは初めての愛の旅立ちでした | That was the start of our love's first journey.
+245.60 249.08 | I love you so | I love you so.
+250.10 258.28 | もう一人ぼっちじゃない | I'm not alone anymore,
+260.26 265.18 | あなたがいるから | because I have you.
+268.66 276.68 | 覚えていますか 目と目が合った時を | Do you remember the~moment our eyes met?
+277.50 285.20 | 覚えていますか 手と手が触れた時 | Do you remember the~moment our hands touched?
+285.20 293.70 | それは初めての愛の旅立ちでした | That was the start of our love's first journey.
+295.20 298.08 | I love you so | I love you so.

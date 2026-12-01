@@ -4,7 +4,8 @@
 
 - [ ] Subtitles: review timing by ear in every scene (transcripts are machine-made; a few names/terms are
       best guesses, see `translation/subtitles.txt`); test on real hardware / other emulators
-- [ ] Ending (track 46, 6.4 min) has no speech detected - check whether the ending song needs lyrics subtitles (on hold, user will decide later)
+- [x] Ending song (track 46) lyrics subtitled over the staff credits (vocals separated with Demucs, then Whisper);
+      the wordless coda after ~298 s has none. Check the lyric timing by ear
 - [x] Skipping the intro with RUN while a subtitle showed left 5 subtitle sprites over the title's copyright line
       (only "2." visible) - the engine now stops in the frame the skip is accepted - v18
 - [x] Intro: the shot during "but the aliens, who had no culture," (~65 s) - space background and missiles turned

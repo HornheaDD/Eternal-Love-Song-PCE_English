@@ -12,6 +12,9 @@ INTRO_MSF = b'\x23\x42\x09'
 END_MSF = b'\x22\x36\x08'
 # scenes where blocks the game rewrites but never shows may be used (the engine re-uploads its text columns)
 REWRITE_OK = {30}
+# scenes that load new pictures over old ones all the time (ending): a block is free while it is not shown within
+# 3 s, and if the game shows it again later, it has reloaded it first (contents differ by then)
+RELOAD_OK = {62}
 
 
 def load_runs(e):
@@ -76,6 +79,14 @@ def analyse(e):
     tl = []
     for i, (t, r, w, h) in enumerate(snaps):
         nb = [snaps[j][1] for j in (i - 1, i + 1) if 0 <= j < len(snaps)]
+        if e in RELOAD_OK:
+            near = [V[j] for j in range(len(snaps)) if abs(snaps[j][0] - t) <= 3]
+            def reloaded(c):
+                nxt = [j for j in range(len(snaps)) if snaps[j][0] > t + 3 and any(V[j][c + q] for q in range(4))]
+                return not nxt or blk(snaps[nxt[0]][1], c) != blk(r, c)
+            free = [c for c in range(64, 508, 4) if not any(v[c + q] for v in near for q in range(4))
+                    and all(blk(n, c) == blk(r, c) for n in nb) and reloaded(c)]
+            tl.append([round(t, 2), free]); continue
         later = [V[j] for j in range(len(snaps)) if snaps[j][0] >= t - 3]
         free = [c for c in range(64, 508, 4) if not any(v[c + q] for v in later for q in range(4))
                 and (e in REWRITE_OK or all(blk(n, c) == blk(r, c) for n in nb))]
@@ -95,7 +106,7 @@ def analyse(e):
 if __name__ == '__main__':
     path = '../tools/subs_vram.json'
     v = json.load(open(path))
-    scenes = [int(x) for x in sys.argv[1:]] or [30] + [e for e in range(32, 62) if e != 60]
+    scenes = [int(x) for x in sys.argv[1:]] or [30] + [e for e in range(32, 62) if e != 60] + [62]
     for e in scenes:
         res, n = analyse(e)
         if res is None: print('scene %d: no data' % e); continue

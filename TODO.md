@@ -2,6 +2,10 @@
 
 ## Remaining work
 
+- [ ] Proofreading notes (user reviewing build/ELS_EN_script.txt from tools/dump_en.py; apply in one batch, then rebuild + retest):
+      - [S30 40.3s] "created as a warrior race by Protoculture genetics" -> JP 遺伝子工学 = genetic engineering;
+        suggested: "More than 500,000 years ago, the Protoculture created them as a warrior race through
+        genetic engineering, and they fought on against each other even after the Protoculture fell."
 - [ ] Subtitles: review timing by ear in every scene (transcripts are machine-made; a few names/terms are
       best guesses, see `translation/subtitles.txt`); test on real hardware / other emulators
 - [x] Ending song (track 46) lyrics subtitled over the staff credits (vocals separated with Demucs, then Whisper);

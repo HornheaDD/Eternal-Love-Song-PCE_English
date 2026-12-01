@@ -135,7 +135,12 @@ def free_at(v, a, b):
     lists within the margin (timeline = [[t, [blocks]], ...] measured from snapshots)"""
     if isinstance(v, list): return list(v)
     sets = [set(fb) for t, fb in v['timeline'] if a - MARGIN <= t <= b + MARGIN]
-    return sorted(set.intersection(*sets)) if sets else []
+    if not sets: return []
+    rank = v.get('rank', {})                 # blocks the game never / rarely changes first
+    fb = sorted(set.intersection(*sets), key=lambda c: (rank.get(str(c), 0), c))
+    safe = [c for c in fb if rank.get(str(c), 0) < 100]   # never displayed anywhere in the scene
+    return safe if v.get('safe_only') and len(safe) >= 4 else fb    # the engine re-uploads text every frame: a block the game also
+                                             # displays would show the text as a solid square
 
 
 def width_for(v):

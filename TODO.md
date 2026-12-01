@@ -4,7 +4,11 @@
 
 - [ ] Subtitles: review timing by ear in every scene (transcripts are machine-made; a few names/terms are
       best guesses, see `translation/subtitles.txt`); test on real hardware / other emulators
-- [ ] Ending (track 46, 6.4 min) has no speech detected - check whether the ending song needs lyrics subtitles
+- [ ] Ending (track 46, 6.4 min) has no speech detected - check whether the ending song needs lyrics subtitles (on hold, user will decide later)
+- [x] Intro: the shot during "but the aliens, who had no culture," (~65 s) - space background and missiles turned
+      yellow/orange like a negative in v16 (engine wrote the palette inside the game's vsync wait) - fixed in v17
+- [ ] Minor: scene before mission 13, at the cut after "until our withdrawal is ready." the subtitle band shows
+      red for a moment (game palette change at the cut) - check whether it is visible in real play
 - [ ] Full playtest of later missions and briefings (mission 1, briefings, menus, credits, title, attract
       and save screen have been checked; story missions 2–30 only spot-checked)
 - [ ] Confirm romanizations of staff names in the credits (e.g. JITSUO SHIBUYA, FUMA YATO) and a few

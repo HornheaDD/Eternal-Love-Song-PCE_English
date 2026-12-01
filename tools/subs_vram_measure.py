@@ -80,7 +80,16 @@ def analyse(e):
         free = [c for c in range(64, 508, 4) if not any(v[c + q] for v in later for q in range(4))
                 and (e in REWRITE_OK or all(blk(n, c) == blk(r, c) for n in nb))]
         tl.append([round(t, 2), free])
-    return {'timeline': tl}, len(snaps)
+    # how often the game changes each block's contents during the scene: cards use the steadiest blocks first
+    # rank = 100 if the game ever displays the block during the scene, + number of content changes over time
+    rank = {}
+    for c in sorted(set().union(*[set(f) for t, f in tl])):
+        shown = any(v[c + q] for v in V for q in range(4))
+        changes = sum(blk(snaps[i][1], c) != blk(snaps[i + 1][1], c) for i in range(len(snaps) - 1))
+        rank[str(c)] = 100 * shown + changes
+    res = {'timeline': tl, 'rank': rank}
+    if e in REWRITE_OK: res['safe_only'] = True     # use only blocks never displayed in the scene
+    return res, len(snaps)
 
 
 if __name__ == '__main__':

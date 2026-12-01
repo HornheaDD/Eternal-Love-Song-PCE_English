@@ -90,6 +90,7 @@ mout:   PLY
         RTS
 satf:   .db 0
 rcol:   .db 0
+rcnt:   .db 0
 
 ; ---------------------------------------------------------------- init
 init:   STZ Q
@@ -223,14 +224,20 @@ dr:     JSR render
         LDA #1
         STA shown
         ; fall through
-refresh: LDA rcol               ; re-upload one text column per frame (the game may overwrite free blocks)
+refresh: LDA #2                 ; re-upload two text columns per frame, in turn (the game may overwrite
+        STA rcnt                ; "free" blocks with its own data)
+rf0:    LDX #8
+rf1:    LDA rcol                ; next column that holds text
         INC A
         AND #7
         STA rcol
         STA col
         JSR colmap
-        BEQ putsat
-        ASL A
+        BNE rf2
+        DEX
+        BNE rf1
+        BRA putsat              ; no text columns
+rf2:    ASL A
         ASL A
         TAX
         LDA SD+6,X
@@ -238,7 +245,11 @@ refresh: LDA rcol               ; re-upload one text column per frame (the game 
         LDA SD+7,X
         STA G+1
         JSR upcol
-putsat: LDA #$F1                ; sprite palette 15: colour 1 black, colour 2 white
+        DEC rcnt
+        BNE rf0
+putsat: LDA satf                ; entered from a vsync wait (satf 0): leave the VCE alone - the game often
+        BEQ pal1                ; sets the palette address before the wait and uploads colours right after
+        LDA #$F1                ; sprite palette 15: colour 1 black, colour 2 white
         STA $0402
         LDA #$01
         STA $0403
@@ -248,7 +259,7 @@ putsat: LDA #$F1                ; sprite palette 15: colour 1 black, colour 2 wh
         STA $0404
         LDA #$01
         STA $0405
-        ; find the game's black border sprite (pattern $3D0) to copy its attributes for column fills
+pal1:   ; find the game's black border sprite (pattern $3D0) to copy its attributes for column fills
         STZ mfound
         JSR g0
 fm:     LDY #4
@@ -351,6 +362,15 @@ sp6:     CLA
         LDX #$7F
         JSR mawr
         TIA SATB,$0002,512
+        LDA #$13                ; SATB = $7F00: schedule the sprite-table DMA for the next vblank (as the
+        STA VREG                ; game's copy does; matters in hold loops, where the game does no copy)
+        STA $0000
+        STZ $0002
+        LDA #$7F
+        STA $0003
+        LDA #2                  ; leave the data register selected ($F7 = $13 would read as "after $44C9")
+        STA VREG
+        STA $0000
         RTS
 
 g0:     LDA #$00                ; G = $3600 (the game's sprite table), X = 64 entries

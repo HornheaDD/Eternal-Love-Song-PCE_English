@@ -52,12 +52,43 @@ satt:   .db 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0, 0,0,0,0,0,0,0,0
 ; X and Y are preserved (the game's wait loops count in them).
 main:   PHX
         PHY
-        LDA state
+        TSX                     ; intro program: text print at $7B07 (rerouted to wrap2)?
+        LDA $2107,X             ; stack: Y, X, wrap2 return, MPR4, game return ($7B09)
+        CMP #$7B
+        BNE m0
+        LDA $2106,X
+        CMP #$09
+        BNE m0
+        LDA $7B42               ; '@' (copyright sign) of the intro's copyright string
+        CMP #$40
+        BNE m0
+        JSR tprint
+        BRA mout
+m0:     LDA $2106,X             ; palettes 14/15 about to be set (LDA #$E0 / STA $0402 at $6454 or
+        CMP #$56                ; $6DB4, rerouted): also set palette 13
+        BNE m01
+        LDA $2107,X
+        CMP #$64
+        BNE m02
+        LDA $645F               ; ... followed by TIA $BC75,$0404,$40
+        BRA m03
+m01:    CMP #$B6
+        BNE m02
+        LDA $2107,X
+        CMP #$6D
+        BNE m02
+        LDA $6DBF
+m03:    CMP #$75
+        BNE m02
+        JSR palset
+        BRA mout
+m02:    LDA state
         BEQ mgo                 ; fresh: init (called by stubLoad)
         LDA VREG
         CMP #$13
         BEQ msat
         JSR $E07B               ; the game's vsync wait
+        JSR skipck
         LDA satf
         STZ satf
         BNE mout                ; a sprite-table copy ran this frame: nothing to do
@@ -87,6 +118,65 @@ rs:     PLA
         BPL rs
 mout:   PLY
         PLX
+        RTS
+; The intro is skipped with RUN by its main loop (after the wait at $6408: LDA $222D / AND #8 at $6415,
+; ignored in phase $2741 = 8) with a CD_PAUSE, not a CD_PLAY. Stop here, in the same frame: otherwise the last
+; sprite-table update (with the card) stays on screen, as the next screen never copies its sprite table again.
+; Stack: skipck return, Y, X, wrap2 return, MPR4, then the game's return address ($640A for the $6408 call).
+skipck: TSX
+        LDA $2108,X
+        CMP #$0A
+        BNE sk
+        LDA $2109,X
+        CMP #$64
+        BNE sk
+        LDA $6415               ; the intro's RUN check really follows
+        CMP #$AD
+        BNE sk
+        LDA $6416
+        CMP #$2D
+        BNE sk
+        LDA $2741
+        CMP #8
+        BEQ sk
+        LDA $222D
+        AND #8
+        BEQ sk
+        LDA #3
+        STA state
+sk:     RTS
+; Do the game's print (its parameters are set), then the pieces of ttab (built by tools/subs.py:
+; length, string lo/hi, BAT address lo/hi, palette<<4; 0 ends).
+tprint: JSR $5390
+        CLX
+cr1:    LDA ttab,X
+        BEQ cr2
+        STA $98
+        LDA ttab+5,X
+        STA $99
+        LDA ttab+1,X
+        STA $96
+        LDA ttab+2,X
+        STA $97
+        LDA ttab+3,X
+        STA $18
+        LDA ttab+4,X
+        STA $19
+        PHX
+        JSR $5390
+        PLX
+        TXA
+        CLC
+        ADC #6
+        TAX
+        BRA cr1
+cr2:    RTS
+palset: LDA #$D0                ; VCE colour $D0 = BG palette 13
+        STA $0402
+        STZ $0403
+        TIA tpal,$0404,32
+        LDA #$E0                ; what the replaced instructions did
+        STA $0402
         RTS
 satf:   .db 0
 rcol:   .db 0

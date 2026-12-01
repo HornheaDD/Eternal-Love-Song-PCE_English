@@ -100,7 +100,10 @@ first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the l
   (the game's border pattern) for the other band columns, then the game's entries (minus everything with its
   top inside the band: the bottom border, the title screen's copyright line). One text column is re-uploaded
   every frame, because the game rewrites some "free" blocks (never shown) with its own data.
-  Any other CD_PLAY (scene end / skip) stops it.
+  Any other CD_PLAY (scene end / skip) stops it. The intro is skipped differently (RUN in its main loop: check
+  at `$6415` after the wait at `$6408`, then CD_PAUSE): the engine recognises that wait by its return address on
+  the stack and stops in the same frame, otherwise its last sprite-table update stays on the title screen (the
+  title never copies its sprite table again).
 - **VRAM**: text sprites need free 4-cell blocks; `tools/subs_vram.json` lists them per scene, measured from
   emulator snapshots of every scene (VRAM never shown on screen and never changing near the card's time).
   Scenes 30, 43, 46 and 61 stream graphics, so they have a timeline of free blocks instead of a fixed list

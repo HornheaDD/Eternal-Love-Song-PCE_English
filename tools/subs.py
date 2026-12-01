@@ -16,6 +16,12 @@ from font import build as build_font
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = 0x1000 - 0x4000
 LOADTAB = RES + 0x5481
+# extra lines printed with the game's own print routine on the intro program's text screen (8x8 caps font,
+# BAT row, text; [brackets] = BG palette 13, palette 14 recoloured with the reds of palette 0)
+VERSION = '1.0'
+TITLE_TEXT = [(26, 'AI-ASSISTED TRANSLATION'), (27, 'V%s  [HORNHEADD]  2026' % VERSION)]
+TITLE_PAL = 0x9F000                 # data bank $7D of the intro program: palette 0 (last fade step) at +$1855,
+                                    # palettes 14/15 at +$1C75
 ENG_SECTOR = 0x894                 # first free sector at the end of the data track (0x44A000)
 END_SECTOR = 2346
 FPS = 59.94
@@ -230,6 +236,12 @@ def apply(d, orig):
         # stubLoad has loaded the engine (the intro's first instruction is JSR $9FEE, which waits).
         for m in list(re.finditer(rb'\x20\x7b\xe0', bytes(prog[:0x2000]))):
             prog[m.start():m.start() + 3] = b'\x20\xf2\x5f'; nv += 1   # JSR wrap2 (engine does the vsync wait)
+        if n == 30:                                             # print at $7B07 -> wrap2
+            assert prog[0x1B07:0x1B0A] == b'\x20\x90\x53' and prog[0x1B42:0x1B44] == b'@B', 'intro print call'
+            prog[0x1B07:0x1B0A] = b'\x20\xf2\x5f'
+            for a in (0x454, 0xDB4):                            # palettes 14/15 set -> also palette 13
+                assert prog[a:a + 17] == bytes.fromhex('a9e08d0204a9008d0304e375bc04044000'), 'intro palette $%X' % a
+                prog[a:a + 5] = b'\x20\xf2\x5f\xea\xea'
         d[o:o + cnt * 0x800] = prog
         blk = scene_block(scenes[n], play_msf(bytes(orig[o:o + cnt * 0x800])), vram[str(n)])
         ns = -(-len(blk) // 0x800)
@@ -249,6 +261,26 @@ def apply(d, orig):
         src += '        .db %d,%d,%d,%d,%d\n' % (ck & 0xFF, ck >> 8, (s >> 8) & 0xFF, s & 0xFF, ns)
     font = build_font()
     src += 'font:\n' + ''.join('        .db %s\n' % ','.join(str(x) for x in font[i:i + 16]) for i in range(0, len(font), 16))
+    pieces = []                                               # (row, column, text, palette)
+    for row, line in TITLE_TEXT:
+        plain = line.replace('[', '').replace(']', '')
+        assert len(plain) <= 32 and all(c == ' ' or 0x21 <= ord(c) <= 0x5D and c not in '[]' for c in plain), line
+        col = 16 - len(plain) // 2
+        for k, part in enumerate(re.split(r'[\[\]]', line)):
+            if part: pieces.append((row, col, part, 0xD0 if k % 2 else 0xE0))
+            col += len(part)
+    for i, (row, col, txt, pl) in enumerate(pieces):          # strings first: .db can't forward-reference
+        src += 'ts%d:    .db %s\n' % (i, ','.join(str(ord(c)) for c in txt))
+    src += 'ttab:\n'
+    for i, (row, col, txt, pl) in enumerate(pieces):
+        bat = row * 64 + col
+        src += '        .db %d,<ts%d,>ts%d,%d,%d,%d\n' % (len(txt), i, i, bat & 0xFF, bat >> 8, pl)
+    src += '        .db 0\n'
+    w = lambda o: orig[TITLE_PAL + o] | orig[TITLE_PAL + o + 1] << 8
+    p14 = [w(0x1C75 + 2 * i) for i in range(16)]
+    assert (w(0x1855 + 8), w(0x1855 + 24), p14[15], p14[12]) == (0x028, 0x018, 0x1B7, 0x125), 'intro palettes moved'
+    p13 = p14[:]; p13[15] = w(0x1855 + 8); p13[12] = w(0x1855 + 24)   # font light/shade colours from palette 0
+    src += 'tpal:   .db %s\n' % ','.join(str(b) for c in p13 for b in (c & 0xFF, c >> 8))
     o, eng, sym = asm(src)
     assert o == 0x8000 and len(eng) <= 0x1000, 'engine block too big: %d' % len(eng)
     E = ENG_SECTOR * 0x800

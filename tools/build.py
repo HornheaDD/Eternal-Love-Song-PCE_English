@@ -445,6 +445,8 @@ def apply_credits(path):
 apply_credits(os.path.join(ROOT, 'translation', 'credits.txt'))
 import subs
 for _r in subs.apply(d, orig): note('subtitles: ' + _r)
+import disclaimer                            # boot disclaimer screen before the intro
+note(disclaimer.apply(d, orig, bsym))
 if os.environ.get('ELS_TEST_CREDITS'):     # TEST ONLY: program-table entry 1 (Mission 1) loads the ending instead
     T = RES + 0x5481
     d[T:T + 8] = d[T + 61 * 8:T + 62 * 8]
@@ -466,7 +468,8 @@ def edc(b):
     return e
 
 changed = [s for s in range(len(d) // 2048) if d[s * 2048:(s + 1) * 2048] != orig[s * 2048:(s + 1) * 2048]]
-iso_out = os.path.join(out_dir, 'ELS_EN.iso')
+NAME = 'ELS_EN'
+iso_out = os.path.join(out_dir, NAME + '.iso')
 if not os.path.exists(iso_out) or os.path.getsize(iso_out) != os.path.getsize(SRC_ISO):
     import shutil; shutil.copyfile(SRC_ISO, iso_out)
 else:   # refresh from original for sectors in the data track (cheap: rewrite whole track 02 region)
@@ -484,7 +487,7 @@ with open(SRC_ISO, 'rb') as src, open(iso_out, 'r+b') as f:
         sec[2076:] = mode1_ecc(sec)
         f.seek((TRACK2_LBA + s) * 2352); f.write(sec)
 cue = open(SRC_CUE, encoding='latin-1').read().splitlines()
-cue[0] = 'FILE "ELS_EN.iso" BINARY'
-open(os.path.join(out_dir, 'ELS_EN.cue'), 'w').write('\n'.join(cue) + '\n')
+cue[0] = 'FILE "%s.iso" BINARY' % NAME
+open(os.path.join(out_dir, NAME + '.cue'), 'w').write('\n'.join(cue) + '\n')
 note('image: %d sectors rewritten -> %s' % (len(changed), iso_out))
 open(os.path.join(out_dir, 'build.log'), 'w').write('\n'.join(log) + '\n')

@@ -21,9 +21,9 @@ disc:   STZ $220C               ; BIOS scroll shadows -> 0
         STZ $220D
         STZ $2210
         STZ $2211
-        STZ $0402               ; palette 0, colours 0-3
+        STZ $0402               ; BG palettes 0-4 (text + picture), colours 0-79
         STZ $0403
-        TIA pal,$0404,8
+        TIA pal,$0404,160
         STZ $FC                 ; CD_READ: sector 00:mid:lo
         LDA #DSEC_MID
         STA $FD
@@ -60,11 +60,17 @@ w2:     LDA cnt+1               ; ... otherwise MAXF frames
         BNE wt
 wend:   JSR $E099               ; EX_DSPOFF
         JSR $E07B
-        STZ $0402               ; text colours back to black
+        STZ $0402               ; colours 0-79 back to black
         STZ $0403
-        TIA zero,$0404,8
+        LDX #80
+clr:    STZ $0404
+        STZ $0405
+        DEX
+        BNE clr
         JMP $42E5               ; the boot code's VRAM clear, then back to boot2
 
-pal:    .db 0,0,0,0,0,0,0,0     ; colours 0-3, set by tools/disclaimer.py
-zero:   .db 0,0,0,0,0,0,0,0
+pal:    .db 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0   ; colours 0-79, set by tools/disclaimer.py
+        .db 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+        .db 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+        .db 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 cnt:    .db 0,0

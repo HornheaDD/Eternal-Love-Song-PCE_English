@@ -5,7 +5,7 @@
 wrap:   JSR $44C9
 wrap2:  TMA #$10
         PHA
-        LDA #$87
+        LDA #$86                ; engine bank (see asm/subtitles.asm: never $87)
         TAM #$10
         JSR $8000
         PLA

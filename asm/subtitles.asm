@@ -1,9 +1,12 @@
 ; Cutscene subtitle engine for Macross ELS (English patch).
 ;
-; Lives in CD-RAM bank $87 (dead while a scene plays: it only holds leftovers of the previous mission) and
+; Lives in CD-RAM bank $86 (mission data, reloaded by every mission; no scene program maps it) and
 ; runs with that bank mapped at $8000 (MPR4) by the resident stubs in sub_stubs.asm:
 ;   stubLoad - replaces the scene program's first JSR $E009 (graphics load at program start): does that read,
-;              reads this 4 KB engine block into bank $87, calls $8000 (state 0 -> init)
+;              reads this 4 KB engine block into bank $86, calls $8000 (state 0 -> init)
+;   NOT bank $87: its unit table holds the persistent roster between missions (rows $C280/$C300/$C380/
+;   $C800/$C880/$CF80 for slots 0-20: level, experience, unit type, pilot; copied to the save file and
+;   carried into the next mission). Loading the engine there corrupted units after the first cutscene.
 ;   wrap     - replaces every JSR $44C9 (per-frame copy of the sprite table $3600 -> VRAM $7F00) in the scene
 ;              program: does the copy, then calls $8000 (tick)
 ; init identifies the scene by a checksum of its program bytes $6000-$603F and reads that scene's subtitle

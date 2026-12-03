@@ -7,5 +7,5 @@
 stubLoad: JSR $E009
         TII engpar,$20F8,8      ; CD_READ parameters for the engine block
         JSR $E009
-        JMP $5FF2               ; wrap2 (piece 2): map bank $87 and call the engine (state 0 = init)
-engpar: .db 2,0,$87,0,0,ESEC_MID,ESEC_LO,4   ; al=2 sectors, bl=bank $87, sector 00:mid:lo, dh=4 (via MPR4)
+        JMP $5FF2               ; wrap2 (piece 2): map bank $86 and call the engine (state 0 = init)
+engpar: .db 2,0,$86,0,0,ESEC_MID,ESEC_LO,4   ; al=2 sectors, bl=bank $86, sector 00:mid:lo, dh=4 (via MPR4)

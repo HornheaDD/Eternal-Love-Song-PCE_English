@@ -86,8 +86,10 @@ first; track 13 is the post-scene music). Pictures are BG in a 128x32 BAT; the l
 32x64 sprites (pattern `$3D0`). The per-frame sprite table is built in work RAM `$3600` and copied to VRAM
 `$7F00` by resident `$44C9`.
 
-- **Engine** (`asm/subtitles.asm`, 4 KB block at sector 0x894): runs in CD-RAM bank `$87` (dead while a scene
-  plays) mapped at `$8000`. Resident stubs (`asm/sub_stubs.asm` at `$5EE4`, `asm/sub_wrap.asm` at `$5FEF`):
+- **Engine** (`asm/subtitles.asm`, 4 KB block at sector 0x894): runs in CD-RAM bank `$86` (mission data that
+  every mission reloads; no scene program maps it) mapped at `$8000`. Not `$87`: its unit table keeps the
+  persistent roster between missions (rows `$C280/$C300/$C380/$C800/$C880/$CF80`, slots 0-20 = level,
+  experience, unit type, pilot), which the save screen and the next mission read. Resident stubs (`asm/sub_stubs.asm` at `$5EE4`, `asm/sub_wrap.asm` at `$5FEF`):
   the scene's start-up `JSR $E009` (gfx read) -> `stubLoad` (do the read, load the engine, init); every
   `JSR $44C9` -> `wrap` (copy, then engine tick); every `JSR $E07B` (BIOS vsync wait) in the program's main
   page `$6000-$7FFF` -> `wrap2` (the engine does the wait itself, then ticks only if no sprite-table copy ran
